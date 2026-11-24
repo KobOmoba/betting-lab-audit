@@ -1,0 +1,4 @@
+# Python 3.11+ ; no paid services needed for the research
+pandas>=2.2
+numpy>=1.26
+requests>=2.31
