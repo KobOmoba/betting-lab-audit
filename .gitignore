@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+data/matches.db
+data_hist/
+audit/work/
