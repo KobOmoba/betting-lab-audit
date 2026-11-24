@@ -1,0 +1,205 @@
+{
+"Bristol City|Wrexham": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England Championship",
+"src": "main"
+},
+"Cardiff|Preston": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England Championship",
+"src": "main"
+},
+"Charlton|Lincoln": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England Championship",
+"src": "main"
+},
+"Middlesbrough|Swansea": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England Championship",
+"src": "main"
+},
+"Norwich|QPR": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England Championship",
+"src": "main"
+},
+"Portsmouth|West Ham": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England Championship",
+"src": "main"
+},
+"Sheffield United|Southampton": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England Championship",
+"src": "main"
+},
+"Wolves|Derby": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T20:00:00+00:00",
+"league": "England Championship",
+"src": "main"
+},
+"Blackpool|Leicester": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England L1",
+"src": "main"
+},
+"Bradford|Barnsley": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England L1",
+"src": "main"
+},
+"Bromley|Wycombe": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England L1",
+"src": "main"
+},
+"Stevenage|Sheffield Weds": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England L1",
+"src": "main"
+},
+"Crawley Town|Barnet": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England L2",
+"src": "main"
+},
+"Port Vale|Northampton": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England L2",
+"src": "main"
+},
+"Altrincham|Wealdstone": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England National",
+"src": "main"
+},
+"Boston Utd|Barrow": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England National",
+"src": "main"
+},
+"Carlisle|Tamworth": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England National",
+"src": "main"
+},
+"Eastleigh|Yeovil": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England National",
+"src": "main"
+},
+"Forest Green|Southend": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England National",
+"src": "main"
+},
+"Fylde|Halifax": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England National",
+"src": "main"
+},
+"Hornchurch|Sutton": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England National",
+"src": "main"
+},
+"Scunthorpe|Gateshead": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England National",
+"src": "main"
+},
+"Woking|Worthing": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "England National",
+"src": "main"
+},
+"Juve Stabia|Catanzaro": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T18:00:00+00:00",
+"league": "Italy Serie B",
+"src": "main"
+},
+"Palermo|Sudtirol": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:00:00+00:00",
+"league": "Italy Serie B",
+"src": "main"
+},
+"Virtus Entella|Verona": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:00:00+00:00",
+"league": "Italy Serie B",
+"src": "main"
+},
+"Hibernian|Dundee": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T19:45:00+00:00",
+"league": "Scotland Prem",
+"src": "main"
+},
+"Rangers|Aberdeen": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T20:00:00+00:00",
+"league": "Scotland Prem",
+"src": "main"
+},
+"Chapecoense-SC|Palmeiras": {
+"mid": null,
+"hfav": true,
+"ko": "2026-11-24T21:00:00+00:00",
+"league": "Brazil Serie A",
+"src": "main"
+}
+}
