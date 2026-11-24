@@ -19,3 +19,4 @@ python3 audit/clv.py report || true
 python3 audit/calibrate.py settle || echo "settling from FotMob failed (see above)"
 python3 audit/calibrate.py verify
 python3 audit/calibrate.py report || true
+python3 audit/drift.py live || true        # step 6: CUSUM drift alarm on live picks

@@ -9,7 +9,7 @@ One step at a time; each needs Bayo's OK before the next.
 | 3 | **Calibration** per market (`audit/calibrate.py`): bands, Brier, Wilson + day-block bootstrap | When we say 85%, do 85% win? | ✅ built 24 Nov |
 | 4 | **Bot v model: two witnesses or one?** (`audit/witnesses.py`, `audit/WITNESSES.md`) | Are the two witnesses independent, or one witness twice? | ✅ done 24 Nov |
 | 5 | **Walk-forward backtest of the whole 🟢 rule** (`audit/walkforward.py`, `audit/WALKFORWARD.md`) | Out-of-sample proof | ✅ done 24 Nov |
-| 6 | CUSUM / Page-Hinkley drift alarm instead of the fixed 8 points | Is the drift alarm more than noise? | |
+| 6 | **CUSUM drift alarm** v the fixed 8 points (`audit/drift.py`, `audit/DRIFT.md`) | Is the drift alarm more than noise? | ✅ done 24 Nov |
 | 7 | Market-implied third witness (de-vigged closing odds) | Do we beat the market's own number? | |
 | 8 | Pre-registered test: next 500 🟢 picks, hit rate X% ± Y | No moving the goalposts | |
 
@@ -53,3 +53,12 @@ One step at a time; each needs Bayo's OK before the next.
 - Over 1.5 is the one weak market: said 90%, won 86% (83–88%), 4 points over-confident (step 4 found the same).
 - 3.00 tickets (fair legs, kick-off order): should land 33%, landed 39% (38–40%).
 - Hit rate is not profit: SportyBet already prices underdog +3 at 93–98% (price checks, 23 Nov). The money question is steps 2 and 7.
+
+## Step 6 result (80,729 walk-forward picks, Jul 2017 – Nov 2026)
+- Old rule (last 30 picks 8+ points off): 232 alarms in 9 years (2.9 per 1,000 picks); the 300 picks after each were
+  fine (+1.3%) = noise. At ~20 live picks a day that is a false scare about every 17 days.
+- Risk-adjusted CUSUM (R = 0.5, h = 4.25 set by simulation): 7 alarms in 9 years (0.09 per 1,000); also followed by normal
+  results, i.e. no real slump in this history. The one Over 1.5 alarm was real (next 300: −5%).
+- Power on a real slump (odds halved: 90% → 82%): CUSUM catches it in ~95 picks (~5 live days), the old rule in ~44
+  (~2 days) but at 30× the false alarms.
+- Live CUSUM runs every audit run (`audit/drift.py live`, bottom of DRIFT.md). Suggestion for Bayo: replace the 8-point rule.
