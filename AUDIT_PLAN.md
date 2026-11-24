@@ -7,7 +7,7 @@ One step at a time; each needs Bayo's OK before the next.
 | 1 | **Frozen pre-kickoff ledger + shadow ledger** (`audit/ledger.py`) | Can you prove picks were made before kickoff? Do rejected picks do worse than accepted ones? | ✅ built 24 Nov |
 | 2 | **Closing-line value (CLV)** from SportyBet's own prices (`audit/clv.py`) | Does the price move toward our pick before kickoff? | ✅ built 24 Nov, collecting |
 | 3 | **Calibration** per market (`audit/calibrate.py`): bands, Brier, Wilson + day-block bootstrap | When we say 85%, do 85% win? | ✅ built 24 Nov |
-| 4 | Bot v model correlation (rank correlation, scatter) | Are the two witnesses independent, or one witness twice? | |
+| 4 | **Bot v model: two witnesses or one?** (`audit/witnesses.py`, `audit/WITNESSES.md`) | Are the two witnesses independent, or one witness twice? | ✅ done 24 Nov |
 | 5 | Walk-forward backtest (train seasons 1..n, predict n+1) | Out-of-sample proof | |
 | 6 | CUSUM / Page-Hinkley drift alarm instead of the fixed 8 points | Is the drift alarm more than noise? | |
 | 7 | Market-implied third witness (de-vigged closing odds) | Do we beat the market's own number? | |
@@ -35,3 +35,13 @@ One step at a time; each needs Bayo's OK before the next.
   (hash-chained; the ledger is never touched). Report: `audit/CALIBRATION.md`.
 - First result (24 Nov): 71 live 🟢 picks said 89%, won 90% (Wilson 95% 81–95%). Calibrated on average, but the Brier
   score equals the baseline: inside the 85–96% band the exact number does not yet separate winners from losers.
+
+## Step 4 result (112,521 league matches, Jul 2017 – Nov 2026, walk-forward, both eras)
+- Overall correlation 0.60 (team to score) to 0.85 (wins), but in the zone where we pick (either 80%+) only 0.10–0.20:
+  at the top the two witnesses disagree often, so "both agree" is a real filter, not a repeat.
+- Agreement wins more: Over 1.5 both 85% won 85% v model-only 82% v bot-only 79%; home to score 91% v 87% v 80%;
+  away to score 89% v 83% v 75%. Same pattern before and after Jul 2025.
+- The model is the stronger witness (bot-only is clearly worst); the bot still adds a little (likelihood-ratio 24–93).
+- Over 1.5 "both 85%+" says 88% but wins 85%: 3 points too confident on this sample (main leagues).
+- For a fair-price number, the average of the two (Over 1.5 / 2.5) or the model alone (team to score, wins) scores best on Brier;
+  the "lower of the two" is a good filter but not the best probability.
