@@ -73,8 +73,33 @@ def band(table, fo):
     return next((v for lo, hi, v in table if lo < fo <= hi), 0)
 
 
-def candidates(D):
-    """Every market of every game with (bot, model, won), as the live engine sees it (before its pass rules)."""
+def wf_bands(m):
+    """Price-band hit rates learned WALK-FORWARD: for season S, each band's rate uses only seasons before S
+    (the live tables WG.HCP3 / DC15 were built with all history in view). Returns {(table, season, band_index): rate}."""
+    x = m[(m.odds_h > 1) & (m.odds_a > 1)].copy()
+    x['season'] = season_of(x.date); hfav = x.odds_h <= x.odds_a; fo = np.minimum(x.odds_h, x.odds_a)
+    fav = np.where(hfav, x.hg, x.ag); dog = np.where(hfav, x.ag, x.hg)
+    out = {}
+    for name, table, won in (('hcp', WG.HCP3, fav - dog <= 2), ('dc', WG.DC15, (fav >= dog) & (x.hg + x.ag >= 2))):
+        for i, (lo, hi, _) in enumerate(table):
+            inb = (fo > lo) & (fo <= hi)
+            for S in sorted(x.season.unique()):
+                past = inb & (x.season < S)
+                if past.sum() >= 200:
+                    out[(name, S, i)] = float(won[past].mean())
+    return out
+
+
+def band_wf(B, name, table, season, fo):
+    for i, (lo, hi, _) in enumerate(table):
+        if lo < fo <= hi:
+            return B.get((name, season, i), 0)
+    return 0
+
+
+def candidates(D, B=None):
+    """Every market of every game with (bot, model, won), as the live engine sees it (before its pass rules).
+    B = walk-forward band rates (else the live tables)."""
     rows = []
     for r in D.itertuples():
         h, a = r.hg, r.ag
@@ -82,10 +107,11 @@ def candidates(D):
              'o15': (r.b_o15, r.m_o15, h + a >= 2), 'hsc': (r.b_hsc, r.m_hsc, h >= 1), 'asc': (r.b_asc, r.m_asc, a >= 1)}
         if r.odds_h == r.odds_h and r.odds_a == r.odds_a and r.odds_h and r.odds_a:
             hfav = r.odds_h <= r.odds_a; fo = min(r.odds_h, r.odds_a); fav, dog = (h, a) if hfav else (a, h)
-            hb = band(WG.HCP3, fo)
+            S = r.date.year - (r.date.month < 7)
+            hb = band_wf(B, 'hcp', WG.HCP3, S, fo) if B is not None else band(WG.HCP3, fo)
             if hb:
                 o['hcp'] = (hb, 1 - (r.hm3 if hfav else r.am3), fav - dog <= 2)
-            db = band(WG.DC15, fo)
+            db = band_wf(B, 'dc', WG.DC15, S, fo) if B is not None else band(WG.DC15, fo)
             if db:
                 o['dc'] = (db, r.h1x if hfav else r.a1x, fav >= dog and h + a >= 2)
         for k, (b, mm, won) in o.items():
@@ -131,17 +157,23 @@ def main():
     m = load()
     D = m.join(bot(m)).join(model(m))
     D = D[D.date >= '2017-07-01']
-    C = candidates(D)
+    C = candidates(D, wf_bands(m))                                # price bands learned from earlier seasons only
     C = C.join(D[['date', 'time']], on='g'); C['season'] = season_of(C.date)
     P = apply_rule(C)
     seasons = sorted(P.season.unique())
     L = ['# Walk-forward backtest of the whole 🟢 rule (auditor step 5)', '',
          f'_Built {pd.Timestamp.utcnow():%Y-%m-%d %H:%M} UTC · {len(D):,} league matches, Jul 2017 – {D.date.max():%b %Y} · '
-         'every number rebuilt from games played BEFORE kick-off · "said" = the 🟢 number (lower of bot and model)._', '',
+         'every number rebuilt from games played BEFORE kick-off, price-band rates included (learned from earlier seasons only) · "said" = the 🟢 number (lower of bot and model)._', '',
          '## 1. Season by season (the live rule, unchanged)', '', '| Season | Picks | Said | Won | Wilson 95% | Gap |', '|---|---|---|---|---|---|']
     for s in seasons:
         L.append(f'| {s}/{str(s + 1)[2:]} | ' + line(P[P.season == s]) + ' |')
     L.append('| **all** | ' + line(P) + ' |')
+    Q = apply_rule(C[~C.kind.isin(['hcp', 'dc'])])
+    L += ['', '**Without the price-band markets** (handicap +3 and win-or-draw & Over 1.5 left out, so every pick rests on bot + model alone):', '',
+          '| Season | Picks | Said | Won | Wilson 95% | Gap |', '|---|---|---|---|---|---|']
+    for s_ in seasons:
+        L.append(f'| {s_}/{str(s_ + 1)[2:]} | ' + line(Q[Q.season == s_]) + ' |')
+    L.append('| **all** | ' + line(Q) + ' |')
     L += ['', '**By market (all seasons):**', '', '| Market | Picks | Said | Won | Wilson 95% | Gap |', '|---|---|---|---|---|---|']
     for k in LABEL:
         p = P[P.kind == k]

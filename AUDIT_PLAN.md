@@ -8,7 +8,7 @@ One step at a time; each needs Bayo's OK before the next.
 | 2 | **Closing-line value (CLV)** from SportyBet's own prices (`audit/clv.py`) | Does the price move toward our pick before kickoff? | ✅ built 24 Nov, collecting |
 | 3 | **Calibration** per market (`audit/calibrate.py`): bands, Brier, Wilson + day-block bootstrap | When we say 85%, do 85% win? | ✅ built 24 Nov |
 | 4 | **Bot v model: two witnesses or one?** (`audit/witnesses.py`, `audit/WITNESSES.md`) | Are the two witnesses independent, or one witness twice? | ✅ done 24 Nov |
-| 5 | Walk-forward backtest (train seasons 1..n, predict n+1) | Out-of-sample proof | |
+| 5 | **Walk-forward backtest of the whole 🟢 rule** (`audit/walkforward.py`, `audit/WALKFORWARD.md`) | Out-of-sample proof | ✅ done 24 Nov |
 | 6 | CUSUM / Page-Hinkley drift alarm instead of the fixed 8 points | Is the drift alarm more than noise? | |
 | 7 | Market-implied third witness (de-vigged closing odds) | Do we beat the market's own number? | |
 | 8 | Pre-registered test: next 500 🟢 picks, hit rate X% ± Y | No moving the goalposts | |
@@ -45,3 +45,11 @@ One step at a time; each needs Bayo's OK before the next.
 - Over 1.5 "both 85%+" says 88% but wins 85%: 3 points too confident on this sample (main leagues).
 - For a fair-price number, the average of the two (Over 1.5 / 2.5) or the model alone (team to score, wins) scores best on Brier;
   the "lower of the two" is a good filter but not the best probability.
+
+## Step 5 result (112,521 league matches, Jul 2017 – Nov 2026; every number, price bands included, from earlier games only)
+- Live rule, unchanged: 80,729 picks, said 90%, won 92% (91–92%), every season 91–92%. Stable, slightly under-confident.
+- 91% of those picks are underdog +3; without the price-band markets: 7,947 picks, said 89%, won 90% (89–91%), every season 88–92%.
+- Strict hold-out (bar learned from earlier seasons only): 70,025 picks won 91% — no hindsight effect.
+- Over 1.5 is the one weak market: said 90%, won 86% (83–88%), 4 points over-confident (step 4 found the same).
+- 3.00 tickets (fair legs, kick-off order): should land 33%, landed 38% (37–39%).
+- Hit rate is not profit: SportyBet already prices underdog +3 at 93–98% (price checks, 23 Nov). The money question is steps 2 and 7.
