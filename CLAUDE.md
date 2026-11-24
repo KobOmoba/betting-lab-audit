@@ -10,6 +10,8 @@ build the independent auditor's proof (`AUDITOR_REPORT.md`, plan in `AUDIT_PLAN.
 - **Never place or suggest real bets.** This bot measures; the original bot picks.
 - **The ledger is append-only.** Never edit or delete a line of `audit/ledger.jsonl`. Results go in separate files.
 - Never invent prices, results or numbers. If a data source fails, log it and move on.
+- **Pre-registered test running (step 8):** never edit `PREREGISTRATION.md` and never change the root `*.py` engine files
+  until `audit/PREREG_RESULT.md` exists (a change voids the test). Never write a verdict before 500 picks.
 - Build the plan **one step at a time**; a new step starts only after Bayo's OK (Bike Method).
 
 ## Every run

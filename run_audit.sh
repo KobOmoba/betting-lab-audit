@@ -20,3 +20,4 @@ python3 audit/calibrate.py settle || echo "settling from FotMob failed (see abov
 python3 audit/calibrate.py verify
 python3 audit/calibrate.py report || true
 python3 audit/drift.py live || true        # step 6: CUSUM drift alarm on live picks
+python3 audit/prereg.py || true            # step 8: pre-registered test, progress only until 500 picks

@@ -11,7 +11,7 @@ One step at a time; each needs Bayo's OK before the next.
 | 5 | **Walk-forward backtest of the whole 🟢 rule** (`audit/walkforward.py`, `audit/WALKFORWARD.md`) | Out-of-sample proof | ✅ done 24 Nov |
 | 6 | **CUSUM drift alarm** v the fixed 8 points (`audit/drift.py`, `audit/DRIFT.md`) | Is the drift alarm more than noise? | ✅ done 24 Nov |
 | 7 | **The market as third witness** (`audit/market.py`, `audit/MARKET.md`) | Do we beat the market's own number? | ✅ done 24 Nov |
-| 8 | Pre-registered test: next 500 🟢 picks, hit rate X% ± Y | No moving the goalposts | |
+| 8 | **Pre-registered test** of the next 500 🟢 picks (`PREREGISTRATION.md`, `audit/prereg.py`) | No moving the goalposts | ✅ registered 24 Nov, running |
 
 ## Step 1 details
 - Every market the engine judges for a game is frozen **before kickoff**: the chosen 🟢, other markets that passed,
@@ -70,3 +70,7 @@ One step at a time; each needs Bayo's OK before the next.
 - Over 1.5: we say 90%, the market says 85%, it wins 86% — the market is right.
 - Just following the market's own 85%+ outcomes returns as much as our picks at the fair close. Verdict: the 🟢 picks are
   SAFE but carry no edge over the closing price; profit can only come from prices above fair (CLV, acca bonus).
+
+## Step 8
+- Six predictions (H1–H6) written before any of the picks exist; sample = the first 500 settled chosen ledger picks from
+  25 Nov; engine fingerprint frozen. Progress only in `audit/PREREG_STATUS.md`; one final verdict at 500 (`audit/PREREG_RESULT.md`).
