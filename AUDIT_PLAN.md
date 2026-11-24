@@ -6,7 +6,7 @@ One step at a time; each needs Bayo's OK before the next.
 |---|------|--------------------|--------|
 | 1 | **Frozen pre-kickoff ledger + shadow ledger** (`audit/ledger.py`) | Can you prove picks were made before kickoff? Do rejected picks do worse than accepted ones? | ✅ built 24 Nov |
 | 2 | **Closing-line value (CLV)** from SportyBet's own prices (`audit/clv.py`) | Does the price move toward our pick before kickoff? | ✅ built 24 Nov, collecting |
-| 3 | Calibration per market: reliability curve, Brier score, Wilson / block-bootstrap ranges | When we say 85%, do 85% win? | |
+| 3 | **Calibration** per market (`audit/calibrate.py`): bands, Brier, Wilson + day-block bootstrap | When we say 85%, do 85% win? | ✅ built 24 Nov |
 | 4 | Bot v model correlation (rank correlation, scatter) | Are the two witnesses independent, or one witness twice? | |
 | 5 | Walk-forward backtest (train seasons 1..n, predict n+1) | Out-of-sample proof | |
 | 6 | CUSUM / Page-Hinkley drift alarm instead of the fixed 8 points | Is the drift alarm more than noise? | |
@@ -28,3 +28,10 @@ One step at a time; each needs Bayo's OK before the next.
 - Snapshots are hash-chained in `audit/prices.jsonl` (`python3 audit/clv.py verify`).
 - **1xBet:** its public pages load, but prices sit behind a Cloudflare bot check, so a headless browser sees no odds. Not bypassed (their protection). Revisit only with a legitimate route.
 - First run 24 Nov: 23 markets tracked on 15 games, 16 priced (the rest not offered / game not listed).
+
+## Step 3 details
+- Two samples, never mixed: **A)** the original's sent 🟢 lists (bot % and model % printed before kick-off) joined with
+  their results; **B)** every frozen ledger market (chosen and shadow) settled from FotMob into `audit/results.jsonl`
+  (hash-chained; the ledger is never touched). Report: `audit/CALIBRATION.md`.
+- First result (24 Nov): 71 live 🟢 picks said 89%, won 90% (Wilson 95% 81–95%). Calibrated on average, but the Brier
+  score equals the baseline: inside the 85–96% band the exact number does not yet separate winners from losers.

@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # AUDIT BOT daily run. Refresh data (no Telegram: the copy's sender is locked), freeze today's judgements, verify,
 # then read SportyBet's price for every tracked market (step 2, CLV flag prices). Closing prices: audit/clv.py close.
+# Step 3: settle frozen markets from FotMob and write audit/CALIBRATION.md.
 # Usage: bash run_audit.sh [--tonight]
 set -e
 cd "$(dirname "$0")"
@@ -15,3 +16,6 @@ python3 audit/ledger.py summary "$DAY"
 python3 audit/clv.py flag "$DAY" || echo "SportyBet flag prices failed (see above)"
 python3 audit/clv.py verify
 python3 audit/clv.py report || true
+python3 audit/calibrate.py settle || echo "settling from FotMob failed (see above)"
+python3 audit/calibrate.py verify
+python3 audit/calibrate.py report || true
