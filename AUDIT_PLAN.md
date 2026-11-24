@@ -10,7 +10,7 @@ One step at a time; each needs Bayo's OK before the next.
 | 4 | **Bot v model: two witnesses or one?** (`audit/witnesses.py`, `audit/WITNESSES.md`) | Are the two witnesses independent, or one witness twice? | ✅ done 24 Nov |
 | 5 | **Walk-forward backtest of the whole 🟢 rule** (`audit/walkforward.py`, `audit/WALKFORWARD.md`) | Out-of-sample proof | ✅ done 24 Nov |
 | 6 | **CUSUM drift alarm** v the fixed 8 points (`audit/drift.py`, `audit/DRIFT.md`) | Is the drift alarm more than noise? | ✅ done 24 Nov |
-| 7 | Market-implied third witness (de-vigged closing odds) | Do we beat the market's own number? | |
+| 7 | **The market as third witness** (`audit/market.py`, `audit/MARKET.md`) | Do we beat the market's own number? | ✅ done 24 Nov |
 | 8 | Pre-registered test: next 500 🟢 picks, hit rate X% ± Y | No moving the goalposts | |
 
 ## Step 1 details
@@ -62,3 +62,11 @@ One step at a time; each needs Bayo's OK before the next.
 - Power on a real slump (odds halved: 90% → 82%): CUSUM catches it in ~95 picks (~5 live days), the old rule in ~44
   (~2 days) but at 30× the false alarms.
 - Live CUSUM runs every audit run (`audit/drift.py live`, bottom of DRIFT.md). Suggestion for Bayo: replace the 8-point rule.
+
+## Step 7 result (40,699 walk-forward 🟢 picks with closing prices, 2019–2026; 88% Pinnacle close)
+- The closing market is the best-calibrated witness (Brier: market 0.0759 · 🟢 number 0.0769 · model 0.0772).
+- Once the closing price is known, our model adds nothing useful (weight −0.14: when we rate higher than the market we are
+  slightly over-confident) and the bot adds nothing (likelihood-ratio 0.1).
+- Over 1.5: we say 90%, the market says 85%, it wins 86% — the market is right.
+- Just following the market's own 85%+ outcomes returns as much as our picks at the fair close. Verdict: the 🟢 picks are
+  SAFE but carry no edge over the closing price; profit can only come from prices above fair (CLV, acca bonus).
