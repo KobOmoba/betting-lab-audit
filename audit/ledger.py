@@ -67,8 +67,12 @@ def engine_version():
 def freeze(day, tonight=False):
     sys.path.insert(0, ROOT); os.chdir(ROOT)
     import one_list as OL
-    OL.AUDIT.clear()
+    OL.AUDIT.clear(); OL.AUDIT_GAMES.clear()
     OL.main(day, send=False, tonight=tonight)
+    gp = os.path.join(ROOT, 'audit', f'games_{day}.json')          # favourite side + BetExplorer id per game (for price snapshots)
+    games = json.load(open(gp)) if os.path.exists(gp) else {}
+    games.update({f'{h}|{a}': v for (h, a), v in OL.AUDIT_GAMES.items()})
+    json.dump(games, open(gp, 'w'), indent=0, ensure_ascii=False)
     entries = read()
     ok, msg = verify(entries)
     if not ok:

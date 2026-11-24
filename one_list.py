@@ -15,6 +15,7 @@ import green_list as GL, world_green as WG, daily_list as DL, settle_mood as S
 HERE = os.path.dirname(os.path.abspath(__file__))
 import re
 CUPS = re.compile(r'champions-league|europa|conference-league|libertadores|sudamericana|cup|copa-(?!de-primera)|coupe|pokal|coppa|afc|caf|concacaf|club-world', re.I)
+AUDIT_GAMES = {}   # audit copy: (home, away) -> BetExplorer match id, favourite side, kick-off (for price snapshots)
 AUDIT = []   # audit copy: every market judged (passed or not), for the frozen ledger (audit/ledger.py)
 KINDS = ('hwin', 'awin', 'o25', 'o15', 'hsc', 'asc', 'hcp', 'dc')
 
@@ -75,7 +76,7 @@ def source_world(day, now, tonight):
         dbv = next((v for lo, hi, v in WG.DC15 if lo < fo <= hi), 0)
         if dbv:
             o['dc'] = (dbv, P['h1x_o15'] if hfav else P['a1x_o15'], None)
-        out.append(dict(ko=r['ko'], league=r['league'], home=r['home'], away=r['away'], opts=o, two={'h': bh['two'], 'a': ba['two']}, hfav=hfav, src='world'))
+        out.append(dict(ko=r['ko'], league=r['league'], home=r['home'], away=r['away'], opts=o, two={'h': bh['two'], 'a': ba['two']}, hfav=hfav, src='world', mid=r.get('mid')))
     return out
 
 
@@ -101,7 +102,7 @@ def cup_game(D, r):
         o['dc'] = (v, bf['nl_o15'], None)
     if not o:
         return None
-    return dict(ko=r['ko'], league=r['league'], home=r['home'], away=r['away'], opts=o, two={'h': bh['two'], 'a': ba['two']}, hfav=hfav, src='cup')
+    return dict(ko=r['ko'], league=r['league'], home=r['home'], away=r['away'], opts=o, two={'h': bh['two'], 'a': ba['two']}, hfav=hfav, src='cup', mid=r.get('mid'))
 
 
 def merge(A, B):
@@ -147,6 +148,7 @@ def main(day, send=False, tonight=False):
         tok = lambda n: [w for w in n.replace('.', ' ').split() if len(w) >= 4]
         if any(any(w in ln for w in tok(g['home'])) and (any(w in ln for w in tok(g['away'])) or not tok(g['away'])) for ln in sent_before.splitlines()):
             continue                                               # already sent (late kick-off from yesterday's list)
+        AUDIT_GAMES[(g['home'], g['away'])] = dict(mid=g.get('mid'), hfav=g.get('hfav', True), ko=g['ko'].isoformat(), league=g['league'], src=g['src'])
         ok = []
         for k, (b, m, od) in g['opts'].items():
             key = label(k, g)

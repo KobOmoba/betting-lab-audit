@@ -5,7 +5,7 @@ One step at a time; each needs Bayo's OK before the next.
 | # | Step | Auditor's question | Status |
 |---|------|--------------------|--------|
 | 1 | **Frozen pre-kickoff ledger + shadow ledger** (`audit/ledger.py`) | Can you prove picks were made before kickoff? Do rejected picks do worse than accepted ones? | ✅ built 24 Nov |
-| 2 | Closing-line value (CLV) vs Pinnacle / Betfair closing prices (football-data) | Does the price move toward our pick before kickoff? | next |
+| 2 | **Closing-line value (CLV)** from SportyBet's own prices (`audit/clv.py`) | Does the price move toward our pick before kickoff? | ✅ built 24 Nov, collecting |
 | 3 | Calibration per market: reliability curve, Brier score, Wilson / block-bootstrap ranges | When we say 85%, do 85% win? | |
 | 4 | Bot v model correlation (rank correlation, scatter) | Are the two witnesses independent, or one witness twice? | |
 | 5 | Walk-forward backtest (train seasons 1..n, predict n+1) | Out-of-sample proof | |
@@ -20,3 +20,11 @@ One step at a time; each needs Bayo's OK before the next.
   Tamper tests: `python3 audit/test_ledger.py` (changed number, re-hash, deletion, after-kickoff all caught).
 - Every day's commit puts the chain head on GitHub, whose server time is the outside witness.
 - First run 24 Nov (late, many games already started): 180 entries, 4 chosen, 176 shadow.
+
+## Step 2 details (Bayo 24 Nov: "use Playwright directly, read-only, on SportyBet and 1xBet")
+- **Flag price:** right after each freeze, SportyBet's public match page is read (Playwright, no login) for every chosen/passing market and every near-miss with bot and model both 80%+.
+- **Closing price:** the bot stays on and reads the same market ~20 min before each kick-off.
+- **CLV = flag price ÷ closing price − 1.** Same bookmaker, same market, no model in between. Report: `audit/CLV.md` (chosen v shadow, by market, bootstrap 95% range).
+- Snapshots are hash-chained in `audit/prices.jsonl` (`python3 audit/clv.py verify`).
+- **1xBet:** its public pages load, but prices sit behind a Cloudflare bot check, so a headless browser sees no odds. Not bypassed (their protection). Revisit only with a legitimate route.
+- First run 24 Nov: 23 markets tracked on 15 games, 16 priced (the rest not offered / game not listed).
