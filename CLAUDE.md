@@ -5,6 +5,9 @@ build the independent auditor's proof (`AUDITOR_REPORT.md`, plan in `AUDIT_PLAN.
 
 ## Hard rules (Bayo, 24 Nov 2026: "no disruption or conflict")
 - **Never touch the original bot**: never edit, commit or push to `KobOmoba/aios`, never change its scheduled tasks.
+  **Reading aios is allowed only for the council audit** (Bayo 25 Nov: "always Update"): keep a read-only clone at
+  `/home/user/aios-ro` (if missing: attach KobOmoba/aios with add_repo, access read, then
+  `git clone --depth 1 https://github.com/KobOmoba/aios /home/user/aios-ro`; else `git -C /home/user/aios-ro pull -q`).
 - **Never message Bayo's Telegram.** `common.telegram()` is locked; messages go to `audit/outbox.txt`.
   Only Bayo can unlock it (`AUDIT_TELEGRAM_OK=1`), and every message then starts with `[AUDIT BOT]`.
 - **Never place or suggest real bets.** This bot measures; the original bot picks.
@@ -15,14 +18,16 @@ build the independent auditor's proof (`AUDITOR_REPORT.md`, plan in `AUDIT_PLAN.
 - Build the plan **one step at a time**; a new step starts only after Bayo's OK (Bike Method).
 
 ## Every run
+0. Refresh the read-only aios clone (see Hard rules) so the council mirror is current.
 1. `bash run_audit.sh` (morning) or `bash run_audit.sh --tonight` (after 15:00 Nigeria time): refreshes data, freezes
    today's judgements, verifies the chain, reads SportyBet's flag prices.
 2. Commit + push to `main`: `git add -A && git commit -m "audit: <date>" && git push origin HEAD:main`.
-3. **Closing prices (step 2): stay on after the push.** Run `python3 audit/clv.py close --until-utc 17:35` (morning run)
-   or `python3 audit/clv.py close` (tonight run) as a background command with a 2-hour limit. When it ends without
+3. **Closing prices (step 2 + council audit): stay on after the push.** Run `python3 audit/clv.py close --until-utc 17:35` (morning run)
+   or `python3 audit/clv.py close` (tonight run) as a background command with a 2-hour limit, and in parallel the same for
+   `python3 audit/council_audit.py close` (same `--until-utc` rule); each restarts until it prints `DONE`. When it ends without
    printing `DONE`, start it again; stop once it prints `DONE`. Wait for the background command; don't poll with sleep.
    Then `python3 audit/clv.py verify`, `python3 audit/clv.py report`, commit ("audit: <date> closing prices") and push.
-4. If `audit/ledger.py verify` or `audit/clv.py verify` says BROKEN: never repair the file. Write the message into
+4. If `audit/ledger.py verify`, `audit/clv.py verify` or `audit/council_audit.py verify` says BROKEN: never repair the file. Write the message into
    `audit/ALERT.md`, commit, push, stop.
 
 ## Websites

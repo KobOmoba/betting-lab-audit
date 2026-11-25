@@ -74,3 +74,11 @@ One step at a time; each needs Bayo's OK before the next.
 ## Step 8
 - Six predictions (H1–H6) written before any of the picks exist; sample = the first 500 settled chosen ledger picks from
   25 Nov; engine fingerprint frozen. Progress only in `audit/PREREG_STATUS.md`; one final verdict at 500 (`audit/PREREG_RESULT.md`).
+
+## Council audit (Bayo 25 Nov: "add a separate council audit to the audit copy and always Update")
+- The live list is now the MARKET COUNCIL (aios council.py), built after this copy's 24 Nov snapshot, so step 8 does not test it.
+- `audit/sync_council.sh` mirrors the original's live code (read-only aios clone) into `audit/live/` every run, Telegram locked
+  (sync refuses to finish if any send route is open). `audit/council_audit.py` freezes EVERY council bid before kick-off
+  (hash-chained, council version on each), reads closing prices for chosen legs, settles from FotMob, reports `audit/COUNCIL_AUDIT.md`.
+- Pre-registered: `COUNCIL_PREREG.md` (C1–C5: 300 🟢, 100 💎).
+- First freeze 25 Nov: 172 bids, 6 chosen (4 🟢 — 3 of them without a market check — and 2 💎), version 4a2f64c6b5b2.

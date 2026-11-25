@@ -11,6 +11,8 @@ if [ "$1" != "--tonight" ]; then
   python3 daily_model.py || echo "daily_model failed (see above)"
 fi
 python3 audit/ledger.py freeze "$DAY" $1
+# Council audit (Bayo 25 Nov: "add a separate council audit ... and always Update"): mirror the live council, freeze every bid
+bash audit/sync_council.sh && python3 audit/council_audit.py freeze "$DAY" $1 || echo "council audit failed (see above)"
 python3 audit/ledger.py verify
 python3 audit/ledger.py summary "$DAY"
 python3 audit/clv.py flag "$DAY" || echo "SportyBet flag prices failed (see above)"
@@ -25,3 +27,6 @@ python3 audit/sharp_close.py 2>/dev/null || true   # 2nd review: SportyBet flag 
 python3 audit/bonus.py >/dev/null 2>&1 || true      # 2nd review: pre-registered bonus break-even (BONUS_PREREG.md)
 # World data fix (Bayo 25 Nov): rebuild this season's world results every Sunday night, after the day's work
 if [ "$1" = "--tonight" ] && [ "$(date -u +%u)" = "7" ]; then bash audit/world_refresh.sh --weekly || echo "world refresh failed (see above)"; fi
+python3 audit/council_audit.py settle || true
+python3 audit/council_audit.py verify
+python3 audit/council_audit.py report >/dev/null || true

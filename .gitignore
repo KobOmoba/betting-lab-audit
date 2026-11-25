@@ -3,3 +3,6 @@ __pycache__/
 data/matches.db
 data_hist/
 audit/work/
+audit/live/
+data/consensus_*.json
+data/sb_search_*.json
