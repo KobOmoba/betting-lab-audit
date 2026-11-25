@@ -1,6 +1,6 @@
 # Council audit (the list Bayo receives)
 
-_Updated 2026-11-25 09:56 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
+_Updated 2026-11-25 11:15 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
 
 - **🟢 chosen legs:** 4 frozen, none settled yet
 - **   🟢 with a market check:** 1 frozen, none settled yet
