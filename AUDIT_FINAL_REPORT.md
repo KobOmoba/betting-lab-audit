@@ -14,6 +14,8 @@ Covers the independent auditor's five reviews, everything built and found, the c
 | Your decisions A–G applied to the original bot | ✅ **Done**, live from the 25 Nov 11:17 run |
 | The auditor's third review (verdicts, robustness, execution) | ✅ **Answered** (25 Nov): section 10 |
 | The auditor's fourth review (capturability, fair-price bias, fallback) | ✅ **Answered** (25 Nov): section 11 |
+| The auditor's fifth review (power switch, decision chain) | ✅ **Answered** (25 Nov): section 12 |
+| Owner's tests after review 5 (power dry run, the price question, third witness) | ✅ **Done** (25 Nov): section 13 |
 | Council audit (the list you receive) | ✅ **Built** (25 Nov): runs on every audit run |
 | World data for the audit copy | ✅ **Finished** (25 Nov): 66,250 games this season |
 | Proof tests that need real games | ⏳ **Running**: verdicts in a few weeks (section 6) |
@@ -187,3 +189,32 @@ Details: `audit/REVIEW4.md`, `LINESHOP_PREREG_ADDENDUM.md`.
 | 5 | Conditional chain | Written (CHAIN_PREREG.md): paper line-shop → 20-leg minimum-stake capturability trial placed by Bayo himself → Bayo decides. Each link needs Bayo's written OK |
 
 **Decision waiting for Bayo:** switch the original bot to the power method (the auditor recommends yes), with the side-by-side check running in the audit copy.
+
+---
+
+## 13. After the fifth review: tests asked for by the owner (25 Nov)
+
+**A. Power method dry run** (`audit/POWER_DRYRUN.md`): two copies of the live council, games of 26 Nov, same prices; only the margin removal differs. Market chance moved −3.6 to +4.0 points (favourites up, long shots down); **picks identical**; no bid crossed the 🟢 or 💎 line. One day cannot show better prediction; the keep/revert rule (`POWER_SWITCH_PREREG.md`) needs 4 weeks side by side. **Found:** a present-bot 🟢 leg (Barcelona SC v Ind. del Valle, Ecuador) was matched to SportyBet's "Barcelona v Celta" at 3.00, a different match. Reported to the original bot's chat.
+
+**B. "No ticket" on 25 Nov evening is the council working, not broken.** 166 bids across 28 games; 22 legs reached 85%, but SportyBet paid 1.02–1.13 on them, below fair (e.g. Inter to score: chance 88–92%, paid 1.05, fair about 1.09). Only 1 leg was fairly priced. The pre-audit value formula gives the same single leg, so the audit's changes did not cause it.
+
+**C. The owner's question: "is Team A to win at this price a good deal?"** The council bids only at 85%+, so a 60–70% favourite is never asked. On 25 Nov, from 6 Nigerian bookmakers: **Inter to win 1.47** (chance 68%, fair 1.48, SportyBet best price) and **Bayern to win at Lille 1.65** (chance 60%, fair 1.66). Both fair; with the favourite bias of the fair-price method, both slightly better than fair.
+
+**D. "Am I letting my opponent tell me the value?"** No: the market's number is accepted only because it was checked against 112,521 final scores (said 87% → won 88–89%; 92% → 94%), and where it is wrong (strong favourites, 2–5 points too low) is exactly where the audit hunts.
+
+**E. Third witness, "our analysis"** (owner: "Keep our own analysis as the 3rd after the model, the bot"), `audit/ANALYSIS_WITNESS.md`. Form (last 19), home team's last 10 home games, away team's last 10 away games, last 6; walk-forward on 83,411 league games, 2019–2026:
+
+| Witness | Brier, home win | Brier, away win |
+|---|---|---|
+| Market (power) | **0.2186** | **0.1895** |
+| Model | 0.2262 | 0.1954 |
+| Our analysis | 0.2283 | 0.1971 |
+| Bot | 0.2352 | 0.2030 |
+
+- Calibrated (said 64% → won 64%; 74% → 77%). Better than the bot, slightly behind the model; the market stays best.
+- Once model, bot and market are known it still adds a little (likelihood-ratio 4.6 home, 5.2 away), with a **negative** weight: the market **over-reacts to form**. Small and borderline; it needs live confirmation before anything is built on it.
+- **Next (owner's OK pending):** add it to the live council as the third witness, starting with the "Team A beats Team B, at what price?" question.
+
+**Questions for the auditor:**
+- **Q1.** Is a small contrarian form signal (market over-reacts to form) worth a pre-registered live test?
+- **Q2.** Should win markets at 60–85% be judged only on price (market fair v SportyBet), with our three witnesses as a safety screen?
