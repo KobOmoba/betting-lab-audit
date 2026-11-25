@@ -1,7 +1,7 @@
 # Betting bot audit: final report
 
 **25 November 2026 · prepared for Bayo · paper money research**
-Covers the independent auditor's three reviews, everything built and found, the changes applied to the original bot, and the proof tests still running. Detailed numbers: `AUDIT_PLAN.md`, `AUDIT_OUTCOME.md` and the `audit/` reports in this repo.
+Covers the independent auditor's four reviews, everything built and found, the changes applied to the original bot, and the proof tests still running. Detailed numbers: `AUDIT_PLAN.md`, `AUDIT_OUTCOME.md` and the `audit/` reports in this repo.
 
 ---
 
@@ -13,6 +13,7 @@ Covers the independent auditor's three reviews, everything built and found, the 
 | The auditor's second review (deeper cuts, bonus model, cup root cause, second referee) | ✅ **Finished** (25 Nov) |
 | Your decisions A–G applied to the original bot | ✅ **Done**, live from the 25 Nov 11:17 run |
 | The auditor's third review (verdicts, robustness, execution) | ✅ **Answered** (25 Nov): section 10 |
+| The auditor's fourth review (capturability, fair-price bias, fallback) | ✅ **Answered** (25 Nov): section 11 |
 | Council audit (the list you receive) | ✅ **Built** (25 Nov): runs on every audit run |
 | World data for the audit copy | ✅ **Finished** (25 Nov): 66,250 games this season |
 | Proof tests that need real games | ⏳ **Running**: verdicts in a few weeks (section 6) |
@@ -117,7 +118,7 @@ Covers the independent auditor's three reviews, everything built and found, the 
   kick-off. They are now **excluded** from CLV, and closing prices are pushed to GitHub straight after each read.
   Long "stay on" runs, now including the council audit, share the same limit as everything else.
 - **The comparison site is for sale** and may disappear; it covers only the top 5 European leagues and match markets. It feeds only the
-  Nigerian price comparison (the CLV referee is football-data). No tested free fallback yet; Oddspedia is the candidate.
+  Nigerian price comparison (the CLV referee is football-data). Backup **tested and running**: Sporelo (6 Nigerian books, every book's price).
 - **Small samples:** every live number above is too small to judge yet. That is why the tests are pre-registered.
 
 ---
@@ -154,3 +155,21 @@ Covers the independent auditor's three reviews, everything built and found, the 
 | 7 | Same caveat for good news | Correlations 0.13–0.28 and the two-witness gains (+3.9 to +10.6 points) have tight ranges in main leagues; untested in world leagues and cups |
 
 **Corrections we made to the review:** the 11–20% figure is world bookmakers, not the Nigerian ones; a price above the sharp fair price is already positive expectation (the bookmaker's own margin no longer matters); the 24 Nov prices were read on time. Details: `audit/REVIEW3.md`.
+
+---
+
+## 11. The auditor's fourth review (25 Nov), in short
+
+> **The project's future hinges on one question: is the world best-price edge capturable at Nigerian books, at usable stakes,
+> without account limits?**
+
+| # | Ask | Answer |
+|---|---|---|
+| 1 | Capturability | Now logged: every Nigerian book's price, re-read ~20 min before kick-off (still there?), outlier flags. **Stake limits and account limits cannot be logged on paper**; that needs a small real-money trial, Bayo's decision, only if line-shopping passes |
+| 2 | Fair-price bias v Decision C | Measured on 151,298 matches: the method used now under-rates strong favourites by 2–5 points; the power method is within ~1 point. **C stands** (derived from real results, not fair price). Switching the bot's value formula to the power method is **for Bayo to approve** |
+| 3 | Execution and pruning rules | Execution rule pre-registered (best non-outlier book, flat stake, fallback at close). Pruning rule was already fixed (per-bot Brier v market, Holm) |
+| 4 | Test the fallback now | Oddspedia blocks automated reading (ruled out). **Sporelo works** (public, 6 books, all markets we need except team totals) and runs in parallel from today |
+| 5 | Full calibration matrix | Already published: `audit/DEEPER.md` section C (6 markets × 8 bands × 4 witnesses) |
+
+**One decision for Bayo (no rush):** switch the bot's market number to the power method, which is better calibrated on short prices.
+Details: `audit/REVIEW4.md`, `LINESHOP_PREREG_ADDENDUM.md`.

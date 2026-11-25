@@ -32,6 +32,8 @@ build the independent auditor's proof (`AUDITOR_REPORT.md`, plan in `AUDIT_PLAN.
 
 ## Websites
 - SportyBet: public pages only, through `audit/sb_fetch.js` (Playwright). No login, no account, no bets.
+- Sporelo (m.sporelo.com): public pages only, through `audit/sporelo_fetch.js` (backup Nigerian prices, 6 books). No login.
+- Oddspedia: Cloudflare bot check; not read.
 - 1xBet: prices sit behind a Cloudflare bot check. Do **not** try to get around it; 1xBet is not read.
 
 ## Owner

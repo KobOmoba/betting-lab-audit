@@ -127,6 +127,11 @@ def close(until_utc=None):
             recs.append(dict(taken_utc=now().isoformat(timespec='seconds'), entry=e['hash'], ko=e['ko'], market=e['market'], odds=odds))
         CH.append(PRICES, PF, recs)
         CH.witness(['audit/council_prices.jsonl'], f'audit: council closing prices {now():%Y-%m-%d %H:%M} UTC')
+        try:                                   # capturability: every Nigerian bookmaker's price again, ~20 min before kick-off
+            import sporelo as SP
+            SP.read(batch, 'close')
+        except Exception as x:
+            print('sporelo close failed:', x, flush=True)
         print(f'council close: {len(recs)} legs read at {now():%H:%M} UTC', flush=True)
 
 
@@ -210,6 +215,11 @@ def report():
          '## By council version', '']
     for ver in sorted({e['version'] for e in E}):
         L.append(line(f'version {ver}', [e for e in E if e['version'] == ver and e['status'] != 'bid']))
+    try:
+        import sporelo as SP
+        L += ['', '## Every Nigerian bookmaker (Sporelo backup; LINESHOP_PREREG.md)', ''] + SP.report()
+    except Exception:
+        pass
     L += ['', '## Per council member (each market bot, every settled bid; rules: COUNCIL_MEMBERS_PREREG.md)', '',
           '| Market bot | Settled bids | We said | Market said | Won | Brier ours − market (95%) | Return at SportyBet price (95%) |',
           '|---|---|---|---|---|---|---|']

@@ -1,6 +1,6 @@
 # Council audit (the list Bayo receives)
 
-_Updated 2026-11-25 11:29 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
+_Updated 2026-11-25 11:59 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
 
 - **🟢 chosen legs:** 4 frozen, none settled yet
 - **   🟢 with a market check:** 1 frozen, none settled yet
@@ -13,6 +13,11 @@ _Updated 2026-11-25 11:29 UTC · mirror of the original bot's live council, refr
 ## By council version
 
 - **version 4a2f64c6b5b2:** 6 frozen, none settled yet
+
+## Every Nigerian bookmaker (Sporelo backup; LINESHOP_PREREG.md)
+
+- **Sporelo backup:** 1 chosen legs priced before kick-off, 0 re-read ~20 min before kick-off
+- best Nigerian price v market fair: 1 of 1 legs at fair + 2% or better
 
 ## Per council member (each market bot, every settled bid; rules: COUNCIL_MEMBERS_PREREG.md)
 

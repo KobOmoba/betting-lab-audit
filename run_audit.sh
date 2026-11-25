@@ -13,6 +13,7 @@ fi
 python3 audit/ledger.py freeze "$DAY" $1
 # Council audit (Bayo 25 Nov: "add a separate council audit ... and always Update"): mirror the live council, freeze every bid
 bash audit/sync_council.sh && python3 audit/council_audit.py freeze "$DAY" $1 || echo "council audit failed (see above)"
+python3 audit/sporelo.py flag "$DAY" || echo "sporelo backup failed (see above)"
 python3 audit/ledger.py verify
 python3 audit/ledger.py summary "$DAY"
 python3 audit/clv.py flag "$DAY" || echo "SportyBet flag prices failed (see above)"
