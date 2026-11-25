@@ -13,7 +13,7 @@ fi
 python3 matchdb.py >/dev/null 2>&1 || echo "match database rebuild failed"   # fresh results every run (Bayo 25 Nov: "the statistics are available if you find it")
 python3 audit/ledger.py freeze "$DAY" $1
 # Council audit (Bayo 25 Nov: "add a separate council audit ... and always Update"): mirror the live council, freeze every bid
-bash audit/sync_council.sh && python3 audit/council_audit.py freeze "$DAY" $1 || echo "council audit failed (see above)"
+bash audit/sync_council.sh && (cd audit/live && python3 bx_recent.py >/dev/null 2>&1 || echo "fresh results (bx_recent) failed"); python3 audit/council_audit.py freeze "$DAY" $1 || echo "council audit failed (see above)"
 python3 audit/sporelo.py flag "$DAY" || echo "sporelo backup failed (see above)"
 # Rollback version side by side (Bayo 25 Nov: "if i don't see any improvement then am rolling back everything we did today"; IMPROVEMENT_PREREG.md)
 LIVE=audit/live_old PAPER_SRC=/home/user/aios-ro/betting-lab bash audit/sync_council.sh audit/old_src && COUNCIL_VARIANT=old python3 audit/council_audit.py freeze "$DAY" $1 || echo "rollback-version freeze failed (see above)"
