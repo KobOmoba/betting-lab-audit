@@ -12,6 +12,7 @@ SRC="${1:-/home/user/aios-ro}/betting-lab"
 LIVE="${LIVE:-audit/live}"                                            # LIVE=audit/live_old for the rollback version
 mkdir -p "$LIVE/reports" "$LIVE/paper"
 cp "$SRC"/*.py "$SRC"/*.js "$LIVE"/
+cp "$SRC"/*.json "$LIVE"/ 2>/dev/null || true                           # e.g. analysis_coefs.json (3rd witness)
 cp "${PAPER_SRC:-$SRC}"/paper/*.csv "$LIVE"/paper/ 2>/dev/null || true   # same current lists for both versions          # the live bot's lists (not-offered, key players, etc.)
 for d in data data2 data_bx data_intl data_tm; do                    # shared data: this repo's copies
   [ -e "$LIVE/$d" ] || ln -s "$(pwd)/$d" "$LIVE/$d"

@@ -1,11 +1,12 @@
 # Council audit (the list Bayo receives)
 
-_Updated 2026-11-25 11:59 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
+_Updated 2026-11-25 15:00 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
 
 - **🟢 chosen legs:** 4 frozen, none settled yet
 - **   🟢 with a market check:** 1 frozen, none settled yet
 - **   🟢 WITHOUT a market check (our number only):** 3 frozen, none settled yet
 - **💎 chosen value legs:** 2 frozen, none settled yet
+- **🏆 chosen WIN VALUE legs:** 0 frozen, none settled yet
 - **every other bid (shadow):** 166 frozen, none settled yet
 
 - **CLV, chosen legs** (SportyBet price when frozen ÷ price ~20 min before kick-off − 1): none yet

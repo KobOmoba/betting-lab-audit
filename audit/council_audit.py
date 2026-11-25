@@ -108,7 +108,7 @@ def freeze(day, tonight=False):
         ko = z['ko'] if z else (g['ko'] if g else None)
         if ko is None or ko <= t or (day, h, a, mk) in have:
             continue
-        status = ('chosen_green' if z['win'].get('tier') == 'green' else 'chosen_value') if z else 'bid'
+        status = {'green': 'chosen_green', 'win': 'chosen_win'}.get(z['win'].get('tier'), 'chosen_value') if z else 'bid'
         recs.append(dict(frozen_utc=t.isoformat(timespec='seconds'), day=day, ko=ko.isoformat(), home=h, away=a, market=mk, status=status,
                          ours=float(ours) if ours else None, market_chance=float(mkc) if mkc else None, sportybet=float(sb) if sb else None,
                          value=float(val) if val else None, sid=(z or {}).get('sid') or '', sb_home=(z or {}).get('sbh') or '',
@@ -225,12 +225,12 @@ def report():
                 f'won {pct(w / len(s))} (Wilson 95% {pct(lo)}–{pct(hi)}){money}')
 
     g = [e for e in E if e['status'] == 'chosen_green']; v = [e for e in E if e['status'] == 'chosen_value']; b = [e for e in E if e['status'] == 'bid']
-    clv = [e['sportybet'] / P[e['hash']] - 1 for e in g + v if e['hash'] in P and e['sportybet']]
+    clv = [e['sportybet'] / P[e['hash']] - 1 for e in E if e['status'] != 'bid' and e['hash'] in P and e['sportybet']]
     L = ['# Council audit (the list Bayo receives)' + (' · ROLLBACK VERSION (aios ca47296), run side by side' if VARIANT == 'old' else ''), '',
          f'_Updated {now():%Y-%m-%d %H:%M} UTC · mirror of the original bot\'s live council, refreshed every run · Telegram locked._', '',
          line('🟢 chosen legs', g), line('   🟢 with a market check', [e for e in g if e['market_chance'] is not None]),
          line('   🟢 WITHOUT a market check (our number only)', [e for e in g if e['market_chance'] is None]),
-         line('💎 chosen value legs', v), line('every other bid (shadow)', b), '',
+         line('💎 chosen value legs', v), line('🏆 chosen WIN VALUE legs', [e for e in E if e['status'] == 'chosen_win']), line('every other bid (shadow)', b), '',
          f'- **CLV, chosen legs** (SportyBet price when frozen ÷ price ~20 min before kick-off − 1): '
          + (f'{len(clv)} legs, average {st.mean(clv):+.2%}{boot(clv)}' if clv else 'none yet'), '',
          '## By council version', '']
