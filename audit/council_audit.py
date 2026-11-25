@@ -12,7 +12,7 @@ run (audit/sync_council.sh), Telegram locked. Each frozen bid records the counci
                              realised return at SportyBet's price (the money test for a price-taker), CLV, by council version
 Usage (from the repo root): python3 audit/council_audit.py freeze 2026-11-26 | close | settle | report | verify
 """
-import csv, json, os, random, statistics as st, sys, time
+import csv, json, os, random, re, statistics as st, sys, time
 from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -115,7 +115,26 @@ def freeze(day, tonight=False):
                          sb_away=(z or {}).get('sba') or '', version=version()))
         have.add((day, h, a, mk))
     n = CH.append(LEDGER, LF, recs)
+    save_leagues({(r['day'], r['home'], r['away']): (games.get(f"{r['home']} v {r['away']}") or {}).get('league', '') for r in recs})
     print(f'council freeze: {n} bids frozen ({sum(r["status"] != "bid" for r in recs)} chosen) · council version {version()}')
+
+
+CUPS = re.compile(r'champions-league|europa|conference-league|libertadores|sudamericana|cup|copa-(?!de-primera)|coupe|pokal|coppa|afc|caf|concacaf|club-world', re.I)
+LEAGUES = os.path.join(AUD, f'council{TAG}_leagues.json')   # entry hash -> competition (side file; the chained ledger is unchanged)
+
+
+def save_leagues(by_game):
+    m = json.load(open(LEAGUES)) if os.path.exists(LEAGUES) else {}
+    for e in CH.read(LEDGER):
+        lg = by_game.get((e['day'], e['home'], e['away']))
+        if lg is not None and e['hash'] not in m:
+            m[e['hash']] = lg
+    json.dump(m, open(LEAGUES, 'w'), indent=0)
+
+
+def is_cup(h):
+    m = json.load(open(LEAGUES)) if os.path.exists(LEAGUES) else {}
+    return None if h not in m or not m[h] else bool(CUPS.search(m[h]))
 
 
 def close(until_utc=None):
@@ -230,7 +249,9 @@ def report():
          f'_Updated {now():%Y-%m-%d %H:%M} UTC · mirror of the original bot\'s live council, refreshed every run · Telegram locked._', '',
          line('🟢 chosen legs', g), line('   🟢 with a market check', [e for e in g if e['market_chance'] is not None]),
          line('   🟢 WITHOUT a market check (our number only)', [e for e in g if e['market_chance'] is None]),
-         line('💎 chosen value legs', v), line('🏆 chosen WIN VALUE legs', [e for e in E if e['status'] == 'chosen_win']), line('every other bid (shadow)', b), '',
+         line('💎 chosen value legs', v), line('🏆 chosen WIN VALUE legs', [e for e in E if e['status'] == 'chosen_win']),
+         line('   chosen legs in LEAGUE games', [e for e in E if e['status'] != 'bid' and is_cup(e['hash']) is False]),
+         line('   chosen legs in CUP games (market only, no independent witness)', [e for e in E if e['status'] != 'bid' and is_cup(e['hash'])]), line('every other bid (shadow)', b), '',
          f'- **CLV, chosen legs** (SportyBet price when frozen ÷ price ~20 min before kick-off − 1): '
          + (f'{len(clv)} legs, average {st.mean(clv):+.2%}{boot(clv)}' if clv else 'none yet'), '',
          '## By council version', '']
