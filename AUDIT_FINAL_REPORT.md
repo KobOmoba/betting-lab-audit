@@ -12,6 +12,8 @@ Covers the independent auditor's two reviews, everything built and found, the ch
 | The auditor's 8 steps | ✅ **Finished** (24 Nov) |
 | The auditor's second review (deeper cuts, bonus model, cup root cause, second referee) | ✅ **Finished** (25 Nov) |
 | Your decisions A–G applied to the original bot | ✅ **Done**, live from the 25 Nov 11:17 run |
+| Council audit (the list you receive) | ✅ **Built** (25 Nov): runs on every audit run |
+| World data for the audit copy | ✅ **Finished** (25 Nov): 66,250 games this season |
 | Proof tests that need real games | ⏳ **Running**: verdicts in a few weeks (section 6) |
 
 ---
@@ -34,6 +36,9 @@ Covers the independent auditor's two reviews, everything built and found, the ch
   It never sends Telegram and never writes to aios.
 - **Tamper-proof logs**: every judged market (picks and rejects) frozen before kick-off; SportyBet prices; results; all hash-chained.
 - **Reports**: calibration, two-witness test, walk-forward backtest, CUSUM drift alarm, market-as-witness, deeper cuts, bonus model.
+- **Council audit** (your request, 25 Nov: "always Update"): on every run the audit copy mirrors the original bot's **current**
+  market council (read-only, Telegram locked). Every bid from the 24 market bots is frozen before kick-off with its council version;
+  closing prices, results and the return at SportyBet's price are recorded. First run: 172 bids, 6 chosen (4 🟢, 2 💎).
 
 ---
 
@@ -84,7 +89,7 @@ Covers the independent auditor's two reviews, everything built and found, the ch
 
 ---
 
-## 6. Proof tests still running (live numbers, 25 Nov 09:37 UTC)
+## 6. Proof tests still running (live numbers, 25 Nov)
 
 | Test | Now | Verdict when |
 |---|---|---|
@@ -94,16 +99,18 @@ Covers the independent auditor's two reviews, everything built and found, the ch
 | **Best Nigerian price v SportyBet** | Logging starts with today's list | Your decision in ~2 weeks |
 | **Calibration of the frozen log** | 4 settled | Grows daily |
 | **CUSUM alarm** | No alarm | Ongoing |
+| **Council test** (5 predictions C1–C5: 🟢 calibrated ±4, no reliable profit, 💎 value not real, legs without a market check fall shorter, no closing-line edge) | First freeze: 4 🟢, 2 💎; 3 of the 4 🟢 had no market check | After 300 🟢 and 100 💎 legs |
 
 ---
 
 ## 7. Problems and risks to know
 
-- **The audit copy covered fewer games than the original** (13 of the 19 legs on your 24 Nov ticket were not in its data): the
-  original's world data files are git-ignored and live only on its runner. **Fix running:** the copy is building its own world data
-  (resumable crawl, on pass 2 of 3), then refreshes every Sunday night.
+- **The audit copy covered fewer games than the original** (13 of the 19 legs on your 24 Nov ticket were not in its data).
+  **Fixed:** the copy built its own world data (66,250 games this season) and refreshes it every Sunday night.
+- **🟢 legs without a market check:** where BetExplorer has no prices (e.g. Kenya, Egypt, Russia), the council sends 🟢 on our number
+  alone. The council audit reports these separately (prediction C4).
 - **Usage limit:** on 24 Nov the audit bot hit the account's 5-hour usage limit while reading closing prices, so it saved them late.
-  Long "stay on" runs share the same limit as everything else.
+  Long "stay on" runs, now including the council audit, share the same limit as everything else.
 - **The comparison site is for sale** and may disappear; it covers only the top 5 European leagues and match markets.
 - **Small samples:** every live number above is too small to judge yet. That is why the tests are pre-registered.
 
@@ -114,7 +121,7 @@ Covers the independent auditor's two reviews, everything built and found, the ch
 1. **Nothing to decide today.** The tests run themselves; the audit bot settles, prices and reports on every run.
 2. **In about 2 weeks:** the best-price log → decide whether value should be judged at the best Nigerian price (line-shopping).
 3. **At 500 picks:** the pre-registered verdict, reported as it is, passes and failures alike.
-4. **When the world crawl finishes:** the copy's coverage matches the original's world leagues.
+4. **After 300 🟢 and 100 💎 council legs:** the council verdict (C1–C5).
 
 ---
 
