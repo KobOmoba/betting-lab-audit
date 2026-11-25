@@ -43,3 +43,23 @@ def append(path, fields, recs):
             f.write(json.dumps(r, ensure_ascii=False) + '\n')
             prev = r['hash']
     return len(recs)
+
+
+def witness(paths, msg):
+    """Outside witness for time-critical records (auditor's third review, point 6): commit + push the given files to GitHub at once,
+    so GitHub's clock shows they existed before kick-off. Never raises; retries a rejected push after a rebase."""
+    import subprocess, time
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    run = lambda *a: subprocess.run(['git', *a], cwd=root, capture_output=True, text=True)
+    try:
+        run('add', *paths)
+        if run('diff', '--cached', '--quiet').returncode == 0:
+            return True
+        run('commit', '-q', '-m', msg)
+        for i in range(4):
+            if run('push', '-q', 'origin', 'HEAD:main').returncode == 0:
+                return True
+            run('pull', '-q', '--rebase', '--autostash', 'origin', 'main'); time.sleep(2 ** i)
+    except Exception:
+        pass
+    return False

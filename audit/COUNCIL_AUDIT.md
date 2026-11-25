@@ -1,6 +1,6 @@
 # Council audit (the list Bayo receives)
 
-_Updated 2026-11-25 11:15 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
+_Updated 2026-11-25 11:29 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
 
 - **🟢 chosen legs:** 4 frozen, none settled yet
 - **   🟢 with a market check:** 1 frozen, none settled yet
@@ -13,5 +13,12 @@ _Updated 2026-11-25 11:15 UTC · mirror of the original bot's live council, refr
 ## By council version
 
 - **version 4a2f64c6b5b2:** 6 frozen, none settled yet
+
+## Per council member (each market bot, every settled bid; rules: COUNCIL_MEMBERS_PREREG.md)
+
+| Market bot | Settled bids | We said | Market said | Won | Brier ours − market (95%) | Return at SportyBet price (95%) |
+|---|---|---|---|---|---|---|
+
+_Brier ours − market below 0 = our number beat the market's for that bot. Small samples mean nothing._
 
 _Return at SportyBet price = paper stake 1 on every leg at the price frozen before kick-off. This is the money test for a price-taker: the hit rate alone says nothing about profit. Small samples mean nothing; see COUNCIL_PREREG.md._

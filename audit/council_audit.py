@@ -50,12 +50,25 @@ def freeze(day, tonight=False):
     got = {}
     orig = NB.annotate
 
+    bc = os.path.join(LIVE, 'paper', 'books_compare.csv')
+    b0 = sum(1 for _ in open(bc)) if os.path.exists(bc) else 0
+
     def capture(d, legs):                      # the council passes its chosen legs here (🟢 and 💎)
         got['legs'] = list(legs)
         try:
             return orig(d, legs)
         except Exception:
             return 0
+        finally:                               # keep the audit's own best-Nigerian-price log (LINESHOP_PREREG.md); live/ is replaced every sync
+            if os.path.exists(bc):
+                new = list(csv.reader(open(bc)))[max(b0, 1):]
+                if new:
+                    out = os.path.join(AUD, 'books_compare.csv'); first = not os.path.exists(out)
+                    with open(out, 'a', newline='') as f:
+                        w = csv.writer(f, lineterminator='\n')
+                        if first:
+                            w.writerow(['date', 'match', 'market', 'sportybet', 'best_book', 'best_price', 'books', 'read_utc'])
+                        w.writerows(new)
     NB.annotate = capture
     mp = os.path.join(LIVE, 'paper', 'council_market.csv')
     n0 = sum(1 for _ in open(mp)) if os.path.exists(mp) else 0
@@ -113,6 +126,7 @@ def close(until_utc=None):
             odds = CO.sb_price(pages.get(e['sid'], ''), sbk[0], sbk[1], e['sb_home'] or None, e['sb_away'] or None) if sbk else None
             recs.append(dict(taken_utc=now().isoformat(timespec='seconds'), entry=e['hash'], ko=e['ko'], market=e['market'], odds=odds))
         CH.append(PRICES, PF, recs)
+        CH.witness(['audit/council_prices.jsonl'], f'audit: council closing prices {now():%Y-%m-%d %H:%M} UTC')
         print(f'council close: {len(recs)} legs read at {now():%H:%M} UTC', flush=True)
 
 
@@ -152,7 +166,9 @@ def wilson(w, n, z=1.96):
 
 def report():
     R = {r['entry']: r for r in CH.read(RESULTS)}
-    P = {p['entry']: p['odds'] for p in CH.read(PRICES) if p['odds']}
+    import clv as CV
+    seen = CV.witnessed('audit/council_prices.jsonl')        # only closing prices GitHub holds from before kick-off
+    P = {p['entry']: p['odds'] for p in CH.read(PRICES) if p['odds'] and seen.get(p['hash'], False)}
     E = CH.read(LEDGER)
     pct = lambda x: '–' if x != x else f'{x:.0%}'
 
@@ -161,6 +177,14 @@ def report():
             return ''
         random.seed(5); b = sorted(st.mean(random.choices(xs, k=len(xs))) for _ in range(2000))
         return f' (95% range {b[50]:+.1%} to {b[1949]:+.1%})'
+
+    def bri(xs):
+        if not xs:
+            return '–'
+        if len(xs) < 2:
+            return f'{st.mean(xs):+.4f}'
+        random.seed(5); b = sorted(st.mean(random.choices(xs, k=len(xs))) for _ in range(2000))
+        return f'{st.mean(xs):+.4f} ({b[50]:+.4f} to {b[1949]:+.4f})'
 
     def line(name, es):
         s = [e for e in es if e['hash'] in R]
@@ -186,6 +210,22 @@ def report():
          '## By council version', '']
     for ver in sorted({e['version'] for e in E}):
         L.append(line(f'version {ver}', [e for e in E if e['version'] == ver and e['status'] != 'bid']))
+    L += ['', '## Per council member (each market bot, every settled bid; rules: COUNCIL_MEMBERS_PREREG.md)', '',
+          '| Market bot | Settled bids | We said | Market said | Won | Brier ours − market (95%) | Return at SportyBet price (95%) |',
+          '|---|---|---|---|---|---|---|']
+    for mk in sorted({e['market'] for e in E}):
+        s = [e for e in E if e['market'] == mk and e['hash'] in R]
+        if not s:
+            continue
+        won = [R[e['hash']]['outcome'] == 'W' for e in s]
+        pr = [(e['ours'], e['market_chance'], o) for e, o in zip(s, won) if e['ours'] is not None and e['market_chance'] is not None]
+        bd = [(a - o) ** 2 - (b - o) ** 2 for a, b, o in pr]
+        ret = [(e['sportybet'] if o else 0) - 1 for e, o in zip(s, won) if e['sportybet']]
+        ours = [e['ours'] for e in s if e['ours'] is not None]
+        L.append(f"| {mk} | {len(s)} | {pct(st.mean(ours)) if ours else '–'} | {pct(st.mean([b for _, b, _ in pr])) if pr else '–'} | "
+                 f"{pct(sum(won) / len(s))} | {bri(bd)} | "
+                 f"{(f'{st.mean(ret):+.1%}' + boot(ret)) if ret else '–'} |")
+    L += ['', '_Brier ours − market below 0 = our number beat the market\'s for that bot. Small samples mean nothing._']
     L += ['', '_Return at SportyBet price = paper stake 1 on every leg at the price frozen before kick-off. This is the money test for a '
           'price-taker: the hit rate alone says nothing about profit. Small samples mean nothing; see COUNCIL_PREREG.md._']
     open(os.path.join(AUD, 'COUNCIL_AUDIT.md'), 'w').write('\n'.join(L) + '\n')

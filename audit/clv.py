@@ -131,7 +131,29 @@ def close(until_utc=None):
             time.sleep(min((due - now()).total_seconds(), 1800)); continue
         batch = [e for e in wait if datetime.fromisoformat(e['ko']) <= nxt + timedelta(minutes=15)]
         n = snapshot('close', batch, games_info(batch[0]['day']))
+        CH.witness(['audit/prices.jsonl'], f"audit: closing prices {now():%Y-%m-%d %H:%M} UTC")   # GitHub time before kick-off
         print(f'close: {n} prices read at {now():%H:%M} UTC for kick-offs from {nxt:%H:%M}', flush=True)
+
+
+def witnessed(rel='audit/prices.jsonl'):
+    """Closing-price record hash -> True if the GitHub commit that first holds its line is dated before kick-off (git blame)."""
+    import subprocess
+    try:
+        out = subprocess.run(['git', 'blame', '--line-porcelain', rel], cwd=ROOT, capture_output=True, text=True).stdout
+    except Exception:
+        return {}
+    res, t = {}, None
+    for l in out.splitlines():
+        if l.startswith('committer-time '):
+            t = int(l.split()[1])
+        elif l.startswith('\t') and t is not None:
+            try:
+                r = json.loads(l[1:])
+            except Exception:
+                continue
+            if r.get('phase', 'close') == 'close' and r.get('ko'):
+                res[r['hash']] = t <= datetime.fromisoformat(r['ko']).timestamp()
+    return res
 
 
 def report():
@@ -139,11 +161,12 @@ def report():
     P = CH.read(PRICES); ents = {e['hash']: e for e in LG.read()}
     fl = {p['entry']: p for p in P if p['phase'] == 'flag' and p['odds']}
     cl = {p['entry']: p for p in P if p['phase'] == 'close' and p['odds']}
-    rows = []
+    seen = witnessed()
+    rows, late = [], []
     for h, f in fl.items():
         if h in cl and h in ents:
             e = ents[h]; c = cl[h]
-            rows.append(dict(e=e, flag=f['odds'], close=c['odds'], clv=f['odds'] / c['odds'] - 1))
+            (rows if seen.get(c['hash'], False) else late).append(dict(e=e, flag=f['odds'], close=c['odds'], clv=f['odds'] / c['odds'] - 1))
     def ci(xs):
         if len(xs) < 2:
             return ''
@@ -163,6 +186,9 @@ def report():
     out = ['# CLV report (SportyBet flag price v SportyBet price ~20 min before kick-off)', '',
            f'_Updated {now():%Y-%m-%d %H:%M} UTC. CLV = flag price ÷ closing price − 1. Positive = the price shortened after we flagged it._', '',
            line('🟢 chosen picks', chosen), line('all markets that passed the bar', passed), line('shadow (near-misses, failed the bar)', shadow), '',
+           '_Only closing prices that GitHub holds from BEFORE kick-off count above (outside witness). Closing prices saved to GitHub after '
+           'kick-off (e.g. the 24 Nov usage-limit day) are read on our own clock only and kept apart:_',
+           line('closing price saved after kick-off (own clock only, excluded above)', late), '',
            '## Chosen picks by market'] + [line(k, v) for k, v in sorted(by_kind.items())] + ['',
            '## Every chosen pair', '| Day | Match | Market | Flag | Close | CLV |', '|---|---|---|---|---|---|'] + \
           [f"| {r['e']['day']} | {r['e']['home']} v {r['e']['away']} | {r['e']['pick']} | {r['flag']:.2f} | {r['close']:.2f} | {r['clv']:+.1%} |" for r in chosen] + \

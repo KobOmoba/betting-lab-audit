@@ -1,7 +1,7 @@
 # Betting bot audit: final report
 
 **25 November 2026 · prepared for Bayo · paper money research**
-Covers the independent auditor's two reviews, everything built and found, the changes applied to the original bot, and the proof tests still running. Detailed numbers: `AUDIT_PLAN.md`, `AUDIT_OUTCOME.md` and the `audit/` reports in this repo.
+Covers the independent auditor's three reviews, everything built and found, the changes applied to the original bot, and the proof tests still running. Detailed numbers: `AUDIT_PLAN.md`, `AUDIT_OUTCOME.md` and the `audit/` reports in this repo.
 
 ---
 
@@ -12,6 +12,7 @@ Covers the independent auditor's two reviews, everything built and found, the ch
 | The auditor's 8 steps | ✅ **Finished** (24 Nov) |
 | The auditor's second review (deeper cuts, bonus model, cup root cause, second referee) | ✅ **Finished** (25 Nov) |
 | Your decisions A–G applied to the original bot | ✅ **Done**, live from the 25 Nov 11:17 run |
+| The auditor's third review (verdicts, robustness, execution) | ✅ **Answered** (25 Nov): section 10 |
 | Council audit (the list you receive) | ✅ **Built** (25 Nov): runs on every audit run |
 | World data for the audit copy | ✅ **Finished** (25 Nov): 66,250 games this season |
 | Proof tests that need real games | ⏳ **Running**: verdicts in a few weeks (section 6) |
@@ -27,6 +28,7 @@ Covers the independent auditor's two reviews, everything built and found, the ch
 - **Two real witnesses:** where we pick, the bot and model agree only weakly (rank correlation 0.12–0.21); when both agree, picks win more.
 - **No edge over the market:** at the same market chance, the picks our filter accepted won no more often than the ones it rejected.
 - **Strategy:** the bot is a **safety screen plus a price-taker**, and it is now judged by price, not by hit rate.
+- **Future = execution, not prediction:** the only documented money-making condition is the **best price** on strong favourites.
 
 ---
 
@@ -94,11 +96,13 @@ Covers the independent auditor's two reviews, everything built and found, the ch
 | Test | Now | Verdict when |
 |---|---|---|
 | **Pre-registered 500 🟢 picks** (6 predictions: calibrated ±4, 87%+, no edge over price, beats near-misses by 2+, Over 1.5 over-confident, no CUSUM alarm) | 0 of 500 (sample starts with 25 Nov picks); engine fingerprint unchanged | ≈ 3–5 weeks |
-| **Pre-registered bonus test** (100 paper tickets, 4 predictions) | No qualifying ticket yet (few legs reach 1.20) | Slow: weeks to months |
+| **Pre-registered bonus test** (100 paper tickets, 4 predictions; early stop at 30) | No qualifying ticket yet. Verdict on current numbers: **no cell clears the margin** | Early stop at 30 tickets |
 | **CLV at SportyBet + second referee** (multi-bookmaker closing price) | 15 legs: −0.5% average | Hundreds of legs: a few weeks |
 | **Best Nigerian price v SportyBet** | Logging starts with today's list | Your decision in ~2 weeks |
 | **Calibration of the frozen log** | 4 settled | Grows daily |
 | **CUSUM alarm** | No alarm | Ongoing |
+| **Line-shopping decision** (15%+ of legs with best Nigerian price ≥ fair + 2% → shop; else SportyBet only) | Log starts with today's chosen legs | 100 legs or 4 weeks |
+| **Council members** (per bot, 200 bids each: does our number beat the market's? money at SportyBet's price?) | Table live in COUNCIL_AUDIT.md | Per bot, at 200 bids |
 | **Council test** (5 predictions C1–C5: 🟢 calibrated ±4, no reliable profit, 💎 value not real, legs without a market check fall shorter, no closing-line edge) | First freeze: 4 🟢, 2 💎; 3 of the 4 🟢 had no market check | After 300 🟢 and 100 💎 legs |
 
 ---
@@ -109,9 +113,11 @@ Covers the independent auditor's two reviews, everything built and found, the ch
   **Fixed:** the copy built its own world data (66,250 games this season) and refreshes it every Sunday night.
 - **🟢 legs without a market check:** where BetExplorer has no prices (e.g. Kenya, Egypt, Russia), the council sends 🟢 on our number
   alone. The council audit reports these separately (prediction C4).
-- **Usage limit:** on 24 Nov the audit bot hit the account's 5-hour usage limit while reading closing prices, so it saved them late.
+- **Usage limit:** on 24 Nov the audit bot hit the account's 5-hour usage limit, so 15 closing prices (read on time) reached GitHub after
+  kick-off. They are now **excluded** from CLV, and closing prices are pushed to GitHub straight after each read.
   Long "stay on" runs, now including the council audit, share the same limit as everything else.
-- **The comparison site is for sale** and may disappear; it covers only the top 5 European leagues and match markets.
+- **The comparison site is for sale** and may disappear; it covers only the top 5 European leagues and match markets. It feeds only the
+  Nigerian price comparison (the CLV referee is football-data). No tested free fallback yet; Oddspedia is the candidate.
 - **Small samples:** every live number above is too small to judge yet. That is why the tests are pre-registered.
 
 ---
@@ -119,7 +125,7 @@ Covers the independent auditor's two reviews, everything built and found, the ch
 ## 8. What is next
 
 1. **Nothing to decide today.** The tests run themselves; the audit bot settles, prices and reports on every run.
-2. **In about 2 weeks:** the best-price log → decide whether value should be judged at the best Nigerian price (line-shopping).
+2. **Within 4 weeks:** the line-shopping verdict (rule fixed in LINESHOP_PREREG.md). This is where the next month's effort goes.
 3. **At 500 picks:** the pre-registered verdict, reported as it is, passes and failures alike.
 4. **After 300 🟢 and 100 💎 council legs:** the council verdict (C1–C5).
 
@@ -132,3 +138,19 @@ Covers the independent auditor's two reviews, everything built and found, the ch
   scripts anyone can rerun for the same numbers.
 - **Limits:** the large history tests cover the main European leagues; markets other than 1X2 / Over 2.5 use a fit to closing prices;
   the SportyBet bonus table was read on one slip and SportyBet calls it "dynamic".
+
+---
+
+## 10. The auditor's third review (25 Nov), in short
+
+| # | Ask | Answer |
+|---|---|---|
+| 1 | Bonus as a verdict | **No cell clears the margin:** bonus ≤ 1.8% per leg; SportyBet's qualifying legs are −5.0% per leg v the market's fair chance. Early stop at 30 tickets added |
+| 2 | Develop the best-price finding | Strong favourites whose **best world price** beat sharp fair won at the fair rate: **+4.9%** at that price (95% +0.3% to +9.3%); at fair + 2%: +11.5%. All 1X2 favourites, not Over 1.5. It is shrinking (30% of legs → 10–14%) and sits at outlier soft books. Line-shop rule pre-registered |
+| 3 | Prune the council | Per-bot test pre-registered (200 bids per bot; our number v the market's; money at SportyBet's price) |
+| 4 | "No edge", cell by cell | In all 12 🟢 cells the picks equal unfiltered markets. New: the fair-price method flatters short prices by about 2 points everywhere |
+| 5 | Fallback referee | The CLV referee is football-data (independent). Nigerian prices: no tested free fallback yet (candidate Oddspedia) |
+| 6 | Late 24 Nov prices | Read on time, saved late: 15 shadow legs now excluded; closing prices are pushed at once from now on |
+| 7 | Same caveat for good news | Correlations 0.13–0.28 and the two-witness gains (+3.9 to +10.6 points) have tight ranges in main leagues; untested in world leagues and cups |
+
+**Corrections we made to the review:** the 11–20% figure is world bookmakers, not the Nigerian ones; a price above the sharp fair price is already positive expectation (the bookmaker's own margin no longer matters); the 24 Nov prices were read on time. Details: `audit/REVIEW3.md`.
