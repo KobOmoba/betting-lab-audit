@@ -23,3 +23,5 @@ python3 audit/drift.py live || true        # step 6: CUSUM drift alarm on live p
 python3 audit/prereg.py || true            # step 8: pre-registered test, progress only until 500 picks
 python3 audit/sharp_close.py 2>/dev/null || true   # 2nd review: SportyBet flag price v multi-book sharp close
 python3 audit/bonus.py >/dev/null 2>&1 || true      # 2nd review: pre-registered bonus break-even (BONUS_PREREG.md)
+# World data fix (Bayo 25 Nov): rebuild this season's world results every Sunday night, after the day's work
+if [ "$1" = "--tonight" ] && [ "$(date -u +%u)" = "7" ]; then bash audit/world_refresh.sh --weekly || echo "world refresh failed (see above)"; fi
