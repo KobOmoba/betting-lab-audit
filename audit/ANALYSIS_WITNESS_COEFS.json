@@ -1,0 +1,11 @@
+{"note": "Third witness 'our analysis' (Bayo 25 Nov). Logistic: p = 1/(1+exp(-(c0 + sum ci*xi))). Fitted on 108,115 league games Jul 2017 - Nov 2026, results known before kick-off only. Built by audit/analysis_witness.py.",
+ "features": {"ppg_d": "points per game, last 19 league games: home team minus away team",
+              "gd_d": "goal difference per game, last 19: home minus away",
+              "h_home_ppg": "home team's points per game in its last 10 HOME games", "a_away_ppg": "away team's points per game in its last 10 AWAY games",
+              "h_home_gd": "home team's goal difference per game, last 10 home", "a_away_gd": "away team's goal difference per game, last 10 away",
+              "form6_d": "points per game, last 6: home minus away"},
+ "minimum_history": "8+ league games each, 4+ home games (home team), 4+ away games (away team); else no analysis number",
+ "home_win": {"order": ["intercept", "ppg_d", "gd_d", "h_home_ppg", "a_away_ppg", "h_home_gd", "a_away_gd", "form6_d"],
+              "coef": [-0.2113, -0.0403, 0.5379, 0.0034, -0.0837, 0.1095, -0.0237, 0.0645]},
+ "away_win": {"order": ["intercept", "-ppg_d", "-gd_d", "h_home_ppg", "a_away_ppg", "h_home_gd", "a_away_gd", "-form6_d"],
+              "coef": [-0.8105, -0.0889, 0.5925, -0.1307, 0.0955, -0.0126, 0.0289, 0.0615]}}

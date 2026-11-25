@@ -6,3 +6,4 @@ audit/work/
 audit/live/
 data/consensus_*.json
 data/sb_search_*.json
+audit/live_old/

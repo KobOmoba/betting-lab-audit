@@ -16,10 +16,13 @@ import csv, json, os, random, statistics as st, sys, time
 from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-AUD = os.path.join(ROOT, 'audit'); LIVE = os.path.join(AUD, 'live')
+AUD = os.path.join(ROOT, 'audit')
+VARIANT = os.environ.get('COUNCIL_VARIANT', '')          # 'old' = the rollback version (aios ca47296), run side by side (IMPROVEMENT_PREREG.md)
+LIVE = os.path.join(AUD, 'live_old' if VARIANT == 'old' else 'live')
+TAG = '_old' if VARIANT == 'old' else ''
 sys.path.insert(0, AUD)
 import chain as CH
-LEDGER, PRICES, RESULTS = (os.path.join(AUD, f) for f in ('council_ledger.jsonl', 'council_prices.jsonl', 'council_results.jsonl'))
+LEDGER, PRICES, RESULTS = (os.path.join(AUD, f) for f in (f'council{TAG}_ledger.jsonl', f'council{TAG}_prices.jsonl', f'council{TAG}_results.jsonl'))
 LF = ('seq', 'frozen_utc', 'day', 'ko', 'home', 'away', 'market', 'status', 'ours', 'market_chance', 'sportybet', 'value',
       'sid', 'sb_home', 'sb_away', 'version', 'prev')
 PF = ('seq', 'taken_utc', 'entry', 'ko', 'market', 'odds', 'prev')
@@ -46,9 +49,13 @@ def version():
 
 def freeze(day, tonight=False):
     CO = live_import()
-    import nigeria_books as NB, daily_list as DL
+    import daily_list as DL
+    try:
+        import nigeria_books as NB
+    except ImportError:                      # the rollback version has no bookmaker step
+        NB = None
     got = {}
-    orig = NB.annotate
+    orig = NB.annotate if NB else None
 
     bc = os.path.join(LIVE, 'paper', 'books_compare.csv')
     b0 = sum(1 for _ in open(bc)) if os.path.exists(bc) else 0
@@ -69,8 +76,18 @@ def freeze(day, tonight=False):
                         if first:
                             w.writerow(['date', 'match', 'market', 'sportybet', 'best_book', 'best_price', 'books', 'read_utc'])
                         w.writerows(new)
-    NB.annotate = capture
-    mp = os.path.join(LIVE, 'paper', 'council_market.csv')
+    if NB:
+        NB.annotate = capture
+    if VARIANT == 'old' or not NB:  # the rollback version has no bookmaker step: capture the chosen legs as they are written
+        osay = CO.sbsay
+
+        def say(z, w, *a, **k):
+            got.setdefault('legs', [])
+            if all(x is not z for x in got['legs']):
+                got['legs'].append(z)
+            return osay(z, w, *a, **k)
+        CO.sbsay = say
+    mp = os.path.join(LIVE, 'paper', 'council_market.csv' if VARIANT != 'old' else 'council_bids.csv')
     n0 = sum(1 for _ in open(mp)) if os.path.exists(mp) else 0
     CO.main(day, send=False, tonight=tonight)                 # never sends: the mirror's Telegram is locked as well
     rows = list(csv.reader(open(mp)))[max(n0, 1):] if os.path.exists(mp) else []
@@ -83,6 +100,8 @@ def freeze(day, tonight=False):
     led = CH.read(LEDGER); have = {(e['day'], e['home'], e['away'], e['market']) for e in led}
     t = now(); recs = []
     for r in rows:
+        if VARIANT == 'old':
+            r = r[:4] + [''] + r[4:]                    # old log: date, match, market, chance, sportybet, value (no market check)
         d, match, mk, ours, mkc, sb, val = (r + [''] * 7)[:7]
         h, _, a = match.partition(' v ')
         z = chosen.get((match, mk)); g = games.get(match)
@@ -126,8 +145,10 @@ def close(until_utc=None):
             odds = CO.sb_price(pages.get(e['sid'], ''), sbk[0], sbk[1], e['sb_home'] or None, e['sb_away'] or None) if sbk else None
             recs.append(dict(taken_utc=now().isoformat(timespec='seconds'), entry=e['hash'], ko=e['ko'], market=e['market'], odds=odds))
         CH.append(PRICES, PF, recs)
-        CH.witness(['audit/council_prices.jsonl'], f'audit: council closing prices {now():%Y-%m-%d %H:%M} UTC')
-        try:                                   # capturability: every Nigerian bookmaker's price again, ~20 min before kick-off
+        CH.witness([f'audit/council{TAG}_prices.jsonl'], f'audit: council closing prices {now():%Y-%m-%d %H:%M} UTC')
+        try:                                   # capturability
+            if VARIANT == 'old':
+                raise ImportError('rollback version: no bookmaker log')   # every NG book again ~20 min before kick-off
             import sporelo as SP
             SP.read(batch, 'close')
         except Exception as x:
@@ -172,7 +193,7 @@ def wilson(w, n, z=1.96):
 def report():
     R = {r['entry']: r for r in CH.read(RESULTS)}
     import clv as CV
-    seen = CV.witnessed('audit/council_prices.jsonl')        # only closing prices GitHub holds from before kick-off
+    seen = CV.witnessed(f'audit/council{TAG}_prices.jsonl')        # only closing prices GitHub holds from before kick-off
     P = {p['entry']: p['odds'] for p in CH.read(PRICES) if p['odds'] and seen.get(p['hash'], False)}
     E = CH.read(LEDGER)
     pct = lambda x: '–' if x != x else f'{x:.0%}'
@@ -205,7 +226,7 @@ def report():
 
     g = [e for e in E if e['status'] == 'chosen_green']; v = [e for e in E if e['status'] == 'chosen_value']; b = [e for e in E if e['status'] == 'bid']
     clv = [e['sportybet'] / P[e['hash']] - 1 for e in g + v if e['hash'] in P and e['sportybet']]
-    L = ['# Council audit (the list Bayo receives)', '',
+    L = ['# Council audit (the list Bayo receives)' + (' · ROLLBACK VERSION (aios ca47296), run side by side' if VARIANT == 'old' else ''), '',
          f'_Updated {now():%Y-%m-%d %H:%M} UTC · mirror of the original bot\'s live council, refreshed every run · Telegram locked._', '',
          line('🟢 chosen legs', g), line('   🟢 with a market check', [e for e in g if e['market_chance'] is not None]),
          line('   🟢 WITHOUT a market check (our number only)', [e for e in g if e['market_chance'] is None]),
@@ -216,6 +237,8 @@ def report():
     for ver in sorted({e['version'] for e in E}):
         L.append(line(f'version {ver}', [e for e in E if e['version'] == ver and e['status'] != 'bid']))
     try:
+        if VARIANT == 'old':
+            raise ImportError
         import sporelo as SP
         L += ['', '## Every Nigerian bookmaker (Sporelo backup; LINESHOP_PREREG.md)', ''] + SP.report()
     except Exception:
@@ -238,7 +261,7 @@ def report():
     L += ['', '_Brier ours − market below 0 = our number beat the market\'s for that bot. Small samples mean nothing._']
     L += ['', '_Return at SportyBet price = paper stake 1 on every leg at the price frozen before kick-off. This is the money test for a '
           'price-taker: the hit rate alone says nothing about profit. Small samples mean nothing; see COUNCIL_PREREG.md._']
-    open(os.path.join(AUD, 'COUNCIL_AUDIT.md'), 'w').write('\n'.join(L) + '\n')
+    open(os.path.join(AUD, f'COUNCIL_AUDIT{TAG.upper()}.md'), 'w').write('\n'.join(L) + '\n')
     print('\n'.join(L[:8]))
 
 

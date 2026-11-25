@@ -9,12 +9,12 @@ set -e
 cd "$(dirname "$0")/.."
 SRC="${1:-/home/user/aios-ro}/betting-lab"
 [ -d "$SRC" ] || { echo "SYNC FAILED: no aios checkout at $SRC (attach KobOmoba/aios read-only and clone it there)"; exit 1; }
-LIVE=audit/live
+LIVE="${LIVE:-audit/live}"                                            # LIVE=audit/live_old for the rollback version
 mkdir -p "$LIVE/reports" "$LIVE/paper"
 cp "$SRC"/*.py "$SRC"/*.js "$LIVE"/
-cp "$SRC"/paper/*.csv "$LIVE"/paper/ 2>/dev/null || true          # the live bot's lists (not-offered, key players, etc.)
+cp "${PAPER_SRC:-$SRC}"/paper/*.csv "$LIVE"/paper/ 2>/dev/null || true   # same current lists for both versions          # the live bot's lists (not-offered, key players, etc.)
 for d in data data2 data_bx data_intl data_tm; do                    # shared data: this repo's copies
-  [ -e "$LIVE/$d" ] || ln -s "../../$d" "$LIVE/$d"
+  [ -e "$LIVE/$d" ] || ln -s "$(pwd)/$d" "$LIVE/$d"
 done
 python3 - "$LIVE" <<'EOF'
 import glob, os, re, sys
@@ -33,6 +33,6 @@ if bad or 'COUNCIL AUDIT MIRROR' not in c:
     sys.exit('SYNC FAILED: a Telegram route is still open in ' + ', '.join(bad or ['common.py']))
 EOF
 VER=$(cat "$LIVE"/*.py "$LIVE"/*.js | sha256sum | cut -c1-12)
-SRCREV=$(git -C "$SRC/.." rev-parse --short HEAD 2>/dev/null || echo unknown)
+SRCREV=$(git -C "$SRC/.." rev-parse --short HEAD 2>/dev/null || cat "$SRC/../ROLLBACK_POINT.txt" 2>/dev/null | cut -d" " -f2 || echo unknown)
 echo "$VER $SRCREV $(date -u +%FT%TZ)" > "$LIVE/VERSION"
 echo "council mirror synced: version $VER (aios $SRCREV)"
