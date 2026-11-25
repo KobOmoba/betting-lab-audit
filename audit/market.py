@@ -37,7 +37,7 @@ def closing():
         div = b[:-4].split('_')[0]
         pick = lambda *cs: next((x[c] for c in cs if c in x), pd.Series(np.nan, index=x.index))
         src = np.where(pick('PSCH').notna() & pick('PC>2.5').notna(), 'Pinnacle close', 'market-average close')
-        d = pd.DataFrame(dict(league=MDB.NAMES.get(div, div), date=pd.to_datetime(x.Date, dayfirst=True, errors='coerce'),
+        d = pd.DataFrame(dict(league=MDB.NAMES.get(div, div), date=pd.to_datetime(x.Date, format='mixed', dayfirst=True, errors='coerce'),
                               home=x.HomeTeam, away=x.AwayTeam,
                               ch=pd.to_numeric(pick('PSCH').fillna(pick('AvgCH')), errors='coerce'),
                               cd=pd.to_numeric(pick('PSCD').fillna(pick('AvgCD')), errors='coerce'),
