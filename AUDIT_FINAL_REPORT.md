@@ -1,0 +1,127 @@
+# Betting bot audit: final report
+
+**25 November 2026 · prepared for Bayo · paper money research**
+Covers the independent auditor's two reviews, everything built and found, the changes applied to the original bot, and the proof tests still running. Detailed numbers: `AUDIT_PLAN.md`, `AUDIT_OUTCOME.md` and the `audit/` reports in this repo.
+
+---
+
+## 1. Is the audit finished?
+
+| Part | Status |
+|---|---|
+| The auditor's 8 steps | ✅ **Finished** (24 Nov) |
+| The auditor's second review (deeper cuts, bonus model, cup root cause, second referee) | ✅ **Finished** (25 Nov) |
+| Your decisions A–G applied to the original bot | ✅ **Done**, live from the 25 Nov 11:17 run |
+| Proof tests that need real games | ⏳ **Running**: verdicts in a few weeks (section 6) |
+
+---
+
+## 2. The verdict
+
+> **The 🟢 picks are safe and honest, but they are not value. The bookmakers' market already knows what our bot and model know.
+> Money can only come from the PRICE: a bookmaker paying more than a pick is really worth.**
+
+- **Safe and honest:** 112,521 past games rebuilt with no hindsight: the rule said 90% and won 92%, every season 2017–2026.
+- **Two real witnesses:** where we pick, the bot and model agree only weakly (rank correlation 0.12–0.21); when both agree, picks win more.
+- **No edge over the market:** at the same market chance, the picks our filter accepted won no more often than the ones it rejected.
+- **Strategy:** the bot is a **safety screen plus a price-taker**, and it is now judged by price, not by hit rate.
+
+---
+
+## 3. What was built (the original bot was not touched during the audit)
+
+- **betting-lab-audit**: a private copy of the betting lab, run by its own audit bot at 12:07 and 18:07 Nigeria time.
+  It never sends Telegram and never writes to aios.
+- **Tamper-proof logs**: every judged market (picks and rejects) frozen before kick-off; SportyBet prices; results; all hash-chained.
+- **Reports**: calibration, two-witness test, walk-forward backtest, CUSUM drift alarm, market-as-witness, deeper cuts, bonus model.
+
+---
+
+## 4. What we found
+
+**The auditor's 8 questions**
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | Proof picks were made before kick-off? | Yes: frozen, chained logs; GitHub's clock is the outside witness |
+| 2 | Does the price move our way (CLV)? | Collecting. First sign (15 legs): −0.5% (range −1.8% to +0.4%), i.e. no edge |
+| 3 | Do 85% picks win 85%? | 71 live picks: said 89%, won 90% |
+| 4 | Two witnesses or one? | Two: agreement wins more (team to score 91% v 87% model-only v 80% bot-only) |
+| 5 | Out-of-sample? | Walk-forward 2017–2026: said 90%, won 92%; every season 91–92% |
+| 6 | Is the drift alarm more than noise? | The old 8-point rule: 232 alarms in 9 years, all noise. CUSUM: 7 |
+| 7 | Do we beat the market's own number? | No. The market is the best-calibrated witness |
+| 8 | Pre-registered test? | Registered 24 Nov 18:30 UTC (section 6) |
+
+**Second review**
+
+| Question | Answer |
+|---|---|
+| Where does the market beat us? | Over 1.5 at short prices (−2.4% at the fair close); elsewhere it is about even |
+| Where should the 85% bar sit? | Raising it lifts the hit rate (85% → 95%) but not the return: the bar sets safety, not edge |
+| Full calibration per market | Over 1.5 over-confident (says 87–92%, wins 83–86%); bot over-confident on away team to score (says 91%, wins 80%); the market is calibrated everywhere |
+| Do better prices exist? | Across all bookmakers, the best price beat the sharp fair price on 11–20% of strong-favourite legs |
+| The SportyBet bonus | 4.8% (4 legs) to 22.2% (12 legs) ≈ 1.2–1.8% per leg, against a SportyBet margin of 3.7–8.3% per leg; legs must be 1.20+ |
+| Cup "100%" | Not a model problem: cups have no model; the "100%" was a team's raw 30-of-30 record, and the cap was skipped for cups |
+
+---
+
+## 5. What was changed in the original bot (your approval, 25 Nov)
+
+| # | Decision | What it does now |
+|---|---|---|
+| A | Safety screen + price-taker | The list says so; the system is judged by price |
+| B | Value against the market | The market's own chance (average of many bookmakers) is read for every pick; value = lower of (ours, market's) × SportyBet price − 1; 🟢 needs both at 85%+; 💎 needs a market check |
+| C | Over 1.5 and away team to score | Over 1.5 counts 4 points lower; away team to score uses the model's number |
+| D | Drift alarm | CUSUM replaces the 8-point rule; it alerts only on a new, recent alarm. Now: 0.70 of 4.25 |
+| E | Cups | Raw records pulled toward an average (30/30 → 94%); capped at 96.5% like leagues |
+| F | More bookmakers | 8 Nigerian bookmakers compared through a public comparison site (Bet9ja, BetKing, MSport, MelBet, Mozzart, NairaBet, 1xBet, SportyBet); the list shows "💰 <bookmaker> pays <price>" when one beats SportyBet; logged, selection unchanged |
+| G | SportyBet bonus | No tickets built around the bonus until its test passes |
+
+- Every change was dry-run tested on a scratch copy with Telegram off, merged with the other chat's work, and written into the
+  RULEBOOK (section L, rules 64–70).
+- **Not usable:** Bangbet (routes our server to its Kenya/India book), MSport direct (hides prices), 1xBet direct (bot check;
+  not bypassed), Bet9ja / BetKing / NairaBet / Betano direct (block automated visitors).
+
+---
+
+## 6. Proof tests still running (live numbers, 25 Nov 09:37 UTC)
+
+| Test | Now | Verdict when |
+|---|---|---|
+| **Pre-registered 500 🟢 picks** (6 predictions: calibrated ±4, 87%+, no edge over price, beats near-misses by 2+, Over 1.5 over-confident, no CUSUM alarm) | 0 of 500 (sample starts with 25 Nov picks); engine fingerprint unchanged | ≈ 3–5 weeks |
+| **Pre-registered bonus test** (100 paper tickets, 4 predictions) | No qualifying ticket yet (few legs reach 1.20) | Slow: weeks to months |
+| **CLV at SportyBet + second referee** (multi-bookmaker closing price) | 15 legs: −0.5% average | Hundreds of legs: a few weeks |
+| **Best Nigerian price v SportyBet** | Logging starts with today's list | Your decision in ~2 weeks |
+| **Calibration of the frozen log** | 4 settled | Grows daily |
+| **CUSUM alarm** | No alarm | Ongoing |
+
+---
+
+## 7. Problems and risks to know
+
+- **The audit copy covered fewer games than the original** (13 of the 19 legs on your 24 Nov ticket were not in its data): the
+  original's world data files are git-ignored and live only on its runner. **Fix running:** the copy is building its own world data
+  (resumable crawl, on pass 2 of 3), then refreshes every Sunday night.
+- **Usage limit:** on 24 Nov the audit bot hit the account's 5-hour usage limit while reading closing prices, so it saved them late.
+  Long "stay on" runs share the same limit as everything else.
+- **The comparison site is for sale** and may disappear; it covers only the top 5 European leagues and match markets.
+- **Small samples:** every live number above is too small to judge yet. That is why the tests are pre-registered.
+
+---
+
+## 8. What is next
+
+1. **Nothing to decide today.** The tests run themselves; the audit bot settles, prices and reports on every run.
+2. **In about 2 weeks:** the best-price log → decide whether value should be judged at the best Nigerian price (line-shopping).
+3. **At 500 picks:** the pre-registered verdict, reported as it is, passes and failures alike.
+4. **When the world crawl finishes:** the copy's coverage matches the original's world leagues.
+
+---
+
+## 9. Independent proof, and limits
+
+- **Proof beyond the bot and Claude:** the market's closing price (Pinnacle; multi-bookmaker average where Pinnacle is missing),
+  official results (football-data, FotMob), hash-chained timestamps before kick-off, out-of-sample tests, pre-registration, and
+  scripts anyone can rerun for the same numbers.
+- **Limits:** the large history tests cover the main European leagues; markets other than 1X2 / Over 2.5 use a fit to closing prices;
+  the SportyBet bonus table was read on one slip and SportyBet calls it "dynamic".
