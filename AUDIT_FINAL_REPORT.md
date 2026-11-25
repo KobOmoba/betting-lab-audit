@@ -1,7 +1,7 @@
 # Betting bot audit: final report
 
 **25 November 2026 · prepared for Bayo · paper money research**
-Covers the independent auditor's four reviews, everything built and found, the changes applied to the original bot, and the proof tests still running. Detailed numbers: `AUDIT_PLAN.md`, `AUDIT_OUTCOME.md` and the `audit/` reports in this repo.
+Covers the independent auditor's five reviews, everything built and found, the changes applied to the original bot, and the proof tests still running. Detailed numbers: `AUDIT_PLAN.md`, `AUDIT_OUTCOME.md` and the `audit/` reports in this repo.
 
 ---
 
@@ -173,3 +173,17 @@ Covers the independent auditor's four reviews, everything built and found, the c
 
 **One decision for Bayo (no rush):** switch the bot's market number to the power method, which is better calibrated on short prices.
 Details: `audit/REVIEW4.md`, `LINESHOP_PREREG_ADDENDUM.md`.
+
+---
+
+## 12. The auditor's fifth review (25 Nov), in short
+
+| # | Ask | Answer |
+|---|---|---|
+| 1 | Power switch v the 500-pick test | **Unaffected:** the 500-pick test uses the audit copy's frozen engine (no consensus.py). Changes go live only in the original bot |
+| 2 | Make the switch falsifiable | Keep/revert rules fixed (POWER_SWITCH_PREREG.md): both methods on the same bids for 4 weeks; revert if power's Brier is clearly worse or favourites are less calibrated |
+| 3 | Sporelo's gap | **Neither** free source has team totals or combinations. Line-shop verdict covers match markets only. Most 🟢 legs are team totals, so its sample will be small |
+| 4 | Is the edge shrinking? | Mostly a data-source break in 2019, not a trend; 13–26% a season since 2019. 2025 (part season): 8%, the lowest yet. Watch item |
+| 5 | Conditional chain | Written (CHAIN_PREREG.md): paper line-shop → 20-leg minimum-stake capturability trial placed by Bayo himself → Bayo decides. Each link needs Bayo's written OK |
+
+**Decision waiting for Bayo:** switch the original bot to the power method (the auditor recommends yes), with the side-by-side check running in the audit copy.
