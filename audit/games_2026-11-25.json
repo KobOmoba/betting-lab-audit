@@ -217,10 +217,101 @@
 "src": "main"
 },
 "Atletico-MG|Corinthians": {
-"mid": null,
+"mid": "M97XvjEk",
 "hfav": true,
 "ko": "2026-11-25T23:00:00+00:00",
-"league": "Brazil Serie A",
-"src": "main"
+"league": "brazil/serie-a",
+"src": "both"
+},
+"Mantova|Arezzo": {
+"mid": "IBSnsMwo",
+"hfav": true,
+"ko": "2026-11-25T19:00:00+00:00",
+"league": "italy/serie-b",
+"src": "world"
+},
+"Toluca|Atlas": {
+"mid": "d86kDZGi",
+"hfav": true,
+"ko": "2026-11-26T01:00:00+00:00",
+"league": "mexico/liga-mx",
+"src": "world"
+},
+"Monterrey|Club America": {
+"mid": "hxmwOjV9",
+"hfav": true,
+"ko": "2026-11-26T03:10:00+00:00",
+"league": "mexico/liga-mx",
+"src": "world"
+},
+"Boca Juniors|Ind. Rivadavia": {
+"mid": "MuVwK44b",
+"hfav": true,
+"ko": "2026-11-26T00:00:00+00:00",
+"league": "argentina/liga-profesional",
+"src": "world"
+},
+"Real Potosi|Always Ready": {
+"mid": "E9Oq9ixH",
+"hfav": true,
+"ko": "2026-11-25T23:00:00+00:00",
+"league": "bolivia/copa-pacena",
+"src": "cup"
+},
+"Santa Fe|Once Caldas": {
+"mid": "tprBEkdn",
+"hfav": true,
+"ko": "2026-11-25T23:20:00+00:00",
+"league": "colombia/primera-a",
+"src": "world"
+},
+"Atl. Nacional|Ind. Medellin": {
+"mid": "QX71fnBU",
+"hfav": true,
+"ko": "2026-11-26T01:30:00+00:00",
+"league": "colombia/primera-a",
+"src": "world"
+},
+"Barcelona SC|Ind. del Valle": {
+"mid": "js6umFNc",
+"hfav": false,
+"ko": "2026-11-26T00:00:00+00:00",
+"league": "ecuador/liga-pro",
+"src": "world"
+},
+"Platense Municipal|FAS": {
+"mid": "h2Spc7tp",
+"hfav": false,
+"ko": "2026-11-26T01:00:00+00:00",
+"league": "el-salvador/primera-division",
+"src": "world"
+},
+"Inter Santa Tecla|Aguila": {
+"mid": "l6w74klA",
+"hfav": true,
+"ko": "2026-11-26T02:00:00+00:00",
+"league": "el-salvador/primera-division",
+"src": "world"
+},
+"Municipal|Aurora F.C.": {
+"mid": "Stxir60N",
+"hfav": true,
+"ko": "2026-11-26T02:00:00+00:00",
+"league": "guatemala/liga-nacional",
+"src": "world"
+},
+"Esteli|Rancho Santana": {
+"mid": "d6sAxjp3",
+"hfav": true,
+"ko": "2026-11-26T01:00:00+00:00",
+"league": "nicaragua/liga-primera",
+"src": "world"
+},
+"Managua FC|Ferretti": {
+"mid": "4buPEnhd",
+"hfav": true,
+"ko": "2026-11-26T01:00:00+00:00",
+"league": "nicaragua/liga-primera",
+"src": "world"
 }
 }
