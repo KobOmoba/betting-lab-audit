@@ -10,6 +10,7 @@ if [ "$1" != "--tonight" ]; then
   python3 goals_bot.py || echo "goals_bot failed (see above)"
   python3 daily_model.py || echo "daily_model failed (see above)"
 fi
+python3 matchdb.py >/dev/null 2>&1 || echo "match database rebuild failed"   # fresh results every run (Bayo 25 Nov: "the statistics are available if you find it")
 python3 audit/ledger.py freeze "$DAY" $1
 # Council audit (Bayo 25 Nov: "add a separate council audit ... and always Update"): mirror the live council, freeze every bid
 bash audit/sync_council.sh && python3 audit/council_audit.py freeze "$DAY" $1 || echo "council audit failed (see above)"
