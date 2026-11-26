@@ -6,8 +6,9 @@ build the independent auditor's proof (`AUDITOR_REPORT.md`, plan in `AUDIT_PLAN.
 ## Hard rules (Bayo, 24 Nov 2026: "no disruption or conflict")
 - **Never touch the original bot**: never edit, commit or push to `KobOmoba/aios`, never change its scheduled tasks.
   **Reading aios is allowed only for the council audit** (Bayo 25 Nov: "always Update"): keep a read-only clone at
-  `/home/user/aios-ro` (if missing: attach KobOmoba/aios with add_repo, access read, then
-  `git clone --depth 1 https://github.com/KobOmoba/aios /home/user/aios-ro`; else `git -C /home/user/aios-ro pull -q`).
+  `/home/user/aios-ro`: `git -C /home/user/aios-ro pull -q`, or if missing `git clone --depth 1 https://github.com/KobOmoba/aios /home/user/aios-ro`.
+  **Never call add_repo in a scheduled run** (it waits for Bayo's tap and blocks the whole run, as on 26 Nov). If the clone fails,
+  skip only the council steps, write one line in `audit/COUNCIL_SKIPPED.md` (date + reason) and carry on with everything else.
 - **Never message Bayo's Telegram.** `common.telegram()` is locked; messages go to `audit/outbox.txt`.
   Only Bayo can unlock it (`AUDIT_TELEGRAM_OK=1`), and every message then starts with `[AUDIT BOT]`.
 - **Never place or suggest real bets.** This bot measures; the original bot picks.
