@@ -2,3 +2,35 @@
 --- 2026-11-27 10:18:23Z
 [AUDIT BOT]
 ⚠️ DRIFT ALERT (paper betting): drift: last 30 bot picks, model expected 72%, actual 63%. Results are off the model by more than 8 points; check the league mix and recent rule changes.
+
+--- 2026-11-27 11:48:10Z (held: replica bot not connected)
+[AUDIT BOT]
+⚽ TODAY · Fri 27 Nov · times = Nigeria
+
+🎫 TICKET 1 · 6 legs · total about 3.21  (🟢 safe legs (85%+))
+1) 13:45 Aluminium Arak v Persepolis FC
+   ➜ Over/Under (whole match) → Under 3.5   @ 1.17  (skip if below 1.13)
+2) 17:00 NK Brezice 1919 v Triglav Kranj
+   ➜ NK Brezice 1919 Over/Under (whole match, NOT 1st/2nd half) → Under 1.5   @ 1.28  (skip if below 1.13)
+3) 20:00 US Pays de Saint Omer v SM Caen
+   ➜ US Pays de Saint Omer Over/Under (whole match, NOT 1st/2nd half) → Under 1.5   @ 1.13  (skip if below 1.12)
+4) 20:30 Wacker Innsbruck v First Vienna FC 1894
+   ➜ First Vienna FC 1894 Over/Under (whole match, NOT 1st/2nd half) → Under 2.5   @ 1.15  (skip if below 1.12)
+5) 20:30 Carmarthen Town v Pure Swansea
+   ➜ Away or Over 2.5 — ONE market, ONE tap → Yes   (wins if Pure Swansea win OR Over 2.5; either one is enough)   @ 1.24  (skip if below 1.14)
+6) 23:00 Jamaica v Costa Rica
+   ➜ Jamaica Over/Under (whole match, NOT 1st/2nd half) → Under 2.5   @ 1.33  (skip if below 1.17)
+
+💎 VALUE TICKET 1 · 3 legs · total about 3.04  (higher odds, 70–85% legs — smaller stake)
+1) 13:00 KF Bashkimi Kumanovo 1947 v FK Skopje
+   ➜ Over/Under (whole match) → Under 3.5   @ 1.40  (skip if below 1.29)
+2) 14:00 Maccabi Bney Reine v Maccabi Ironi Kiryat Gat
+   ➜ Over/Under (whole match) → Under 3.5   @ 1.43  (skip if below 1.35)
+3) 17:00 FC Dinamo Batumi v FC Dila Gori
+   ➜ FC Dinamo Batumi Over/Under (whole match, NOT 1st/2nd half) → Under 2.5   @ 1.52  (skip if below 1.37)
+
+How to play: open the match on SportyBet → find the block → tap the pick. If the price is lower than 'skip if below', leave that leg out.
+
+🔭 Coverage: 301 games checked worldwide · 132 had a market at 70%+ · 169 skipped (no data) — saudi-arabia/division-2 8, world/world-cup-u17 8, world/club-friendly 6, world/friendly-international-women 6, europe/euro-u19-women 5, england/premier-league-2 4, germany/oberliga-hamburg 4, libya/premier-league 4
+
+
