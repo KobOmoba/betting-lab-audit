@@ -560,11 +560,11 @@
 "src": "world"
 },
 "Fluminense|Cruzeiro": {
-"mid": null,
+"mid": "8pU8vsK6",
 "hfav": true,
 "ko": "2026-11-27T23:00:00+00:00",
-"league": "Brazil Serie A",
-"src": "main"
+"league": "brazil/serie-a",
+"src": "both"
 },
 "Rakow|Piast Gliwice": {
 "mid": null,
@@ -593,5 +593,75 @@
 "ko": "2026-11-27T18:30:00+00:00",
 "league": "Romania Superliga",
 "src": "main"
+},
+"Columbus Crew|Inter Miami": {
+"mid": "YRneiV94",
+"hfav": true,
+"ko": "2026-11-28T01:00:00+00:00",
+"league": "usa/mls",
+"src": "world"
+},
+"Real Salt Lake|Vancouver Whitecaps": {
+"mid": "nRpeykcC",
+"hfav": false,
+"ko": "2026-11-28T03:00:00+00:00",
+"league": "usa/mls",
+"src": "world"
+},
+"Deportivo Moron|Colon Santa Fe": {
+"mid": "tj9H5n65",
+"hfav": true,
+"ko": "2026-11-28T00:00:00+00:00",
+"league": "argentina/primera-nacional",
+"src": "cup"
+},
+"Tristan Suarez|Gimnasia y Tiro": {
+"mid": "4jPqimiC",
+"hfav": true,
+"ko": "2026-11-28T00:00:00+00:00",
+"league": "argentina/primera-nacional",
+"src": "cup"
+},
+"Independiente|Real Oruro": {
+"mid": "QuOpkSR1",
+"hfav": true,
+"ko": "2026-11-27T23:00:00+00:00",
+"league": "bolivia/division-profesional",
+"src": "world"
+},
+"Vila Nova FC|Atletico GO": {
+"mid": "0E20fPHt",
+"hfav": true,
+"ko": "2026-11-27T23:00:00+00:00",
+"league": "brazil/serie-b",
+"src": "world"
+},
+"Antofagasta|Copiapo": {
+"mid": "prvjf7K0",
+"hfav": true,
+"ko": "2026-11-27T23:00:00+00:00",
+"league": "chile/liga-de-ascenso",
+"src": "world"
+},
+"Dep. Cali|Bucaramanga": {
+"mid": "6JaZPkUF",
+"hfav": true,
+"ko": "2026-11-27T23:35:00+00:00",
+"league": "colombia/primera-a",
+"src": "world"
+},
+"Millonarios|America De Cali": {
+"mid": "AkR67sEl",
+"hfav": true,
+"ko": "2026-11-28T01:40:00+00:00",
+"league": "colombia/primera-a",
+"src": "world"
+},
+"Herediano|Escorpiones": {
+"mid": "ELtHWI44",
+"hfav": true,
+"ko": "2026-11-28T02:00:00+00:00",
+"league": "costa-rica/primera-division",
+"src": "world"
 }
 }
