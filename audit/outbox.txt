@@ -1,0 +1,4 @@
+
+--- 2026-11-27 10:18:23Z
+[AUDIT BOT]
+⚠️ DRIFT ALERT (paper betting): drift: last 30 bot picks, model expected 72%, actual 63%. Results are off the model by more than 8 points; check the league mix and recent rule changes.

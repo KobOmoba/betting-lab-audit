@@ -1,9 +1,9 @@
-⚽ GOALS 2026-11-25
-Singles P&L: ₦-45,410 (211W-63L, 56 open, 168 wins odds unknown)
-• Boreham Wood v Aldershot Over 1.5 85%
-• Stoke v Millwall Over 1.5 85%
-• Monterrey v Club America Over 1.5 80%
-• Toluca v Atlas Over 1.5 80%
-• Burnley v Birmingham Over 1.5 80%
-• Pisa v Modena Over 1.5 78%
-Report: betting-lab/reports/2026-11-25-goals.md
+⚽ GOALS 2026-11-27
+Singles P&L: ₦-57,280 (250W-78L, 32 open, 203 wins odds unknown)
+• Columbus Crew v Inter Miami Over 1.5 97%
+• Bodo/Glimt v KFUM Oslo Over 1.5 90%
+• Real Salt Lake v Vancouver Whitecaps Over 1.5 90%
+• Rosenborg v Molde Over 1.5 88%
+• Rakow v Piast Gliwice Over 1.5 88%
+• Kyoto v Cerezo Osaka Over 1.5 87%
+Report: betting-lab/reports/2026-11-27-goals.md
