@@ -1,0 +1,375 @@
+date,match,market,colour,ticket,result,score,corners,ko
+2026-11-04,Cardiff v West Ham,Over 1.5,green,G1,W,3-3,4-6,19:45
+2026-11-04,Wrexham v Middlesbrough,Middlesbrough to score,green,G1,L,2-0,3-2,19:45
+2026-11-04,RB Leipzig v Man City,Man City to score,green,G1,W,2-3,5-3,20:00
+2026-11-04,Slavia Prague v Arsenal,Arsenal to score,green,G2,W,1-2,4-2,20:00
+2026-11-04,Lens v Como,Como to score,green,G2,W,1-9,5-5,20:00
+2026-11-04,PSV v Club Brugge,Club Brugge to score,green,G2,W,1-2,8-5,20:00
+2026-11-04,Viking v Sabah,Over 2.5,green,G3,W,4-1,10-6,20:00
+2026-11-04,RB Leipzig v Man City,Over 2.5,green,G3,W,2-3,5-3,20:00
+2026-11-04,Slavia Prague v Arsenal,Slavia not to score,green,G3,L,1-2,4-2,20:00
+2026-11-04,Flamengo RJ v Gremio,Over 1.5,green,G4,W,3-1,7-4,22:30
+2026-11-04,Athletico-PR v Vasco,Athletico to score,green,G4,W,1-3,7-0,22:30
+2026-11-05,Botafogo RJ v Atletico-MG,Botafogo to score,green,G4,W,1-0,4-4,00:30
+2026-11-05,Sao Paulo v Corinthians,Under 2.5,green,G5,W,0-0,6-8,00:30
+2026-11-05,Aldosivi v River Plate,Under 2.5,green,G5,W,0-2,1-8,18:00
+2026-11-05,Gimnasia L.P. v Belgrano,Under 2.5,green,G5,L,2-1,2-7,22:15
+2026-11-05,Aldosivi v River Plate,River to score,green,G6,W,0-2,1-8,18:00
+2026-11-05,Palmeiras v Remo,Palmeiras to score,green,G6,W,6-1,5-3,22:30
+2026-11-05,Machida v Shanghai Shenhua,Machida to score,green,G6,W,2-1,4-4,10:00
+2026-11-04,Cardiff v West Ham,Match corners Over 8.5,green,C1,W,3-3,4-6,19:45
+2026-11-04,Bristol City v Wolves,Wolves corners Over 4.5,green,C1,W,1-2,2-5,20:00
+2026-11-04,RB Leipzig v Man City,Match corners Over 8.5,green,C1,L,2-3,5-3,20:00
+2026-11-04,Bristol City v Wolves,Match corners Over 8.5,green,,L,1-2,2-5,20:00
+2026-11-04,Cardiff v West Ham,Over 2.5,amber,,W,3-3,4-6,19:45
+2026-11-04,Wrexham v Middlesbrough,Over 1.5,amber,,W,2-0,3-2,19:45
+2026-11-04,Bristol City v Wolves,Under 2.5,amber,,L,1-2,2-5,20:00
+2026-11-04,Wrexham v Middlesbrough,Match corners Over 8.5,amber,,L,2-0,3-2,19:45
+2026-11-04,Dortmund v Betis,BTTS Yes,amber,,W,2-1,2-5,20:00
+2026-11-04,Porto v Napoli,Under 2.5,amber,,L,4-1,5-5,20:00
+2026-11-04,PSV v Club Brugge,Match corners Over 8.5,amber,,W,1-2,8-5,20:00
+2026-11-04,Slavia Prague v Arsenal,Arsenal corners Over 5.5,amber,,L,1-2,4-2,20:00
+2026-11-05,Lion City v Adelaide,Lion City to score,amber,,W,5-0,7-5,11:30
+2026-11-04,Bristol City v Wolves,Over 1.5,red,,W,1-2,2-5,20:00
+2026-11-04,Wrexham v Middlesbrough,BTTS Yes,red,,L,2-0,3-2,19:45
+2026-11-05,Botafogo RJ v Atletico-MG,Atletico-MG to score,red,,L,1-0,4-4,00:30
+2026-11-03,Internacional v Coritiba,Over 1.5,red,lost 1-0 (played before check),L,1-0,15-2,00:30
+2026-11-05,Leverkusen v Marseille,Leverkusen to score,green,H1,L,0-1,6-2,20:00
+2026-11-05,Sparta Praha v Bournemouth,Bournemouth to score,amber,downgraded: key striker not starting (pre-kickoff XI),W,1-3,3-10,17:45
+2026-11-05,Lincoln Red Imps v Hajduk Split,Hajduk to score,amber,downgraded: key striker not starting (pre-kickoff XI),L,1-0,0-8,17:45
+2026-11-05,Panathinaikos v CSKA Sofia,Panathinaikos to score,amber,downgraded: Dessers + Tetteh not starting (pre-kickoff XI),W,2-1,12-4,20:00
+2026-11-05,Twente v Pafos,Twente to score,green,H2,W,3-1,12-1,20:00
+2026-11-05,Celta Vigo v Union SG,Union SG to score,green,H2,W,1-2,11-1,20:00
+2026-11-05,Leverkusen v Marseille,Marseille not to score,red,downgraded after xG recheck,L,0-1,6-2,20:00
+2026-11-05,Getafe v Brighton,Getafe not to score,amber,downgraded after xG recheck,W,0-1,5-5,20:00
+2026-11-05,Kuching City v Gangwon,Under 2.5,amber,downgraded after xG recheck,W,2-0,2-10,12:15
+2026-11-05,Benfica v Lech Poznan,Over 2.5,amber,"downgraded: Pavlidis benched, Benfica rotated (pre-kickoff XI)",W,3-1,6-3,20:00
+2026-11-05,Torreense v Ararat-Armenia,Over 2.5,red,downgraded after xG recheck,W,3-2,4-6,20:00
+2026-11-05,Lugano v Kauno Zalgiris,Over 2.5,green,H3,W,3-0,4-2,20:00
+2026-11-05,Celtic v Besiktas,BTTS Yes,amber,downgraded: Vlahovic not starting (pre-kickoff XI),W,3-2,5-7,20:00
+2026-11-05,AC Milan v Ferencvaros,BTTS Yes,green,H4,L,0-2,2-4,17:45
+2026-11-05,Trabzonspor v Freiburg,BTTS Yes,green,H4,L,0-1,7-4,17:45
+2026-11-05,Lillestrom v Viktoria Plzen,Over 2.5,green,,L,0-1,3-6,17:45
+2026-11-05,NEC v Omonia,Over 2.5,green,H3,W,3-1,5-2,17:45
+2026-11-05,Crystal Palace v Hoffenheim,BTTS Yes,amber,downgraded after xG recheck,W,1-1,5-5,17:45
+2026-11-05,Sturm Graz v Celje,Under 2.5,amber,,L,2-3,12-2,20:00
+2026-11-05,Sunderland v Dinamo Zagreb,Under 2.5,amber,,W,0-2,5-3,20:00
+2026-11-05,Real Sociedad v Lyon,Real Sociedad to score,amber,,W,1-1,5-6,17:45
+2026-11-05,Anderlecht v Salzburg,BTTS Yes,amber,,L,2-0,5-4,17:45
+2026-11-05,Levski v Jagiellonia,BTTS Yes,amber,,L,1-0,4-5,17:45
+2026-11-05,AZ v Juventus,Juventus to score,amber,,W,1-2,4-2,20:00
+2026-11-05,Hapoel Beer-Sheva v OFI,Under 2.5,amber,,W,0-2,4-2,20:00
+2026-11-05,Midtjylland v Ajax,BTTS Yes,amber,,W,1-6,1-8,17:45
+2026-11-05,Atalanta v Kairat Almaty,Atalanta to score,amber,,W,1-1,9-2,17:45
+2026-11-05,Monaco v Nordsjaelland,Monaco to score,amber,,W,2-0,4-3,20:00
+2026-11-05,Sint-Truiden v Brann,Brann to score,amber,,W,1-1,4-7,20:00
+2026-11-05,Mjallby v Borac,Under 2.5,amber,,W,2-0,4-6,17:45
+2026-11-05,KuPS v Gent,Under 2.5,amber,,W,0-0,3-7,17:45
+2026-11-05,Svay Rieng v Tampines,Svay Rieng to score,amber,,W,2-0,3-6,12:15
+2026-11-05,Al Ettifaq v Al Hilal,Al Hilal to score,amber,,,,,
+2026-11-05,Al Ittihad v Neom,Over 2.5,amber,,,,,
+2026-11-05,BG Pathum v Tai Po,BG Pathum to score,amber,,W,4-1,1-3,12:15
+2026-11-05,Kitchee v Phnom Penh Crown,Phnom Penh Crown to score,amber,,W,2-1,5-5,10:00
+2026-11-06,Cruzeiro v Bahia,Over 1.5,amber,,W,3-2,5-7,00:30
+2026-11-05,Benfica v Lech Poznan,Benfica corners Over 5.5,amber,,W,3-1,6-3,20:00
+2026-11-05,Celtic v Besiktas,Celtic corners Over 5.5,amber,,L,3-2,5-7,20:00
+2026-11-05,AC Milan v Ferencvaros,Match corners Under 9.5,amber,,W,0-2,2-4,17:45
+2026-11-05,Celta Vigo v Union SG,Match corners Under 9.5,amber,,L,1-2,11-1,20:00
+2026-11-05,Leverkusen v Marseille,Leverkusen corners Over 4.5,amber,,W,0-1,6-2,20:00
+2026-11-05,Thun v Hearts,Goal markets,red,avoid,,,,
+2026-11-06,Cruzeiro v Bahia,Over 1.5,green,,W,3-2,5-7,00:30
+2026-11-06,Cruzeiro v Bahia,BTTS Yes,amber,,W,3-2,5-7,00:30
+2026-11-06,Cruzeiro v Bahia,Over 2.5,amber,,W,3-2,5-7,00:30
+2026-11-06,Cruzeiro v Bahia,Cruzeiro corners Over 3.5,green,,W,3-2,5-7,00:30
+2026-11-06,Vitoria v Fluminense,Over 1.5,amber,,W,0-3,9-6,23:00
+2026-11-06,Vitoria v Fluminense,BTTS Yes,red,,L,0-3,9-6,23:00
+2026-11-06,Vitoria v Fluminense,Over 2.5,red,,W,0-3,9-6,23:00
+2026-11-06,Vitoria v Fluminense,Vitoria to score,amber,,L,0-3,9-6,23:00
+2026-11-06,Vitoria v Fluminense,Match corners Under 10.5,amber,,L,0-3,9-6,23:00
+2026-11-06,Van v Pyunik,Pyunik to score,green,T2,W,0-3,,11:00
+2026-11-06,Polissya Zhytomyr v Veres Rivne,Polissya Zhytomyr to score,green,,W,2-0,5-1,11:00
+2026-11-06,Bnei Yehuda Tel Aviv v Maccabi Ahi Nazareth,Bnei Yehuda Tel Aviv to score,green,,W,2-1,,13:00
+2026-11-06,BKMA v Alashkert FC,Alashkert FC to score,amber,,W,4-1,,15:00
+2026-11-06,FC Roskilde v HIK,FC Roskilde to score,green,T3,W,2-1,,18:00
+2026-11-06,Rapid Wien v Wolfsberger AC,Rapid Wien Over 1.5,green,T1,W,6-0,5-3,18:30
+2026-11-06,FC Arges Pitesti v Dinamo Bucuresti,Dinamo Bucuresti to score,amber,,W,2-1,6-7,18:30
+2026-11-06,Heracles v Roda JC Kerkrade,Heracles to score,green,T1-T3,W,5-1,6-2,19:00
+2026-11-06,Ascoli v Palermo,Palermo to score,amber,,W,1-1,5-2,19:30
+2026-11-06,CF Os Belenenses v Lusitano de Evora,CF Os Belenenses to score,green,T1-T3,L,0-0,,20:00
+2026-11-07,Al-Ettifaq v Al Hilal,Al Hilal Over 1.5,green,,,,,
+2026-11-07,CD Plaza Amador v Sporting San Miguelito,CD Plaza Amador to score,green,,W,1-2,,01:30
+2026-11-07,FC Tokyo v Kashima Antlers,Over 1.5,amber,,W,2-0,5-7,06:00
+2026-11-07,FCI Levadia v Nomme JK Kalju,Over 1.5,green,T4,W,2-2,,10:30
+2026-11-07,FK Struga v KF Shkendija,Over 1.5,amber,,L,1-0,,11:00
+2026-11-07,Belshina Bobruisk v Isloch,Over 1.5,green,,W,2-3,,11:45
+2026-11-07,1. FC Nurnberg v Darmstadt,Over 1.5,amber,,W,2-0,10-3,12:00
+2026-11-07,Spaeri v Dinamo Batumi,Dinamo Batumi to score,green,,W,3-2,,13:00
+2026-11-07,RKAV Volendam v De Treffers,De Treffers to score,green,,W,3-1,,13:30
+2026-11-07,Barendrecht v Quick Boys,Quick Boys to score,green,,W,1-2,,14:00
+2026-11-07,FC Noah v Shirak,FC Noah to score,green,,W,1-0,,15:00
+2026-11-07,Al Najma v Al-Ula FC,Al-Ula FC to score,amber,,W,1-3,2-3,15:00
+2026-11-07,Cove Rangers v Hamilton Academical,Hamilton Academical to score,amber,,L,4-0,,15:00
+2026-11-07,Ross County v Peterhead,Ross County Over 1.5,green,T2,W,4-1,,15:00
+2026-11-07,Gyirmot v Tiszakecske,Over 1.5,amber,,W,1-1,,16:00
+2026-11-07,BW Linz v Floridsdorfer AC,BW Linz Over 1.5,green,T1,W,3-0,5-0,16:30
+2026-11-07,Ludogorets Razgrad v CSKA 1948,Over 1.5,amber,,W,2-2,9-4,16:30
+2026-11-07,Al-Gharafa v Al-Duhail SC,Al-Duhail SC to score,amber,,W,1-2,3-10,16:30
+2026-11-07,DAC 1904 Dunajska Streda v FC Kosice,DAC 1904 Dunajska Streda Over 1.5,green,T3,W,3-2,9-1,17:00
+2026-11-07,Linfield v Coleraine,Coleraine to score,amber,,L,3-0,,18:00
+2026-11-07,Hertha BSC v Wolfsburg,Over 1.5,amber,,W,2-1,10-3,19:30
+2026-11-07,Roma v Sassuolo,Roma Over 1.5,green,T1-T2,W,3-0,12-1,19:45
+2026-11-07,Paris Saint-Germain v Troyes,Paris Saint-Germain Over 1.5,green,T1-T4,L,1-0,5-1,20:05
+2026-11-07,Sporting CP v Moreirense,Sporting CP Over 1.5,green,T2-T4,L,1-0,8-4,20:30
+2026-11-07,Monagas SC v Deportivo Tachira,Deportivo Tachira to score,amber,,W,0-2,4-9,23:00
+2026-11-07,DAC 1904 Dunajska Streda v FC Kosice,1X2 home,green,W1,W,3-2,9-1,17:00
+2026-11-07,Paris Saint-Germain v Troyes,1X2 home,green,W1-W2,W,1-0,5-1,20:05
+2026-11-07,Roma v Sassuolo,1X2 home,green,W1,W,3-0,12-1,19:45
+2026-11-07,Ross County v Peterhead,1X2 home,green,W2,W,4-1,,15:00
+2026-11-07,Arsenal v Hull City,Arsenal corners Over 4.5,green,C1,W,1-0,7-4,15:00
+2026-11-07,VfB Stuttgart v Werder Bremen,VfB Stuttgart corners Over 5.5,green,C1,L,1-0,4-4,17:30
+2026-11-07,Roma v Sassuolo,Roma corners Over 4.5,green,C1,W,3-0,12-1,19:45
+2026-11-07,Borussia Dortmund v Elversberg,Borussia Dortmund corners Over 5.5,green,C2,W,2-1,6-6,14:30
+2026-11-07,Queens Park Rangers v Lincoln City,Queens Park Rangers corners Over 4.5,green,C2,W,2-1,6-2,15:00
+2026-11-07,Portsmouth v Stoke City,Portsmouth corners Over 4.5,green,C2,W,1-2,7-0,12:30
+2026-11-07,Malaga v Racing Santander,Malaga corners Over 3.5,green,,W,1-2,6-3,13:00
+2026-11-08,SC Heerenveen v Feyenoord,Over 1.5,green,T3,W,5-3,4-1,11:15
+2026-11-08,Napoli v Lazio,Over 1.5,green,T4,W,1-1,6-6,11:30
+2026-11-08,Club Brugge v Anderlecht,Over 1.5,green,T1,W,1-1,9-1,12:30
+2026-11-08,FC Twente v Ajax,Over 1.5,green,,W,2-2,9-2,13:30
+2026-11-08,Slavia Prague v Artis Brno,Slavia Prague to score,green,,W,4-1,10-1,14:00
+2026-11-08,FC Stockholm v Pitea,Over 1.5,green,,W,3-0,,14:00
+2026-11-08,Inter v Como,Over 1.5,green,T2,W,2-0,4-2,17:00
+2026-11-08,Union St.Gilloise v Genk,Over 1.5,green,,L,1-0,10-3,17:30
+2026-11-08,Vitoria de Guimaraes v FC Porto,FC Porto to score,green,,W,1-2,4-5,18:00
+2026-11-08,Lech Poznan v Zaglebie Lubin,Over 1.5,green,T2-T4,W,2-2,12-1,19:15
+2026-11-08,Atletico Madrid v Barcelona,Over 1.5,green,T1-T3,W,1-2,4-2,20:00
+2026-11-08,Estrela da Amadora v Benfica,Over 1.5,green,T1-T4,W,2-3,1-10,20:30
+2026-11-08,Bolivar v The Strongest,Over 1.5,green,T2-T3,L,1-0,7-4,21:15
+2026-11-08,Genoa v Milan,Milan to score,amber,,W,1-2,3-0,14:00
+2026-11-08,Levski Sofia v CSKA Sofia,Over 1.5,amber,,W,0-3,3-3,15:00
+2026-11-08,Sturm Graz v Salzburg,Over 1.5,amber,,W,3-4,1-2,16:00
+2026-11-08,Zrinjski Mostar v FK Sarajevo,Zrinjski Mostar to score,amber,,L,0-0,,16:30
+2026-11-08,Vitoria de Guimaraes v FC Porto,Double chance X2,green,W3,W,1-2,4-5,18:00
+2026-11-08,Estrela da Amadora v Benfica,Double chance X2,green,W3,W,2-3,1-10,20:30
+2026-11-08,Union St.Gilloise v Genk,1X2 home,green,W4,W,1-0,10-3,17:30
+2026-11-08,Bolivar v The Strongest,1X2 home,green,W4,W,1-0,7-4,21:15
+2026-11-08,Celtic v Kilmarnock,Celtic corners Over 5.5,green,C3,W,1-0,8-3,16:00
+2026-11-08,AZ Alkmaar v FC Groningen,AZ Alkmaar corners Over 5.5,green,C3,W,4-3,7-0,15:45
+2026-11-08,Freiburg v Union Berlin,Freiburg corners Over 4.5,green,C3,W,2-0,5-1,16:30
+2026-11-08,Real Sociedad v Rayo Vallecano,Real Sociedad corners Over 4.5,green,C4,W,1-0,7-6,15:15
+2026-11-08,St.Truiden v Zulte Waregem,St.Truiden corners Over 4.5,green,C4,W,4-1,5-4,18:15
+2026-11-08,Hoffenheim v Schalke 04,Hoffenheim corners Over 4.5,green,C4,W,2-1,6-4,18:30
+2026-11-08,Lech Poznan v Zaglebie Lubin,Double chance 1X,green,W3,W,2-2,12-1,19:15
+2026-11-08,Club Brugge v Anderlecht,Double chance 1X,green,W4,W,1-1,9-1,12:30
+2026-11-12,Czechia v Spain,1X2 away,green,T001,W,0-2,4-10,19:45
+2026-11-14,Yeovil v Boreham Wood,Over 1.5,green,,W,2-2,,15:00
+2026-11-14,Rochdale v York,Over 1.5,green,,L,0-1,6-7,15:00
+2026-11-14,Scunthorpe v Worthing,Over 1.5,green,,W,1-1,,15:00
+2026-11-14,Southend v Aldershot,Over 1.5,amber,,W,2-1,,15:00
+2026-11-14,Eastleigh v Fylde,Over 1.5,amber,,W,1-2,,15:00
+2026-11-14,Portugal v Denmark,1X2 home,green,T003,L,1-4,6-7,19:45
+2026-11-18,Flamengo v Athletico Paranaense,Over 1.5,green,,W,2-1,5-4,23:30
+2026-11-18,Remo v Chapecoense,Over 1.5,green,,W,2-0,4-5,23:00
+2026-11-18,Coritiba v Santos,Over 1.5,amber,,L,0-1,5-3,22:30
+2026-11-18,Cruzeiro v Palmeiras,Over 1.5,amber,,W,2-1,7-1,23:30
+2026-11-18,Gremio v Bahia,Over 1.5,amber,,L,0-0,7-4,00:30
+2026-11-18,Corinthians v Botafogo,Over 1.5,amber,,W,4-0,2-2,00:30
+2026-11-18,Vitoria v Bragantino,Over 1.5,red,,W,2-1,7-8,22:30
+2026-11-18,Vasco v Internacional,Over 1.5,amber,,W,2-1,12-8,22:30
+2026-11-20,Molde v Bodo/Glimt,Over 1.5,green,G1,W,2-4,7-6,18:00
+2026-11-20,Bayern Munich v FC Koln,Over 1.5,green,G1,W,1-1,5-0,19:30
+2026-11-20,Southend v Boreham Wood,Over 1.5,green,G1,W,2-3,,19:45
+2026-11-20,Karvina v Ostrava B,Karvina to score,green,W1,W,1-3,,17:00
+2026-11-20,Ind. del Valle v Macara,Ind. del Valle to score,green,W1,L,0-1,7-5,17:00
+2026-11-20,SK Rapid II v BW Linz,BW Linz to score,green,W1,W,1-6,0-6,17:30
+2026-11-21,Norwich v Cardiff,Over 1.5,green,G1,W,2-1,8-3,12:30
+2026-11-21,Southampton v Derby,Southampton to score,green,G1,W,2-0,10-4,12:30
+2026-11-21,Galatasaray v Samsunspor,Galatasaray to score,green,G1,W,2-1,5-8,13:00
+2026-11-21,Tromso v Viking,Over 1.5,green,G1,W,3-2,2-7,13:00
+2026-11-21,Ein Frankfurt v Hoffenheim,Over 1.5,green,G1,L,1-0,9-5,14:30
+2026-11-21,M'gladbach v Dortmund,Dortmund to score,green,G1,,,,
+2026-11-21,Union Berlin v RB Leipzig,Over 1.5,green,G1,W,1-5,4-8,14:30
+2026-11-21,Worthing v Harrogate,Worthing to score,green,G1,W,2-1,,15:00
+2026-11-21,Celtic v St Mirren,Celtic to score,green,G1,W,4-1,4-5,15:00
+2026-11-21,Nijmegen v PSV Eindhoven,Over 1.5,green,G1,W,1-4,5-3,15:30
+2026-11-21,LASK v Hartberg,LASK to score,green,G1,W,2-1,8-6,16:00
+2026-11-21,Nice v Paris SG,Paris SG to score,green,G1,,,,
+2026-11-21,Catanzaro v Palermo,Over 1.5,green,G2,W,3-1,1-7,16:15
+2026-11-21,Parma v Roma,Roma to score,green,G2,W,1-5,3-8,17:00
+2026-11-21,Young Boys v Thun,Over 1.5,green,G2,W,3-2,2-5,17:00
+2026-11-21,Feyenoord v Excelsior,Over 1.5,green,G2,W,2-3,8-4,17:45
+2026-11-21,Mechelen v Club Brugge,Over 1.5,green,G2,W,1-5,5-7,19:45
+2026-11-21,Strasbourg v Brest,Over 1.5,green,G2,L,0-1,8-1,19:45
+2026-11-21,Groningen v Heerenveen,Over 1.5,green,G2,W,1-3,4-4,20:00
+2026-11-21,Real Madrid v Celta,Real Madrid to score,green,G2,W,2-1,8-3,20:00
+2026-11-21,FC Dallas v Portland Timbers,Over 1.5,green,G2,W,3-0,7-5,21:00
+2026-11-21,Inter Miami v Columbus Crew,Over 1.5,green,G2,W,0-3,3-3,23:00
+2026-11-21,Amedspor v Rizespor,Over 1.5,green,W1,W,0-2,7-4,13:00
+2026-11-21,Sigma Olomouc v Slavia Prague,Slavia Prague to score,green,W1,W,0-2,5-6,14:00
+2026-11-21,B. Monchengladbach v Dortmund,Dortmund to score,green,W1,W,0-1,7-7,14:30
+2026-11-21,Omonia v APOEL,Omonia to score,green,W1,W,1-1,1-2,15:00
+2026-11-21,Nijmegen v PSV,Over 1.5,green,W1,W,1-4,5-3,15:30
+2026-11-21,Tirol v A. Lustenau,Over 1.5,green,W1,L,0-1,7-2,16:00
+2026-11-21,Nice v PSG,PSG to score,green,W1,,,,
+2026-11-21,Utrecht v Cambuur,Over 1.5,green,W1,W,2-3,3-3,17:45
+2026-11-21,Academia del Balompie v Aurora,Over 1.5,green,W1,,,,
+2026-11-22,Barcelona v Villarreal,Barcelona to score,green,G1,W,3-2,10-0,13:00
+2026-11-22,Sparta Rotterdam v AZ Alkmaar,Over 1.5,green,G1,W,1-5,5-4,13:30
+2026-11-22,Augsburg v Mainz,Over 1.5,green,G1,W,3-1,6-0,14:30
+2026-11-22,Basel v Luzern,Over 1.5,green,G1,W,0-2,5-8,15:30
+2026-11-22,Go Ahead Eagles v For Sittard,Over 1.5,green,G1,L,0-1,13-1,15:45
+2026-11-22,Aalesund v Rosenborg,Over 1.5,green,G1,W,2-2,4-11,16:00
+2026-11-22,Atalanta v Inter,Inter to score,green,G1,W,4-4,5-6,19:45
+2026-11-22,Nashville SC v FC Cincinnati,Over 1.5,green,G1,L,0-1,9-2,21:00
+2026-11-22,Chicago Fire v Charlotte,Over 1.5,green,G1,W,1-2,5-8,23:30
+2026-11-22,Inter Miami v Columbus Crew,Over 1.5,green,W1,W,0-3,3-3,23:00
+2026-11-22,Oriente Petrolero v Independiente,Over 1.5,green,W1,W,2-2,10-3,23:30
+2026-11-22,Araz v Neftci Baku,Neftci Baku to score,green,W1,W,1-3,,10:30
+2026-11-22,Svay Rieng v Angkor Tiger,Over 1.5,green,W1,,,,
+2026-11-22,Twente v Willem II,Over 1.5,green,W1,W,2-1,6-0,11:15
+2026-11-22,Ajax v Den Haag,Over 1.5,green,W1,W,3-0,8-3,13:30
+2026-11-22,Din. Zagreb v Istra 1961,Din. Zagreb to score,green,W1,W,3-2,6-2,14:00
+2026-11-22,Racing Santander v Real Sociedad,Over 1.5,green,W1,W,3-2,7-14,15:15
+2026-11-22,Apollon v Omonia 29th May,Apollon to score,green,W1,W,1-0,4-1,17:00
+2026-11-22,Colo Colo v U. Catolica,Colo Colo to score,green,W1,W,3-0,4-9,21:00
+2026-11-22,AC Milan v Frosinone,Handicap Frosinone +3,green,N1,L,5-1,2-9,17:00
+2026-11-22,Sparta Prague v Liberec,Handicap Liberec +3,green,N1,W,1-3,5-7,17:00
+2026-11-22,Nordsjaelland v FC Copenhagen,Handicap FC Copenhagen +3,green,N1,,,,
+2026-11-22,Osasuna v Malaga,Handicap Malaga +3,green,N1,W,1-0,4-1,17:30
+2026-11-22,Gent U23 v Francs Borains,Handicap Gent U23 +3,green,N1,W,2-0,7-2,18:15
+2026-11-22,Orense v Mushuc Runa,Handicap Mushuc Runa +3,green,N1,W,2-3,11-1,19:00
+2026-11-22,Fuerte San Francisco v Inca Aruba,Handicap Inca Aruba +3,green,N1,W,0-0,,21:00
+2026-11-22,Atletico GO v Vila Nova FC,Handicap Vila Nova FC +3,green,N1,W,1-1,,21:30
+2026-11-22,LDU Quito v Aucas,Handicap Aucas +3,green,N1,W,0-1,,21:30
+2026-11-22,River Plate v Lanus,Handicap Lanus +3,green,N1,W,3-1,5-4,22:00
+2026-11-22,Inter San Carlos v Sporting FC,Handicap Inter San Carlos +3,green,N1,W,2-4,,22:00
+2026-11-22,Ferretti v Sport Sebaco,Handicap Sport Sebaco +3,green,N1,,,,
+2026-11-22,Guadalajara Chivas v Cruz Azul,Handicap Cruz Azul +3,green,N1,W,1-0,3-5,23:07
+2026-11-22,Motagua v Olimpia,Handicap Motagua +3,green,N1,W,2-0,,23:15
+2026-11-22,SA Bulo Bulo v Always Ready,Over 1.5,green,N1,W,0-3,3-5,23:30
+2026-11-22,Carlos Mannucci v ADA Jaen,Handicap ADA Jaen +3,green,N1,,,,
+2026-11-22,Instituto v Huracan,Handicap Huracan +3,green,N1,W,2-1,2-3,01:00
+2026-11-22,Diriangen v Managua FC,Handicap Managua FC +3,green,N1,,,,
+2026-11-22,Queretaro v Necaxa,Handicap Necaxa +3,green,N1,W,2-2,5-6,01:10
+2026-11-22,Marquense v Aurora F.C.,Handicap Aurora F.C. +3,green,N1,W,2-1,,01:10
+2026-11-23,Mes Kerman v Besat Kermanshah,Handicap Besat Kermanshah +3,green,G1,W,0-0,,11:00
+2026-11-23,Ch. Odesa v Epitsentr,Handicap Ch. Odesa +3,green,G1,W,0-1,0-2,11:00
+2026-11-23,LNZ Cherkasy v Polissya Zhytomyr,Handicap LNZ Cherkasy +3,green,G1,W,1-1,3-3,11:00
+2026-11-23,Saipa v Naft Bandar Abbas,Handicap Naft Bandar Abbas +3,green,G1,W,0-0,,10:30
+2026-11-23,Shkendija v Sileks,Handicap Sileks +3,green,G1,W,1-1,,12:00
+2026-11-23,Saham v Oman Club,Handicap Saham +3,green,G1,,,,12:40
+2026-11-23,Shenavarsazi Qeshm v Naft Gachsaran,Handicap Naft Gachsaran +3,green,G1,,,,13:45
+2026-11-23,El Gouna v Zamalek,Handicap El Gouna +3,green,G1,W,1-2,4-9,15:00
+2026-11-23,Wadi Degla v Al Ittihad,Handicap Al Ittihad +3,green,G1,W,1-1,6-1,15:00
+2026-11-23,Asteras Tripolis v Aris,Handicap Asteras Tripolis +3,green,G1,W,0-1,2-1,15:00
+2026-11-23,Bahla v Al Samail,Handicap Al Samail +3,green,G1,,,,15:00
+2026-11-23,Steaua Bucuresti v Chindia Targoviste,Handicap Steaua Bucuresti +3,green,G1,L,0-3,,15:00
+2026-11-23,Jeddah v Damac,Handicap Jeddah +3,green,G1,W,0-2,9-4,15:15
+2026-11-23,Al Ain v Esteghlal F.C.,Al Ain to score,green,G1,W,1-1,9-4,16:00
+2026-11-23,Shamal v Al Ahli SC,Al Ahli SC to score,green,G2,W,3-2,5-0,16:00
+2026-11-23,Tractor v Al Wasl,Handicap Tractor +3,green,G2,L,1-5,6-11,16:00
+2026-11-23,Ben Aknoun v USM Alger,Handicap Ben Aknoun +3,green,G2,W,0-1,,16:45
+2026-11-23,Basaksehir v Corum,Over 1.5,green,G2,W,4-2,3-1,17:00
+2026-11-23,Slaven Belupo v Osijek,Handicap Slaven Belupo +3,green,G2,W,1-0,1-8,17:00
+2026-11-23,Krasava v Anorthosis,Handicap Krasava +3,green,G2,W,1-2,5-4,17:00
+2026-11-23,Podbeskidzie v Termalica B-B.,Handicap Podbeskidzie +3,green,G2,W,1-1,,17:00
+2026-11-23,Bodrumspor v Vanspor FK,Handicap Vanspor FK +3,green,G2,W,2-1,5-5,17:00
+2026-11-23,Kabylie v MC Alger,Handicap MC Alger +3,green,G2,W,1-1,,18:00
+2026-11-23,Brondby v Midtjylland,Handicap Midtjylland +3,green,G2,W,0-2,7-1,18:00
+2026-11-23,Al Ahly v Pyramids,Handicap Al Ahly +3,green,G2,W,0-2,5-5,18:00
+2026-11-23,Wieczysta Krakow v Motor Lublin,Handicap Motor Lublin +3,green,G2,W,2-1,6-8,18:00
+2026-11-23,Sepsi Sf. Gheorghe v FC Rapid Bucuresti,Handicap Sepsi Sf. Gheorghe +3,green,G2,,,,18:00
+2026-11-23,Hammarby v Goteborg,Hammarby to score,green,G2,W,3-1,6-4,18:00
+2026-11-23,Orgryte v Kalmar,Handicap Orgryte +3,green,G2,W,3-2,1-1,18:00
+2026-11-23,Real Oruro v Guabira,Over 1.5,green,G2,W,0-3,6-2,19:00
+2026-11-23,Jong Ajax v Jong AZ,Handicap Jong AZ +3,green,G3,L,3-0,13-4,19:00
+2026-11-23,Jong PSV v Jong Utrecht,Handicap Jong Utrecht +3,green,G3,W,3-2,2-7,19:00
+2026-11-23,Vitesse v De Graafschap,Handicap De Graafschap +3,green,G3,W,0-1,4-5,19:00
+2026-11-23,Juventud v Defensor Sp.,Handicap Defensor Sp. +3,green,G3,W,0-1,,19:30
+2026-11-23,Monza v Fiorentina,Handicap Monza +3,green,G3,W,3-0,3-7,19:45
+2026-11-23,Brentford v Everton,Handicap Everton +3,green,G3,L,4-0,6-3,20:00
+2026-11-23,Levante v Elche,Handicap Elche +3,green,G3,W,1-1,5-1,20:00
+2026-11-23,Gimnasia L.P. v Newells Old Boys,Handicap Newells Old Boys +3,green,G3,W,4-2,4-8,20:00
+2026-11-23,2 de Mayo v San Lorenzo,Handicap San Lorenzo +3,green,G3,W,1-1,5-7,21:00
+2026-11-23,Internacional v Vitoria,Handicap Vitoria +3,green,G3,W,2-5,11-5,22:30
+2026-11-23,Albion v Danubio,Handicap Danubio +3,green,G3,W,1-1,,22:30
+2026-11-24,Shanghai Port v Buriram,Handicap Buriram +3,green,G1,W,3-1,2-1,12:15
+2026-11-24,OKMK v Navbahor Namangan,Handicap OKMK +3,green,G1,,,,13:15
+2026-11-24,Gagra v Dinamo Tbilisi,Gagra Under 2.5,green,G1,W,1-2,,15:00
+2026-11-24,Zenit v Krylya Sovetov,Zenit to score,green,G1,W,1-0,,16:30
+2026-11-24,Arab Contractors v Al Qanah,Handicap Al Qanah +3,green,G1,,,,18:00
+2026-11-24,Al Nassr v Al Sadd,Al Nassr to score,green,G1,W,2-1,5-4,18:15
+2026-11-24,Norwich v QPR,QPR Under 2.5,green,G1,,,,19:45
+2026-11-24,Carrick Rangers v Glenavon,Handicap Glenavon +3,green,G1,W,2-2,,19:45
+2026-11-24,Glentoran v Larne,Handicap Glentoran +3,green,G1,W,2-3,,19:45
+2026-11-24,Loughgall v Queens Univ.,Handicap Queens Univ. +3,green,G1,W,0-2,,19:45
+2026-11-24,Carlisle v Tamworth,Carlisle to score,green,G1,W,1-2,,19:45
+2026-11-24,Manchester City v Napoli,Manchester City to score,green,G1,W,2-2,9-3,20:00
+2026-11-24,Tafic FC v Morupule,Handicap Morupule +3,green,N1,,,,17:00
+2026-11-24,Bodo/Glimt v LASK,Bodo/Glimt to score,green,N1,W,1-0,4-0,17:45
+2026-11-24,Galatasaray v Aston Villa,Handicap Galatasaray +3,green,N1,W,1-0,5-1,17:45
+2026-11-24,Juve Stabia v Catanzaro,Handicap Catanzaro +3,green,N1,W,1-3,1-3,18:00
+2026-11-24,Cesena v Ascoli,Handicap Cesena +3,green,N1,W,5-1,6-4,19:00
+2026-11-24,Entella v Verona,Handicap Entella +3,green,N1,W,2-1,7-5,19:00
+2026-11-24,L.R. Vicenza v Carrarese,Handicap L.R. Vicenza +3,green,N1,W,0-1,8-3,19:00
+2026-11-24,Bristol City v Wrexham,Handicap Wrexham +3,green,N1,W,1-1,4-9,19:45
+2026-11-24,Portsmouth v West Ham,Handicap Portsmouth +3,green,N1,W,1-0,4-5,19:45
+2026-11-24,Sheffield Utd v Southampton,Handicap Southampton +3,green,N1,W,1-1,9-6,19:45
+2026-11-24,Arbroath v Airdrieonians,Handicap Airdrieonians +3,green,N1,W,1-3,,19:45
+2026-11-24,Ayr v Inverness,Handicap Ayr +3,green,N1,W,2-1,,19:45
+2026-11-24,Ross County v Stenhousemuir,Handicap Stenhousemuir +3,green,N1,W,1-1,,19:45
+2026-11-24,Feyenoord v FC Porto,Handicap Feyenoord +3,green,N1,W,0-1,8-4,20:00
+2026-11-24,RB Leipzig v Lens,RB Leipzig to score,green,N1,W,3-1,10-4,20:00
+2026-11-24,Rangers v Aberdeen,Rangers to score,green,N1,W,3-2,2-3,20:00
+2026-11-24,Universidad Central v Anzoategui FC,Handicap Anzoategui FC +3,green,N1,,,,23:30
+2026-11-24,America De Cali v Dep. Cali,Handicap Dep. Cali +3,green,N1,W,2-1,6-7,01:30
+2026-11-24,San Jose Earthquakes v Houston Dynamo,Handicap Houston Dynamo +3,green,N1,W,2-1,7-5,03:00
+2026-11-25,Montedio Yamagata v Iwata,Iwata Under 2.5,track,,W,1-0,,10:00
+2026-11-25,Sagan Tosu v Oita Trinita,Sagan Tosu Under 2.5,track,,L,4-0,,10:00
+2026-11-25,Ulinzi Stars v Leopards,Under 3.5,track,,,,,12:30
+2026-11-25,Bokelj v Petrovac,Under 3.5,track,,W,0-0,,13:00
+2026-11-25,Watford v Blackburn,Watford Under 2.5,track,,W,0-1,5-4,19:45
+2026-11-25,Vanraure v Albirex Niigata,COUNCIL Away or Over 2.5,value,V1,W,0-1,,09:30
+2026-11-25,Chiba v Nagoya Grampus,COUNCIL Home or Over 2.5,value,V1,W,1-2,6-6,10:00
+2026-11-25,Shonan Bellmare v Kofu,Under 3.5,value,V1,W,1-0,,10:00
+2026-11-25,Urawa Reds v Cerezo Osaka,COUNCIL Away or GG,value,V1,W,2-2,3-10,10:30
+2026-11-25,Kryvbas v FC Kharkiv,FC Kharkiv Under 2.5,value,V2,W,0-2,0-3,11:00
+2026-11-25,Muang Thong Utd v Nakhon Ratchasima FC,Under 3.5,value,V2,L,3-2,,11:30
+2026-11-25,Rustavi v Meshakhte Tkibuli,Under 3.5,value,V2,W,2-1,,15:00
+2026-11-25,Enppi v Ceramica Cleopatra,Over 1.5,value,V2,L,1-0,1-4,18:00
+2026-11-26,Gangwon v Kitchee,Kitchee Under 1.5,green,C1,L,3-2,14-0,10:00
+2026-11-26,Svay Rieng v Machida,Svay Rieng Under 2.5,green,C2,W,2-0,2-6,12:15
+2026-11-26,Besiktas v H. Beer Sheva,Double chance 1X,green,C2,W,2-1,11-4,17:45
+2026-11-26,Celta Vigo v Bournemouth,Celta Vigo Under 2.5,green,C2,W,1-2,6-5,17:45
+2026-11-26,Olympiacos Piraeus v AC Milan,Olympiacos Piraeus Under 2.5,green,C1,W,2-4,6-1,17:45
+2026-11-26,Salzburg v Ararat-Armenia,Ararat-Armenia Under 1.5,green,C1,W,2-0,9-3,17:45
+2026-11-26,Brighton v Univ. Craiova,Univ. Craiova Under 1.5,green,C1,W,4-0,9-0,17:45
+2026-11-26,Egnatia v Lincoln Red Imps,Lincoln Red Imps Under 2.5,green,C1,W,2-1,10-0,17:45
+2026-11-26,Iberia 1999 v Getafe,Iberia 1999 Under 1.5,green,C2,W,1-0,3-5,17:45
+2026-11-26,Jablonec v Lugano,Jablonec Under 2.5,green,C1,W,2-0,5-3,17:45
+2026-11-26,Pafos v Midtjylland,Pafos Under 2.5,green,C2,W,0-2,5-5,17:45
+2026-11-26,Crystal Palace v Real Sociedad,Real Sociedad Under 2.5,green,C2,W,2-1,2-7,20:00
+2026-11-26,Juventus v Omonia,Omonia Under 1.5,green,C2,W,4-1,5-3,20:00
+2026-11-26,Lyon v Lillestrom,Lillestrom Under 1.5,green,C2,W,0-0,9-6,20:00
+2026-11-26,OFI Crete v Anderlecht,OFI Crete Under 2.5,green,C1,W,1-3,3-7,20:00
+2026-11-26,Sparta Prague v AZ Alkmaar,Sparta Prague Under 2.5,green,C1,W,2-4,2-0,20:00
+2026-11-26,Sunderland v Jagiellonia,Jagiellonia Under 1.5,green,C2,W,1-1,8-3,20:00
+2026-11-26,Gent v Crvena zvezda,Crvena zvezda Under 2.5,green,C1,W,1-1,3-10,20:00
+2026-11-26,Inter Escaldes v FC Copenhagen,Double chance X2,green,C2,,,,20:00
+2026-11-26,AC Taipei v Hang Yuen,Under 3.5,value,V1,,,,07:00
+2026-11-26,Kuching City FC v Phnom Penh Crown,Kuching City FC Under 2.5,value,V1,L,3-0,2-4,10:00
+2026-11-26,Kauno Zalgiris v Riga FC,Under 3.5,value,V1,W,2-0,4-5,17:45
+2026-11-26,Hajduk Split v St. Truiden,Under 3.5,value,V1,W,0-2,6-2,20:00
+2026-11-26,Nordsjaelland v Panathinaikos,Under 3.5,value,V1,L,3-2,5-3,20:00
+2026-11-26,Ajax v Thun,1X2 home,track,,W,4-0,6-5,17:45
+2026-11-26,Ferencvaros v Celje,1X2 home,track,,L,0-0,6-2,20:00
+2026-11-26,Hoffenheim v Sturm Graz,1X2 home,track,,W,3-1,10-4,20:00
+2026-11-27,Livyi Bereg v Kolos Kovalivka,Under 3.5,track,,,,,11:00
+2026-11-27,Brezice v Triglav,Brezice Under 1.5,track,,,,,16:00
+2026-11-27,Saint-Omer v Caen,Saint-Omer Under 1.5,track,,,,,19:00
+2026-11-27,Wacker Innsbruck v First Vienna,First Vienna Under 2.5,track,,,,,19:30
+2026-11-27,Carmarthen Town v Pure Swansea,COUNCIL Away or Over 2.5,track,,,,,19:30
+2026-11-27,Jamaica W v Costa Rica W,Costa Rica W Under 1.5,track,,,,,22:00
+2026-11-27,Shkendija Haracine v Bregalnica Stip,Under 3.5,track,,,,,11:00
+2026-11-27,Bashkimi v FK Skopje,Under 3.5,track,,,,,12:00
+2026-11-27,Leuven v Kortrijk,Under 3.5,track,,,,,19:45

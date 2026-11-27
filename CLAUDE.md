@@ -9,9 +9,12 @@ build the independent auditor's proof (`AUDITOR_REPORT.md`, plan in `AUDIT_PLAN.
   `/home/user/aios-ro`: `git -C /home/user/aios-ro pull -q`, or if missing `git clone --depth 1 https://github.com/KobOmoba/aios /home/user/aios-ro`.
   **Never call add_repo in a scheduled run** (it waits for Bayo's tap and blocks the whole run, as on 26 Nov). If the clone fails,
   skip only the council steps, write one line in `audit/COUNCIL_SKIPPED.md` (date + reason) and carry on with everything else.
-- **Never message Bayo's Telegram.** `common.telegram()` is locked; messages go to `audit/outbox.txt`.
-  Only Bayo can unlock it (`AUDIT_TELEGRAM_OK=1`), and every message then starts with `[AUDIT BOT]`.
-- **Never place or suggest real bets.** This bot measures; the original bot picks.
+- **Never message Bayo's main betting Telegram bot.** The copy's root `common.telegram()` stays locked (outbox).
+  **The replica** (Bayo 27 Nov: "Let it pick matches... i can give it its own telegram bot... Let it have its own council"): `audit/own/`
+  is the replica's OWN council (forked from aios, see `audit/own/FORKED_FROM.txt`); it picks every run and sends ONLY through
+  `audit/own/own_send.py` with `AUDIT_TELEGRAM_BOT_TOKEN` / `AUDIT_TELEGRAM_CHAT_ID` (refuses the main bot's token; every message starts
+  `[AUDIT BOT]`; without them it holds messages in `audit/outbox.txt`). Changes to the replica's council come only from Bayo.
+- **Never place real bets.** Picks are paper, sent only to the replica's own bot.
 - **The ledger is append-only.** Never edit or delete a line of `audit/ledger.jsonl`. Results go in separate files.
 - Never invent prices, results or numbers. If a data source fails, log it and move on.
 - **Pre-registered test running (step 8):** never edit `PREREGISTRATION.md` and never change the root `*.py` engine files

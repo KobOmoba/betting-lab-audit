@@ -1,0 +1,345 @@
+date,ko_utc,league,home,away,fav,fav_odds,o25,key,pick,p,result,score
+2026-11-21,2026-11-20 23:00,argentina/liga-profesional,Velez Sarsfield,Belgrano,home,2.13,2.6,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,2-2
+2026-11-21,2026-11-20 23:30,chile/liga-de-primera,Palestino,Union La Calera,home,1.96,2.05,5 goals or fewer in the match,5 goals or fewer in the match,0.953,W,0-1
+2026-11-21,2026-11-20 23:35,colombia/primera-a,Bucaramanga,America De Cali,home,2.46,2.14,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,2-2
+2026-11-21,2026-11-21 01:00,mexico/liga-mx,Puebla,Atl. San Luis,home,2.48,1.99,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,1-1
+2026-11-21,2026-11-21 01:40,colombia/primera-a,Dep. Cali,Millonarios,home,2.42,2.1,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,0-0
+2026-11-21,2026-11-21 02:00,costa-rica/primera-division,Escorpiones,San Carlos,away,1.67,1.98,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),San Carlos do NOT lose by 2+ goals (handicap: San Carlos +1.5),0.951,W,2-2
+2026-11-21,2026-11-21 03:00,mexico/liga-mx,Juarez,Atlas,away,2.0,1.86,5 goals or fewer in the match,5 goals or fewer in the match,0.943,L,3-3
+2026-11-21,2026-11-21 03:10,mexico/liga-mx,Club Tijuana,Atlante,home,1.6,2.03,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Club Tijuana do NOT lose by 2+ goals (handicap: Club Tijuana +1.5),0.951,W,1-0
+2026-11-21,2026-11-21 04:00,australia/a-league,Auckland FC,Melbourne Victory,home,2.39,1.94,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,1-1
+2026-11-21,2026-11-21 04:00,australia/australian-championship,Marconi Stallions,Sydney Olympic,home,1.84,,5 goals or fewer in the match,5 goals or fewer in the match,0.949,W,2-1
+2026-11-21,2026-11-21 04:00,australia/australian-championship,Oakleigh Cannons,Bayswater,home,1.6,,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Oakleigh Cannons do NOT lose by 2+ goals (handicap: Oakleigh Cannons +1.5),0.945,W,4-2
+2026-11-21,2026-11-21 05:50,australia/a-league-women,Brisbane Roar W,Melbourne City W,away,1.4,,{d} score 2 goals or fewer,Brisbane Roar W score 2 goals or fewer,0.943,W,1-0
+2026-11-21,2026-11-21 06:00,australia/a-league,Central Coast Mariners,Perth Glory,away,2.23,1.65,5 goals or fewer in the match,5 goals or fewer in the match,0.904,W,0-0
+2026-11-21,2026-11-21 06:00,australia/a-league-women,Sydney W,Canberra W,away,1.85,2.25,{d} score 2 goals or fewer,Sydney W score 2 goals or fewer,0.943,W,1-3
+2026-11-21,2026-11-21 08:40,australia/a-league,Brisbane Roar,Sydney FC,home,2.47,1.92,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,0-0
+2026-11-21,2026-11-21 10:30,turkey/super-lig,Genclerbirligi,Gaziantep,home,2.22,1.91,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,1-0
+2026-11-21,2026-11-21 10:30,azerbaijan/premier-league,Shamakhi,Turan Tovuz,away,1.8,3.25,{d} score 2 goals or fewer,Shamakhi score 2 goals or fewer,0.943,W,0-2
+2026-11-21,2026-11-21 11:00,armenia/premier-league,Syunik,Urartu,away,1.86,2.7,{d} score 2 goals or fewer,Syunik score 2 goals or fewer,0.943,W,1-2
+2026-11-21,2026-11-21 11:00,belarus/vysshaya-liga,Baranovici,Belshina,home,2.14,2.75,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,0-1
+2026-11-21,2026-11-21 11:00,belarus/vysshaya-liga,Dnepr Mogilev,Vitebsk,home,2.23,3.5,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,2-0
+2026-11-21,2026-11-21 11:00,belarus/vysshaya-liga,FC Gomel,BATE,home,2.1,3.4,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,3-1
+2026-11-21,2026-11-21 11:00,cambodia/cpl,Boeung Ket,Life FC,home,1.48,,{d} score 2 goals or fewer,Life FC score 2 goals or fewer,0.943,,
+2026-11-21,2026-11-21 11:00,cambodia/cpl,NagaWorld,Dangkor,home,1.61,,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),NagaWorld do NOT lose by 2+ goals (handicap: NagaWorld +1.5),0.945,,
+2026-11-21,2026-11-21 11:00,cambodia/cpl,Phnom Penh Crown,Kirivong Sok Sen Chey,home,1.13,,{f} win,Phnom Penh Crown win,0.891,,
+2026-11-21,2026-11-21 11:00,croatia/prva-nl,Orijent,Sesvete,home,2.3,2.5,4 goals or fewer in the match,4 goals or fewer in the match,0.926,,
+2026-11-21,2026-11-21 12:00,bosnia-and-herzegovina/wwin-liga-bih,BSK Banja Luka,Zrinjski,away,1.47,2.95,{d} score 2 goals or fewer,BSK Banja Luka score 2 goals or fewer,0.943,W,1-2
+2026-11-21,2026-11-21 12:00,denmark/a-liga-women,ASA Aarhus W,FC Copenhagen W,home,1.88,,5 goals or fewer in the match,5 goals or fewer in the match,0.949,,
+2026-11-21,2026-11-21 12:00,denmark/a-liga-women,Brondby W,Aarhus W,home,1.08,,{f} win,Brondby W win,0.891,,
+2026-11-21,2026-11-21 12:00,denmark/a-liga-women,Odense Q W,KoldingQ W,away,2.09,,5 goals or fewer in the match,5 goals or fewer in the match,0.949,W,1-1
+2026-11-21,2026-11-21 12:30,england/premier-league,Manchester City,Fulham,home,1.37,1.56,{d} score 2 goals or fewer,Fulham score 2 goals or fewer,0.948,W,1-1
+2026-11-21,2026-11-21 12:30,belgium/super-league-women,RAAL La Louviere W,Leuven W,away,1.59,1.57,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Leuven W do NOT lose by 2+ goals (handicap: Leuven W +1.5),0.931,,
+2026-11-21,2026-11-21 12:30,bosnia-and-herzegovina/prva-liga-fbih,Hadzici,Tomislav,home,1.73,1.95,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Hadzici do NOT lose by 2+ goals (handicap: Hadzici +1.5),0.951,,
+2026-11-21,2026-11-21 12:30,bosnia-and-herzegovina/prva-liga-fbih,Travnik,Capljina,home,1.17,1.95,{f} score at least 1 goal,Travnik score at least 1 goal,0.942,,
+2026-11-21,2026-11-21 12:30,croatia/prva-nl,Bijelo Brdo,Dugopolje,home,2.4,2.5,4 goals or fewer in the match,4 goals or fewer in the match,0.926,,
+2026-11-21,2026-11-21 12:30,croatia/prva-nl,Dubrava,Mladost Zdralovi,away,1.95,2.38,{d} score 2 goals or fewer,Dubrava score 2 goals or fewer,0.943,,
+2026-11-21,2026-11-21 12:30,croatia/prva-nl,Hrvace,Segesta,home,2.4,2.25,4 goals or fewer in the match,4 goals or fewer in the match,0.926,,
+2026-11-21,2026-11-21 12:30,croatia/prva-nl,Vukovar 1991,Kustosija,home,2.25,2.25,4 goals or fewer in the match,4 goals or fewer in the match,0.926,,
+2026-11-21,2026-11-21 12:30,czech-republic/chnl,FK Ceska Lipa,Kromeriz,home,2.04,1.83,5 goals or fewer in the match,5 goals or fewer in the match,0.943,W,2-1
+2026-11-21,2026-11-21 12:30,czech-republic/chnl,Trinec,Dukla Prague,away,1.93,1.98,5 goals or fewer in the match,5 goals or fewer in the match,0.953,W,1-2
+2026-11-21,2026-11-21 12:30,denmark/1st-division,Vejle,Koge,home,1.43,1.58,{d} score 2 goals or fewer,Koge score 2 goals or fewer,0.948,W,1-0
+2026-11-21,2026-11-21 12:30,england/championship,Millwall,QPR,home,2.51,1.92,5 goals or fewer in the match,5 goals or fewer in the match,0.957,,
+2026-11-21,2026-11-21 12:30,england/championship,Norwich,Cardiff,home,1.72,1.4,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Norwich do NOT lose by 2+ goals (handicap: Norwich +1.5),0.918,W,2-1
+2026-11-21,2026-11-21 12:30,england/championship,Southampton,Derby,home,1.36,1.6,{d} score 2 goals or fewer,Derby score 2 goals or fewer,0.948,W,2-0
+2026-11-21,2026-11-21 12:30,england/league-one,Blackpool,Wigan,home,2.07,1.91,5 goals or fewer in the match,5 goals or fewer in the match,0.953,W,1-2
+2026-11-21,2026-11-21 12:30,england/league-one,Reading,Bromley,home,1.35,1.61,{d} score 2 goals or fewer,Bromley score 2 goals or fewer,0.948,W,0-1
+2026-11-21,2026-11-21 12:45,bulgaria/efbet-league,Slavia Sofia,Arda,away,2.01,2.6,{d} score 2 goals or fewer,Slavia Sofia score 2 goals or fewer,0.943,W,1-1
+2026-11-21,2026-11-21 13:00,spain/laliga,Alaves,Dep. A Coruna,home,2.14,2.47,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,3-1
+2026-11-21,2026-11-21 13:00,turkey/super-lig,Amedspor,Rizespor,home,1.68,1.73,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Amedspor do NOT lose by 2+ goals (handicap: Amedspor +1.5),0.942,L,0-2
+2026-11-21,2026-11-21 13:00,turkey/super-lig,Galatasaray,Samsunspor,home,1.21,1.4,{d} score 2 goals or fewer,Samsunspor score 2 goals or fewer,0.961,W,2-1
+2026-11-21,2026-11-21 13:00,azerbaijan/premier-league,Safa Baku,Gabala,away,2.17,3.3,4 goals or fewer in the match,4 goals or fewer in the match,0.926,,
+2026-11-21,2026-11-21 13:00,denmark/1st-division,Vendsyssel,Hvidovre IF,away,2.02,1.85,5 goals or fewer in the match,5 goals or fewer in the match,0.943,W,1-1
+2026-11-21,2026-11-21 14:00,italy/serie-a,Como,Cagliari,home,1.27,1.6,{f} win or draw,Como win or draw,0.948,W,2-0
+2026-11-21,2026-11-21 14:00,italy/serie-a,Lazio,Lecce,home,1.36,1.67,{d} score 2 goals or fewer,Lecce score 2 goals or fewer,0.948,W,3-0
+2026-11-21,2026-11-21 14:00,croatia/hnl,Lok. Zagreb,Hajduk Split,away,1.66,1.9,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Hajduk Split do NOT lose by 2+ goals (handicap: Hajduk Split +1.5),0.951,,
+2026-11-21,2026-11-21 14:00,cyprus/cyprus-league,Omonia Aradippou,Pafos,away,1.53,2.75,5 goals or fewer in the match,5 goals or fewer in the match,0.959,W,1-2
+2026-11-21,2026-11-21 14:00,czech-republic/chance-liga,Artis Brno,Jablonec,away,1.97,1.99,5 goals or fewer in the match,5 goals or fewer in the match,0.953,W,3-1
+2026-11-21,2026-11-21 14:00,czech-republic/chance-liga,Mlada Boleslav,Zlin,home,1.48,1.77,{d} score 2 goals or fewer,Zlin score 2 goals or fewer,0.962,W,1-0
+2026-11-21,2026-11-21 14:00,czech-republic/chance-liga,Ostrava,Teplice,home,2.08,1.91,5 goals or fewer in the match,5 goals or fewer in the match,0.953,W,1-2
+2026-11-21,2026-11-21 14:00,czech-republic/chance-liga,Sigma Olomouc,Slavia Prague,away,1.72,1.86,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Slavia Prague do NOT lose by 2+ goals (handicap: Slavia Prague +1.5),0.942,W,0-2
+2026-11-21,2026-11-21 14:00,denmark/1st-division,Esbjerg,AB Copenhagen,away,2.12,1.58,5 goals or fewer in the match,5 goals or fewer in the match,0.904,W,0-3
+2026-11-21,2026-11-21 14:30,germany/bundesliga,Bayer Leverkusen,Paderborn,home,1.27,1.39,{d} score 2 goals or fewer,Paderborn score 2 goals or fewer,0.961,W,4-0
+2026-11-21,2026-11-21 14:30,germany/bundesliga,B. Monchengladbach,Dortmund,away,1.55,1.56,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Dortmund do NOT lose by 2+ goals (handicap: Dortmund +1.5),0.931,W,0-1
+2026-11-21,2026-11-21 14:30,germany/bundesliga,Eintracht Frankfurt,Hoffenheim,home,2.34,1.39,At least 2 goals in the match,At least 2 goals in the match,0.857,L,1-0
+2026-11-21,2026-11-21 14:30,germany/bundesliga,Elversberg,Freiburg,away,1.96,1.67,5 goals or fewer in the match,5 goals or fewer in the match,0.905,W,0-1
+2026-11-21,2026-11-21 14:30,germany/bundesliga,Union Berlin,RB Leipzig,away,1.48,1.48,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),RB Leipzig do NOT lose by 2+ goals (handicap: RB Leipzig +1.5),0.949,W,1-5
+2026-11-21,2026-11-21 14:30,austria/2-liga,First Vienna,Bregenz,home,1.7,3.0,5 goals or fewer in the match,5 goals or fewer in the match,0.959,W,2-1
+2026-11-21,2026-11-21 14:30,austria/2-liga,Liefering,Wacker Innsbruck,away,2.37,1.93,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,0-3
+2026-11-21,2026-11-21 14:30,austria/2-liga,Sturm Graz II,Amstetten,away,2.15,2.05,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,1-1
+2026-11-21,2026-11-21 15:00,england/premier-league,Aston Villa,Sunderland,home,1.74,1.92,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Aston Villa do NOT lose by 2+ goals (handicap: Aston Villa +1.5),0.951,W,0-0
+2026-11-21,2026-11-21 15:00,england/premier-league,Bournemouth,Nottingham,home,1.91,2.0,5 goals or fewer in the match,5 goals or fewer in the match,0.953,W,2-0
+2026-11-21,2026-11-21 15:00,england/premier-league,Chelsea,Leeds,home,1.85,1.97,5 goals or fewer in the match,5 goals or fewer in the match,0.953,W,1-4
+2026-11-21,2026-11-21 15:00,england/premier-league,Coventry,Crystal Palace,home,2.39,1.86,5 goals or fewer in the match,5 goals or fewer in the match,0.943,W,3-2
+2026-11-21,2026-11-21 15:00,england/premier-league,Tottenham,Ipswich,home,1.52,1.69,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Tottenham do NOT lose by 2+ goals (handicap: Tottenham +1.5),0.931,W,2-0
+2026-11-21,2026-11-21 15:00,belgium/jupiler-pro-league,Charleroi,St. Truiden,home,1.98,1.65,5 goals or fewer in the match,5 goals or fewer in the match,0.905,W,2-2
+2026-11-21,2026-11-21 15:00,belgium/challenger-pro-league,Eupen,Hasselt,home,1.69,1.53,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Eupen do NOT lose by 2+ goals (handicap: Eupen +1.5),0.931,W,1-1
+2026-11-21,2026-11-21 15:00,belgium/challenger-pro-league,RFC Liege,Anderlecht U23,home,2.15,1.65,5 goals or fewer in the match,5 goals or fewer in the match,0.904,W,2-0
+2026-11-21,2026-11-21 15:00,chile/liga-de-primera,Coquimbo,Everton,home,2.18,1.98,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,2-1
+2026-11-21,2026-11-21 15:00,cyprus/cyprus-league,Omonia,APOEL,home,1.99,2.95,{d} score 2 goals or fewer,APOEL score 2 goals or fewer,0.943,W,1-1
+2026-11-21,2026-11-21 15:00,england/championship,Bolton,Portsmouth,away,2.39,2.04,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,1-1
+2026-11-21,2026-11-21 15:00,england/championship,Lincoln,Wrexham,away,2.51,2.32,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,0-1
+2026-11-21,2026-11-21 15:00,england/championship,Middlesbrough,Bristol City,home,1.37,1.61,{d} score 2 goals or fewer,Bristol City score 2 goals or fewer,0.948,W,2-0
+2026-11-21,2026-11-21 15:00,england/championship,Sheffield Utd,Watford,home,1.55,1.95,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Sheffield Utd do NOT lose by 2+ goals (handicap: Sheffield Utd +1.5),0.951,W,4-0
+2026-11-21,2026-11-21 15:00,england/championship,Stoke,Birmingham,away,2.41,2.37,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,1-0
+2026-11-21,2026-11-21 15:00,england/championship,Swansea,West Brom,home,2.53,2.2,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,2-2
+2026-11-21,2026-11-21 15:00,england/championship,West Ham,Preston,home,1.2,1.43,{d} score 2 goals or fewer,Preston score 2 goals or fewer,0.961,W,1-1
+2026-11-21,2026-11-21 15:00,england/championship,Wolves,Charlton,home,1.31,1.7,{d} score 2 goals or fewer,Charlton score 2 goals or fewer,0.962,W,2-1
+2026-11-21,2026-11-21 15:00,england/league-one,Bradford City,Doncaster,home,1.61,1.92,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Bradford City do NOT lose by 2+ goals (handicap: Bradford City +1.5),0.951,W,2-2
+2026-11-21,2026-11-21 15:00,england/league-one,Burton,Luton,away,1.64,1.79,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Luton do NOT lose by 2+ goals (handicap: Luton +1.5),0.942,W,1-2
+2026-11-21,2026-11-21 15:00,england/league-one,Cambridge Utd,Stockport County,away,1.82,1.79,5 goals or fewer in the match,5 goals or fewer in the match,0.943,W,0-3
+2026-11-21,2026-11-21 15:00,england/league-one,Huddersfield,Leicester,home,1.94,1.65,5 goals or fewer in the match,5 goals or fewer in the match,0.905,W,0-1
+2026-11-21,2026-11-21 15:00,england/league-one,Leyton Orient,AFC Wimbledon,home,1.72,1.93,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Leyton Orient do NOT lose by 2+ goals (handicap: Leyton Orient +1.5),0.951,W,4-1
+2026-11-21,2026-11-21 15:00,england/league-one,Mansfield,MK Dons,home,2.5,1.75,5 goals or fewer in the match,5 goals or fewer in the match,0.943,,
+2026-11-21,2026-11-21 15:00,england/league-one,Notts County,Stevenage,home,2.21,2.34,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,0-1
+2026-11-21,2026-11-21 15:00,england/league-one,Oxford Utd,Wycombe,home,2.3,1.85,5 goals or fewer in the match,5 goals or fewer in the match,0.943,L,4-3
+2026-11-21,2026-11-21 15:00,england/league-one,Plymouth,Peterborough,home,1.76,1.53,5 goals or fewer in the match,5 goals or fewer in the match,0.905,W,0-2
+2026-11-21,2026-11-21 15:15,spain/laliga,Rayo Vallecano,Valencia,home,1.89,2.19,{d} score 2 goals or fewer,Valencia score 2 goals or fewer,0.943,W,0-1
+2026-11-21,2026-11-21 15:15,bulgaria/efbet-league,Spartak Varna,Cherno More,away,2.27,2.42,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,0-0
+2026-11-21,2026-11-21 15:30,netherlands/eredivisie,Nijmegen,PSV,away,1.72,1.35,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),PSV do NOT lose by 2+ goals (handicap: PSV +1.5),0.918,W,1-4
+2026-11-21,2026-11-21 16:00,turkey/super-lig,Kocaelispor,Fenerbahce,away,1.51,1.84,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Fenerbahce do NOT lose by 2+ goals (handicap: Fenerbahce +1.5),0.942,W,2-2
+2026-11-21,2026-11-21 16:00,austria/bundesliga,LASK,Hartberg,home,1.28,1.43,{d} score 2 goals or fewer,Hartberg score 2 goals or fewer,0.961,W,2-1
+2026-11-21,2026-11-21 16:00,austria/bundesliga,Tirol,A. Lustenau,home,1.7,1.67,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Tirol do NOT lose by 2+ goals (handicap: Tirol +1.5),0.931,W,0-1
+2026-11-21,2026-11-21 16:00,bosnia-and-herzegovina/prva-liga-fbih,Sloboda,Kakanj,home,1.17,1.8,{f} score at least 1 goal,Sloboda score at least 1 goal,0.942,,
+2026-11-21,2026-11-21 16:15,france/ligue-1,Nice,PSG,away,1.44,1.44,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),PSG do NOT lose by 2+ goals (handicap: PSG +1.5),0.949,,
+2026-11-21,2026-11-21 17:00,italy/serie-a,Parma,AS Roma,away,1.27,1.61,{f} win or draw,AS Roma win or draw,0.948,W,1-5
+2026-11-21,2026-11-21 17:00,croatia/hnl,Rudes,Varazdin,away,2.05,2.15,{d} score 2 goals or fewer,Rudes score 2 goals or fewer,0.943,W,0-2
+2026-11-21,2026-11-21 17:00,cyprus/cyprus-league,Aris,Nea Salamis,home,1.49,2.7,{d} score 2 goals or fewer,Nea Salamis score 2 goals or fewer,0.943,W,3-1
+2026-11-21,2026-11-21 17:00,czech-republic/chance-liga,Bohemians,Plzen,away,1.94,1.93,5 goals or fewer in the match,5 goals or fewer in the match,0.953,W,1-2
+2026-11-21,2026-11-21 17:15,belgium/jupiler-pro-league,Genk,RAAL La Louviere,home,1.42,1.65,{d} score 2 goals or fewer,RAAL La Louviere score 2 goals or fewer,0.948,W,3-0
+2026-11-21,2026-11-21 17:30,england/premier-league,Newcastle,Arsenal,away,1.55,1.87,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Arsenal do NOT lose by 2+ goals (handicap: Arsenal +1.5),0.942,W,2-2
+2026-11-21,2026-11-21 17:30,spain/laliga,Sevilla,Betis,away,2.32,2.04,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,1-1
+2026-11-21,2026-11-21 17:30,germany/bundesliga,Schalke,Stuttgart,away,1.77,1.55,5 goals or fewer in the match,5 goals or fewer in the match,0.905,W,0-0
+2026-11-21,2026-11-21 17:45,netherlands/eredivisie,Feyenoord,Excelsior,home,1.2,1.38,{d} score 2 goals or fewer,Excelsior score 2 goals or fewer,0.961,L,2-3
+2026-11-21,2026-11-21 17:45,netherlands/eredivisie,Utrecht,Cambuur,home,1.91,1.49,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Utrecht do NOT lose by 2+ goals (handicap: Utrecht +1.5),0.865,W,2-3
+2026-11-21,2026-11-21 18:00,argentina/liga-profesional,Defensa y Justicia,Barracas Central,home,2.06,2.92,{d} score 2 goals or fewer,Barracas Central score 2 goals or fewer,0.943,W,0-1
+2026-11-21,2026-11-21 18:30,austria/bundesliga,Grazer AK,SK Rapid,away,1.4,1.67,{d} score 2 goals or fewer,Grazer AK score 2 goals or fewer,0.948,W,0-3
+2026-11-21,2026-11-21 19:00,usa/mls,New England Revolution,Philadelphia Union,away,2.19,1.68,5 goals or fewer in the match,5 goals or fewer in the match,0.904,W,2-0
+2026-11-21,2026-11-21 19:00,belgium/challenger-pro-league,Seraing,Patro Eisden,home,2.38,2.1,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,1-1
+2026-11-21,2026-11-21 19:00,bolivia/division-profesional,Tomayapo,Nacional Potosi,home,2.43,1.83,5 goals or fewer in the match,5 goals or fewer in the match,0.943,L,1-5
+2026-11-21,2026-11-21 19:00,ecuador/liga-pro,Tecnico U.,Dep. Cuenca,home,2.02,2.5,{d} score 2 goals or fewer,Dep. Cuenca score 2 goals or fewer,0.943,W,2-0
+2026-11-21,2026-11-21 19:30,brazil/serie-a,Palmeiras,Flamengo RJ,away,1.86,1.97,5 goals or fewer in the match,5 goals or fewer in the match,0.953,W,1-1
+2026-11-21,2026-11-21 19:45,italy/serie-a,Napoli,Torino,home,1.46,1.81,{d} score 2 goals or fewer,Torino score 2 goals or fewer,0.962,W,1-0
+2026-11-21,2026-11-21 19:45,france/ligue-1,Lens,Toulouse,home,1.85,1.77,5 goals or fewer in the match,5 goals or fewer in the match,0.943,W,1-1
+2026-11-21,2026-11-21 19:45,france/ligue-1,Lille,Lyon,home,2.22,2.28,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,0-1
+2026-11-21,2026-11-21 19:45,france/ligue-1,Monaco,Auxerre,home,1.4,1.56,{d} score 2 goals or fewer,Auxerre score 2 goals or fewer,0.948,W,1-1
+2026-11-21,2026-11-21 19:45,france/ligue-1,Strasbourg,Brest,home,2.18,1.81,5 goals or fewer in the match,5 goals or fewer in the match,0.943,W,0-1
+2026-11-21,2026-11-21 19:45,belgium/jupiler-pro-league,KV Mechelen,Club Brugge KV,away,1.39,1.45,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Club Brugge KV do NOT lose by 2+ goals (handicap: Club Brugge KV +1.5),0.949,W,1-5
+2026-11-21,2026-11-21 19:45,belgium/jupiler-pro-league,Waregem,Antwerp,home,2.13,1.85,5 goals or fewer in the match,5 goals or fewer in the match,0.943,W,2-2
+2026-11-21,2026-11-21 20:00,spain/laliga,Real Madrid,Celta Vigo,home,1.16,1.41,{d} score 2 goals or fewer,Celta Vigo score 2 goals or fewer,0.961,W,2-1
+2026-11-21,2026-11-21 20:00,netherlands/eredivisie,Groningen,Heerenveen,home,2.43,1.5,5 goals or fewer in the match,5 goals or fewer in the match,0.904,W,1-3
+2026-11-21,2026-11-21 20:00,netherlands/eredivisie,Telstar,Zwolle,home,2.08,1.77,5 goals or fewer in the match,5 goals or fewer in the match,0.943,W,1-3
+2026-11-21,2026-11-21 20:00,argentina/liga-profesional,Argentinos Jrs,Independiente,home,2.0,3.03,{d} score 2 goals or fewer,Independiente score 2 goals or fewer,0.943,W,1-2
+2026-11-21,2026-11-21 20:00,argentina/primera-nacional,Ciudad Bolivar,Atletico Atlanta,home,2.38,3.45,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,0-1
+2026-11-21,2026-11-21 20:00,canada/canadian-premier-league,Cavalry,Atl. Ottawa,home,1.48,,{d} score 2 goals or fewer,Atl. Ottawa score 2 goals or fewer,0.943,W,3-2
+2026-11-21,2026-11-21 20:30,argentina/primera-nacional,Colon Santa Fe,Deportivo Moron,home,1.84,3.45,{d} score 2 goals or fewer,Deportivo Moron score 2 goals or fewer,0.943,W,0-0
+2026-11-21,2026-11-21 20:30,brazil/serie-a,Bahia,Coritiba,home,1.48,1.67,{d} score 2 goals or fewer,Coritiba score 2 goals or fewer,0.948,W,0-1
+2026-11-21,2026-11-21 21:00,usa/mls,FC Dallas,Portland Timbers,home,1.86,1.54,5 goals or fewer in the match,5 goals or fewer in the match,0.905,W,3-0
+2026-11-21,2026-11-21 21:00,chile/liga-de-primera,O'Higgins,U. De Chile,away,1.88,1.93,5 goals or fewer in the match,5 goals or fewer in the match,0.953,,
+2026-11-21,2026-11-21 21:15,bolivia/division-profesional,Academia del Balompie,Aurora,away,1.89,1.58,5 goals or fewer in the match,5 goals or fewer in the match,0.905,,
+2026-11-21,2026-11-21 21:30,ecuador/liga-pro,U. Catolica,Barcelona SC,home,1.56,2.08,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),U. Catolica do NOT lose by 2+ goals (handicap: U. Catolica +1.5),0.951,W,0-1
+2026-11-21,2026-11-21 22:50,mexico/liga-mx,Pachuca,Toluca,away,2.22,1.52,5 goals or fewer in the match,5 goals or fewer in the match,0.904,W,2-0
+2026-11-20,2026-11-20 03:00,usa/mls,Seattle Sounders,Real Salt Lake,home,2.01,1.71,5 goals or fewer in the match,5 goals or fewer in the match,0.943,W,1-1
+2026-11-20,2026-11-20 10:00,japan/j1-league,Kashima Antlers,Shimizu S-Pulse,home,1.46,2.13,{d} score 2 goals or fewer,Shimizu S-Pulse score 2 goals or fewer,0.955,W,1-1
+2026-11-20,2026-11-20 10:30,azerbaijan/premier-league,Imisli FK,Zira,away,1.98,4.1,{d} score 2 goals or fewer,Imisli FK score 2 goals or fewer,0.943,W,2-2
+2026-11-20,2026-11-20 11:00,kenya/premier-league,Mathare Utd.,Kakamega Homeboyz,away,2.3,,5 goals or fewer in the match,5 goals or fewer in the match,0.953,,
+2026-11-20,2026-11-20 11:30,india/isl,East Bengal,SC Delhi,home,1.47,,{d} score 2 goals or fewer,SC Delhi score 2 goals or fewer,0.943,W,2-2
+2026-11-20,2026-11-20 12:00,indonesia/championship,De Red,Persis Solo,home,1.86,2.7,{d} score 2 goals or fewer,Persis Solo score 2 goals or fewer,0.943,,
+2026-11-20,2026-11-20 12:00,indonesia/championship,PSMS Medan,Sumsel United,home,1.25,2.09,{f} score at least 1 goal,PSMS Medan score at least 1 goal,0.942,,
+2026-11-20,2026-11-20 14:30,iran/persian-gulf-pro-league,Sanat Naft,Esteghlal Khuzestan,home,2.47,,1st half: 2 goals or fewer (1st half Under 2.5),1st half: 2 goals or fewer (1st half Under 2.5) ⏱️,0.946,W,2-1
+2026-11-20,2026-11-20 15:00,armenia/premier-league,Shirak Gyumri,FC Gandzasar,home,1.6,2.87,5 goals or fewer in the match,5 goals or fewer in the match,0.959,W,3-0
+2026-11-20,2026-11-20 15:00,azerbaijan/premier-league,Sumqayit,Sabah FC,away,1.44,1.59,{d} score 2 goals or fewer,Sumqayit score 2 goals or fewer,0.948,W,1-5
+2026-11-20,2026-11-20 15:00,egypt/egypt-cup,Kahrabaa Ismailia,Ceramica Cleopatra,away,1.55,2.39,5 goals or fewer in the match,5 goals or fewer in the match,0.959,W,2-3
+2026-11-20,2026-11-20 15:30,bosnia-and-herzegovina/prva-liga-rs,Potkozarje,Famos Vojkovici,home,1.4,1.85,{d} score 2 goals or fewer,Famos Vojkovici score 2 goals or fewer,0.962,,
+2026-11-20,2026-11-20 15:30,iraq/stars-league,Al Zawraa,Al Talaba,home,2.01,2.1,1st half: 2 goals or fewer (1st half Under 2.5),1st half: 2 goals or fewer (1st half Under 2.5) ⏱️,0.905,W,4-1
+2026-11-20,2026-11-20 16:00,algeria/ligue-1,ASO Chlef,Khenchela,home,2.05,5.5,1st half: 2 goals or fewer (1st half Under 2.5),1st half: 2 goals or fewer (1st half Under 2.5) ⏱️,0.909,W,2-0
+2026-11-20,2026-11-20 16:00,algeria/ligue-1,ES Setif,Biskra,home,1.5,4.33,1st half: 2 goals or fewer (1st half Under 2.5),1st half: 2 goals or fewer (1st half Under 2.5) ⏱️,0.909,W,1-1
+2026-11-20,2026-11-20 16:00,bulgaria/efbet-league,Septemvri Sofia,Lok. Plovdiv,home,2.43,3.0,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,0-0
+2026-11-20,2026-11-20 16:00,czech-republic/chnl,Taborsko,Slavia Prague B,home,1.92,1.73,5 goals or fewer in the match,5 goals or fewer in the match,0.943,W,3-1
+2026-11-20,2026-11-20 16:00,georgia/crystalbet-erovnuli-liga,Dinamo Tbilisi,Torpedo Kutaisi,home,1.55,2.33,5 goals or fewer in the match,5 goals or fewer in the match,0.959,W,1-1
+2026-11-20,2026-11-20 16:00,jordan/jordan-cup,Al Wehdat,Al Arabi Irbid,home,1.22,1.99,{f} score at least 1 goal,Al Wehdat score at least 1 goal,0.942,,
+2026-11-20,2026-11-20 16:15,iraq/stars-league,Duhok,Erbil,home,2.55,2.01,1st half: 2 goals or fewer (1st half Under 2.5),1st half: 2 goals or fewer (1st half Under 2.5) ⏱️,0.905,W,1-1
+2026-11-20,2026-11-20 17:00,botswana/premier-league,Prisons XI Gaborone,Tafic FC,home,2.09,2.27,{d} score 2 goals or fewer,Tafic FC score 2 goals or fewer,0.943,,
+2026-11-20,2026-11-20 17:00,cyprus/division-2,PAEEK,Halkanoras,home,1.49,2.65,{d} score 2 goals or fewer,Halkanoras score 2 goals or fewer,0.943,W,3-0
+2026-11-20,2026-11-20 17:00,czech-republic/chnl,Karvina,Ostrava B,home,1.46,1.5,{d} score 2 goals or fewer,Ostrava B score 2 goals or fewer,0.948,L,1-3
+2026-11-20,2026-11-20 17:00,czech-republic/chnl,Pribram,Usti nad Labem,home,2.17,1.75,5 goals or fewer in the match,5 goals or fewer in the match,0.943,W,1-0
+2026-11-20,2026-11-20 17:00,denmark/a-liga-women,Nordsjaelland W,Fortuna Hjorring W,home,1.66,,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Nordsjaelland W do NOT lose by 2+ goals (handicap: Nordsjaelland W +1.5),0.945,W,2-1
+2026-11-20,2026-11-20 17:00,ecuador/liga-pro,Ind. del Valle,Macara,home,1.45,1.81,{d} score 2 goals or fewer,Macara score 2 goals or fewer,0.962,W,0-1
+2026-11-20,2026-11-20 17:30,austria/2-liga,Floridsdorfer AC,Austria Vienna (Am),home,2.15,3.0,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,3-1
+2026-11-20,2026-11-20 17:30,austria/2-liga,Kapfenberg,Hertha Wels,away,2.29,2.6,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,1-0
+2026-11-20,2026-11-20 17:30,austria/2-liga,SK Rapid II,BW Linz,away,1.4,1.98,{d} score 2 goals or fewer,SK Rapid II score 2 goals or fewer,0.955,W,1-6
+2026-11-20,2026-11-20 17:30,austria/2-liga,St. Polten,ASK Voitsberg,home,2.12,2.4,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,0-2
+2026-11-20,2026-11-20 17:30,germany/2-bundesliga,Arminia Bielefeld,Magdeburg,home,2.12,1.96,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,1-2
+2026-11-20,2026-11-20 17:30,germany/2-bundesliga,Darmstadt,Heidenheim,away,1.99,1.56,5 goals or fewer in the match,5 goals or fewer in the match,0.905,W,3-1
+2026-11-20,2026-11-20 17:30,germany/bundesliga-women,Union Berlin W,Bayer Leverkusen W,away,2.02,1.56,5 goals or fewer in the match,5 goals or fewer in the match,0.905,W,0-3
+2026-11-20,2026-11-20 18:00,denmark/superliga,Aarhus,Lyngby,home,1.65,1.64,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Aarhus do NOT lose by 2+ goals (handicap: Aarhus +1.5),0.931,,
+2026-11-20,2026-11-20 18:00,denmark/1st-division,Aarhus Fremad,Hobro,home,1.97,2.34,{d} score 2 goals or fewer,Hobro score 2 goals or fewer,0.943,W,1-1
+2026-11-20,2026-11-20 18:00,denmark/1st-division,Kolding IF,Aalborg,away,2.39,2.15,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,1-1
+2026-11-20,2026-11-20 18:00,germany/3-liga,TSV Havelse,Viktoria Koln,away,1.43,,{d} score 2 goals or fewer,TSV Havelse score 2 goals or fewer,0.943,W,1-6
+2026-11-20,2026-11-20 19:00,algeria/ligue-1,Oran,Saoura,home,1.52,5.0,1st half: 2 goals or fewer (1st half Under 2.5),1st half: 2 goals or fewer (1st half Under 2.5) ⏱️,0.909,W,3-1
+2026-11-20,2026-11-20 19:00,belgium/challenger-pro-league,Club Brugge KV U23,Virton,home,2.11,1.65,5 goals or fewer in the match,5 goals or fewer in the match,0.904,W,2-2
+2026-11-20,2026-11-20 19:00,belgium/challenger-pro-league,K. Lierse S.K.,Sporting Lokeren,away,1.79,1.53,5 goals or fewer in the match,5 goals or fewer in the match,0.905,W,1-0
+2026-11-20,2026-11-20 19:00,england/premier-league-cup,Bristol City U21,Norwich U21,away,2.2,,5 goals or fewer in the match,5 goals or fewer in the match,0.953,,
+2026-11-20,2026-11-20 19:00,england/premier-league-cup,Burnley U21,Fleetwood U21,home,1.67,,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Burnley U21 do NOT lose by 2+ goals (handicap: Burnley U21 +1.5),0.945,,
+2026-11-20,2026-11-20 19:00,england/premier-league-cup,Cardiff U21,Plymouth U21,home,1.26,,{f} score at least 1 goal,Cardiff U21 score at least 1 goal,0.942,,
+2026-11-20,2026-11-20 19:00,england/premier-league-cup,Leeds U21,Charlton U21,home,2.1,,5 goals or fewer in the match,5 goals or fewer in the match,0.953,,
+2026-11-20,2026-11-20 19:00,england/premier-league-cup,QPR U21,Blackburn U21,away,2.25,,5 goals or fewer in the match,5 goals or fewer in the match,0.953,,
+2026-11-20,2026-11-20 19:00,england/premier-league-cup,West Brom U21,Coventry U21,home,1.62,,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),West Brom U21 do NOT lose by 2+ goals (handicap: West Brom U21 +1.5),0.945,,
+2026-11-20,2026-11-20 19:00,france/ligue-2,Annecy,Clermont,home,2.21,2.25,4 goals or fewer in the match,4 goals or fewer in the match,0.926,L,4-2
+2026-11-20,2026-11-20 19:00,france/ligue-2,Guingamp,Rodez,home,2.05,1.75,5 goals or fewer in the match,5 goals or fewer in the match,0.943,W,1-3
+2026-11-20,2026-11-20 19:00,france/ligue-2,Metz,Boulogne,home,2.17,2.2,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,2-1
+2026-11-20,2026-11-20 19:00,france/ligue-2,Nancy,Dijon,home,1.69,1.79,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Nancy do NOT lose by 2+ goals (handicap: Nancy +1.5),0.942,W,1-0
+2026-11-20,2026-11-20 19:00,france/ligue-2,Red Star,Pau FC,home,2.02,2.38,{d} score 2 goals or fewer,Pau FC score 2 goals or fewer,0.943,W,2-1
+2026-11-20,2026-11-20 19:00,france/national-1-group-a,Montlouis,Borgo,away,1.9,1.82,5 goals or fewer in the match,5 goals or fewer in the match,0.943,,
+2026-11-20,2026-11-20 19:30,germany/bundesliga,Bayern Munich,FC Koln,home,1.09,1.16,At least 2 goals in the match,At least 2 goals in the match,0.889,W,1-1
+2026-11-20,2026-11-20 19:30,austria/2-liga,A. Salzburg,Admira,home,2.33,2.45,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,1-2
+2026-11-20,2026-11-20 19:30,italy/serie-b,Verona,Cesena,home,1.61,1.92,{f} do NOT lose by 2+ goals (handicap: {f} +1.5),Verona do NOT lose by 2+ goals (handicap: Verona +1.5),0.951,L,0-2
+2026-11-20,2026-11-20 19:30,italy/serie-c-group-a,Trento,Cittadella,home,2.47,2.27,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,1-0
+2026-11-20,2026-11-20 19:30,italy/serie-c-group-c,Casertana,Salernitana,home,2.36,2.13,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,2-2
+2026-11-20,2026-11-20 19:45,france/ligue-1,Troyes,Le Havre,home,2.17,2.15,4 goals or fewer in the match,4 goals or fewer in the match,0.926,W,3-1
+2026-11-20,2026-11-20 19:45,belgium/jupiler-pro-league,Cercle Brugge KSV,Westerlo,home,2.09,1.65,5 goals or fewer in the match,5 goals or fewer in the match,0.905,W,1-0
+2026-11-20,2026-11-20 19:45,england/national-league,Southend,Boreham Wood,away,2.04,,5 goals or fewer in the match,5 goals or fewer in the match,0.949,W,2-3
+2026-11-20,2026-11-20 20:00,spain/laliga,Ath Bilbao,Espanyol,home,1.47,1.81,{d} score 2 goals or fewer,Espanyol score 2 goals or fewer,0.962,,
+2026-11-20,2026-11-20 20:00,england/league-one,Barnsley,Sheffield Wed,away,2.07,1.58,5 goals or fewer in the match,5 goals or fewer in the match,0.905,W,1-2
+2026-11-20,2026-11-20 20:00,france/premiere-ligue-women,Toulouse W,Marseille W,away,1.43,,{d} score 2 goals or fewer,Toulouse W score 2 goals or fewer,0.943,W,1-1
+2026-11-20,2026-11-20 21:00,chile/liga-de-primera,Cobresal,A. Italiano,home,2.23,1.93,5 goals or fewer in the match,5 goals or fewer in the match,0.957,W,3-2
+2026-11-20,2026-11-20 21:00,chile/liga-de-ascenso,Recoleta,S. Wanderers,home,2.22,1.76,5 goals or fewer in the match,5 goals or fewer in the match,0.943,W,3-1
+2026-11-20,2026-11-20 21:30,colombia/primera-a,Ind. Medellin,Santa Fe,home,2.0,2.0,5 goals or fewer in the match,5 goals or fewer in the match,0.953,W,1-0
+2026-11-24,2026-11-24 17:45,europe/champions-league,Bodo/Glimt,LASK,home,1.36,,{f} win or Under 2.5,Bodo/Glimt win or Under 2.5,0.89,W,1-0
+2026-11-24,2026-11-24 20:00,europe/champions-league,Arsenal,Dortmund,home,1.43,,{f} win or Under 2.5,Arsenal win or Under 2.5,0.858,W,1-1
+2026-11-24,2026-11-24 20:00,europe/champions-league,Como,AEK Athens,home,1.26,,{f} win or Under 2.5,Como win or Under 2.5,0.89,W,1-0
+2026-11-24,2026-11-24 20:00,europe/champions-league,Manchester City,Napoli,home,1.27,,{f} win or Under 2.5,Manchester City win or Under 2.5,0.89,L,2-2
+2026-11-24,2026-11-24 20:00,europe/champions-league,RB Leipzig,Lens,home,1.33,,{f} win or Under 2.5,RB Leipzig win or Under 2.5,0.89,W,3-1
+2026-11-24,2026-11-24 20:00,europe/champions-league,Real Madrid,PSV,home,1.13,,{f} win or Under 2.5,Real Madrid win or Under 2.5,0.946,W,5-1
+2026-11-24,2026-11-24 20:00,europe/champions-league,Slovan Bratislava,Betis,away,1.26,,{f} win or Under 2.5,Betis win or Under 2.5,0.89,W,0-2
+2026-11-24,2026-11-24 18:15,asia/afc-champions-league,Al Nassr,Al Sadd,home,1.28,,{f} win or Under 2.5,Al Nassr win or Under 2.5,0.89,W,2-1
+2026-11-24,2026-11-24 17:00,botswana/premier-league,Township Rollers,Prisons XI Gaborone,home,1.55,,{f} win or Under 2.5,Township Rollers win or Under 2.5,0.858,,
+2026-11-24,2026-11-24 22:00,chile/copa-chile,Coquimbo,Union La Calera,home,1.52,,{f} win or Under 2.5,Coquimbo win or Under 2.5,0.858,W,1-1
+2026-11-24,2026-11-24 18:00,egypt/premier-league,Al Masry,Asyut Petroleum,home,1.46,,{f} win or Under 2.5,Al Masry win or Under 2.5,0.858,W,2-0
+2026-11-24,2026-11-24 19:45,england/championship,Cardiff,Preston,home,1.45,,{f} win or Under 2.5,Cardiff win or Under 2.5,0.858,L,0-4
+2026-11-24,2026-11-24 19:45,england/championship,Middlesbrough,Swansea,home,1.41,,{f} win or Under 2.5,Middlesbrough win or Under 2.5,0.858,W,2-1
+2026-11-24,2026-11-24 20:00,england/championship,Wolves,Derby,home,1.29,,{f} win or Under 2.5,Wolves win or Under 2.5,0.89,W,3-0
+2026-11-24,2026-11-24 19:45,england/national-league,Carlisle,Tamworth,home,1.41,,{f} win or Under 2.5,Carlisle win or Under 2.5,0.858,L,1-2
+2026-11-24,2026-11-24 19:45,england/national-league,Scunthorpe,Gateshead,home,1.44,,{f} win or Under 2.5,Scunthorpe win or Under 2.5,0.858,L,1-2
+2026-11-24,2026-11-24 19:00,england/efl-trophy,Fleetwood,Leeds U21,home,1.5,,{f} win or Under 2.5,Fleetwood win or Under 2.5,0.858,W,2-1
+2026-11-24,2026-11-24 19:00,england/efl-trophy,Oxford Utd,Tottenham U21,home,1.29,,{f} win or Under 2.5,Oxford Utd win or Under 2.5,0.89,W,2-1
+2026-11-24,2026-11-24 19:00,england/efl-trophy,Salford,Sunderland U21,home,1.42,,{f} win or Under 2.5,Salford win or Under 2.5,0.858,W,3-2
+2026-11-24,2026-11-24 19:00,england/premier-league-cup,Ipswich U21,Bromley U21,home,1.38,,{f} win or Under 2.5,Ipswich U21 win or Under 2.5,0.89,,
+2026-11-24,2026-11-24 19:00,england/premier-league-cup,QPR U21,Southampton U21,away,1.54,,{f} win or Under 2.5,Southampton U21 win or Under 2.5,0.858,,
+2026-11-24,2026-11-24 19:00,italy/serie-b,Benevento,Empoli,home,1.41,,{f} win or Under 2.5,Benevento win or Under 2.5,0.858,W,5-0
+2026-11-24,2026-11-24 19:00,italy/serie-b,Palermo,Sudtirol,home,1.44,,{f} win or Under 2.5,Palermo win or Under 2.5,0.858,W,4-1
+2026-11-24,2026-11-24 19:45,northern-ireland/irish-league-cup,H&W Welders,Linfield,away,1.23,,{f} win or Under 2.5,Linfield win or Under 2.5,0.923,W,0-1
+2026-11-24,2026-11-24 19:45,northern-ireland/irish-league-cup,Limavady,Rathfriland,home,1.39,,{f} win or Under 2.5,Limavady win or Under 2.5,0.89,W,4-0
+2026-11-24,2026-11-24 19:45,northern-ireland/irish-league-cup,Moyola,Ballymena,away,1.4,,{f} win or Under 2.5,Ballymena win or Under 2.5,0.89,W,0-3
+2026-11-24,2026-11-24 19:45,northern-ireland/irish-league-cup,Warrenpoint,Cliftonville,away,1.34,,{f} win or Under 2.5,Cliftonville win or Under 2.5,0.89,W,0-2
+2026-11-24,2026-11-24 16:30,russia/russian-cup,Zenit,Krylya Sovetov,home,1.48,,{f} win or Under 2.5,Zenit win or Under 2.5,0.858,W,1-0
+2026-11-24,2026-11-24 19:45,scotland/premiership,Hibernian,Dundee FC,home,1.51,,{f} win or Under 2.5,Hibernian win or Under 2.5,0.858,W,2-1
+2026-11-24,2026-11-24 20:00,scotland/premiership,Rangers,Aberdeen,home,1.21,,{f} win or Under 2.5,Rangers win or Under 2.5,0.923,W,3-2
+2026-11-24,2026-11-24 19:45,scotland/challenge-cup,Dunfermline,Kelty Hearts,home,1.12,,{f} win or Under 2.5,Dunfermline win or Under 2.5,0.946,W,3-0
+2026-11-24,2026-11-24 19:45,scotland/challenge-cup,Hamilton,Cove Rangers,home,1.6,,{f} win or Under 2.5,Hamilton win or Under 2.5,0.858,W,1-1
+2026-11-24,2026-11-24 19:45,scotland/challenge-cup,Livingston,Peterhead,home,1.28,,{f} win or Under 2.5,Livingston win or Under 2.5,0.89,W,3-0
+2026-11-24,2026-11-24 16:00,slovakia/slovak-cup,Zilina,Ruzomberok,home,1.57,,{f} win or Under 2.5,Zilina win or Under 2.5,0.858,W,1-0
+2026-11-24,2026-11-24 17:30,south-africa/betway-premiership,Orlando Pirates,Golden Arrows,home,1.37,,{f} win or Under 2.5,Orlando Pirates win or Under 2.5,0.89,W,2-0
+2026-11-24,2026-11-24 19:45,wales/cymru-premier,Holywell,Penybont,away,1.16,,{f} win or Under 2.5,Penybont win or Under 2.5,0.923,W,1-4
+2026-11-25,2026-11-25 17:45,europe/champions-league,Sabah FC,Barcelona,away,1.08,,{f} win or Under 2.5,Barcelona win or Under 2.5,0.946,W,1-4
+2026-11-25,2026-11-25 20:00,europe/champions-league,Atl. Madrid,Viking,home,1.11,,{f} win or Under 2.5,Atl. Madrid win or Under 2.5,0.946,W,2-0
+2026-11-25,2026-11-25 20:00,europe/champions-league,Inter,Stuttgart,home,1.4,,{f} win or Under 2.5,Inter win or Under 2.5,0.89,W,2-0
+2026-11-25,2026-11-25 20:00,europe/champions-league,Lille,Bayern Munich,away,1.59,,{f} win or Under 2.5,Bayern Munich win or Under 2.5,0.858,L,2-1
+2026-11-25,2026-11-25 20:00,europe/champions-league,PSG,AS Roma,home,1.44,,{f} win or Under 2.5,PSG win or Under 2.5,0.858,,
+2026-11-25,2026-11-25 10:00,asia/afc-champions-league,Gamba Osaka,Port FC,home,1.26,,{f} win or Under 2.5,Gamba Osaka win or Under 2.5,0.89,W,2-0
+2026-11-25,2026-11-25 10:00,asia/afc-champions-league,Kashima Antlers,Jeonbuk,home,1.48,,{f} win or Under 2.5,Kashima Antlers win or Under 2.5,0.858,W,3-0
+2026-11-25,2026-11-25 07:45,asia/afc-champions-league-2,Melbourne Victory,Viettel,home,1.27,,{f} win or Under 2.5,Melbourne Victory win or Under 2.5,0.89,W,0-0
+2026-11-25,2026-11-25 16:00,asia/afc-champions-league-2,Al Jazira,Gol Gohar,home,1.41,,{f} win or Under 2.5,Al Jazira win or Under 2.5,0.858,W,1-0
+2026-11-25,2026-11-25 18:15,asia/afc-champions-league-2,Al Taawon,Al Nahda,home,1.52,,{f} win or Under 2.5,Al Taawon win or Under 2.5,0.858,W,0-0
+2026-11-25,2026-11-25 19:00,england/national-league,Boreham Wood,Aldershot,home,1.18,,{f} win or Under 2.5,Boreham Wood win or Under 2.5,0.923,W,4-1
+2026-11-25,2026-11-25 19:45,england/national-league,Harrogate,Kidderminster,home,1.57,,{f} win or Under 2.5,Harrogate win or Under 2.5,0.858,W,3-1
+2026-11-25,2026-11-25 11:00,europe/uefa-youth-league,Sabah FC U19,Barcelona U19,away,1.01,,{f} win or Under 2.5,Barcelona U19 win or Under 2.5,0.946,W,1-4
+2026-11-25,2026-11-25 15:00,europe/uefa-youth-league,Atl. Madrid U19,Viking U19,home,1.13,,{f} win or Under 2.5,Atl. Madrid U19 win or Under 2.5,0.946,W,2-0
+2026-11-25,2026-11-25 15:00,georgia/crystalbet-erovnuli-liga,Rustavi,Meshakhte Tkibuli,home,1.46,,{f} win or Under 2.5,Rustavi win or Under 2.5,0.858,W,2-1
+2026-11-25,2026-11-25 10:30,india/ifl,Mohammedan,Rajasthan United,away,1.52,,{f} win or Under 2.5,Rajasthan United win or Under 2.5,0.858,W,0-4
+2026-11-25,2026-11-25 08:30,indonesia/i-league-cup,Persiku Kudus,PSIM Yogyakarta,away,1.06,,{f} win or Under 2.5,PSIM Yogyakarta win or Under 2.5,0.946,,
+2026-11-25,2026-11-25 12:00,indonesia/i-league-cup,Arema FC,Isenmulang Kalteng,home,1.18,,{f} win or Under 2.5,Arema FC win or Under 2.5,0.923,,
+2026-11-25,2026-11-25 12:00,indonesia/i-league-cup,Bali United,Barito Putera,home,1.1,,{f} win or Under 2.5,Bali United win or Under 2.5,0.946,,
+2026-11-25,2026-11-25 12:00,indonesia/i-league-cup,Deltras Sidoarjo,Persik Kediri,away,1.32,,{f} win or Under 2.5,Persik Kediri win or Under 2.5,0.89,,
+2026-11-25,2026-11-25 12:00,indonesia/i-league-cup,PSM Makassar,Persipura Jayapura,home,1.15,,{f} win or Under 2.5,PSM Makassar win or Under 2.5,0.946,,
+2026-11-25,2026-11-25 09:30,japan/j2-league,Imabari,Tegevajaro Miyazaki,away,1.58,,{f} win or Under 2.5,Tegevajaro Miyazaki win or Under 2.5,0.858,L,2-1
+2026-11-25,2026-11-25 10:00,japan/j2-league,Sagan Tosu,Oita Trinita,home,1.41,,{f} win or Under 2.5,Sagan Tosu win or Under 2.5,0.858,W,4-0
+2026-11-25,2026-11-25 10:00,japan/j2-league,Shonan Bellmare,Kofu,home,1.56,,{f} win or Under 2.5,Shonan Bellmare win or Under 2.5,0.858,W,1-0
+2026-11-25,2026-11-25 10:00,japan/j3-league,Gifu,Kusatsu,home,1.4,,{f} win or Under 2.5,Gifu win or Under 2.5,0.89,,
+2026-11-25,2026-11-25 10:00,japan/j3-league,Renofa Yamaguchi,Fukushima Utd,home,1.59,,{f} win or Under 2.5,Renofa Yamaguchi win or Under 2.5,0.858,L,1-2
+2026-11-25,2026-11-25 16:00,kuwait/emir-cup,Al Qadisiya,Al Fahaheel,home,1.38,,{f} win or Under 2.5,Al Qadisiya win or Under 2.5,0.89,,
+2026-11-25,2026-11-25 12:15,lebanon/premier-league,Al Sahel,Al Ansar,away,1.44,,{f} win or Under 2.5,Al Ansar win or Under 2.5,0.858,,
+2026-11-25,2026-11-25 14:15,qatar/qsl-2,Al Kharitiyath,Al Gharafa 2,home,1.14,,{f} win or Under 2.5,Al Kharitiyath win or Under 2.5,0.946,W,0-0
+2026-11-25,2026-11-25 16:30,qatar/qsl-2,Al Bidda,Al Markhiya,away,1.51,,{f} win or Under 2.5,Al Markhiya win or Under 2.5,0.858,L,3-2
+2026-11-25,2026-11-25 16:30,qatar/qsl-2,Al Khor,Shamal 2,home,1.39,,{f} win or Under 2.5,Al Khor win or Under 2.5,0.89,W,3-0
+2026-11-25,2026-11-25 19:45,san-marino/coppa-titano,Tre Penne,Pennarossa,home,1.14,,{f} win or Under 2.5,Tre Penne win or Under 2.5,0.946,,
+2026-11-25,2026-11-25 12:10,saudi-arabia/division-1,Al Bukiryah,Al Wehda,away,1.55,,{f} win or Under 2.5,Al Wehda win or Under 2.5,0.858,W,2-4
+2026-11-25,2026-11-25 15:10,saudi-arabia/division-1,Al Ula,Al Adalah,home,1.27,,{f} win or Under 2.5,Al Ula win or Under 2.5,0.89,W,3-0
+2026-11-25,2026-11-25 15:00,slovenia/slovenian-cup,Tabor Sezana,Fuzinar,home,1.26,,{f} win or Under 2.5,Tabor Sezana win or Under 2.5,0.89,W,6-1
+2026-11-25,2026-11-25 17:00,slovenia/slovenian-cup,Bravo,Odranci,home,1.06,,{f} win or Under 2.5,Bravo win or Under 2.5,0.946,W,6-1
+2026-11-25,2026-11-25 19:00,spain/segunda-rfef-group-3,CF Intercity,Real Murcia B,home,1.54,,{f} win or Under 2.5,CF Intercity win or Under 2.5,0.858,W,2-0
+2026-11-25,2026-11-25 18:00,spain/copa-de-la-reina-women,Huelva W,Badalona W,away,1.4,,{f} win or Under 2.5,Badalona W win or Under 2.5,0.89,W,3-4
+2026-11-25,2026-11-25 10:30,taiwan/premier-league,Taiwan Steel,Taichung Rock,home,1.14,,{f} win or Under 2.5,Taiwan Steel win or Under 2.5,0.946,,
+2026-11-25,2026-11-25 11:30,thailand/thai-league-2,Satun FC,Police Tero,home,1.36,,{f} win or Under 2.5,Satun FC win or Under 2.5,0.89,W,0-0
+2026-11-25,2026-11-25 11:00,ukraine/premier-league,Kryvbas,FC Kharkiv,away,1.51,,{f} win or Under 2.5,FC Kharkiv win or Under 2.5,0.858,W,0-2
+2026-11-26,2026-11-26 17:45,europe/europa-league,Besiktas,H. Beer Sheva,home,1.26,,{f} win or Under 2.5,Besiktas win or Under 2.5,0.89,W,2-1
+2026-11-26,2026-11-26 17:45,europe/europa-league,Marseille,Levski Sofia,home,1.34,,{f} win or Under 2.5,Marseille win or Under 2.5,0.89,W,1-0
+2026-11-26,2026-11-26 17:45,europe/europa-league,Plzen,Benfica,away,1.46,,{f} win or Under 2.5,Benfica win or Under 2.5,0.858,L,4-0
+2026-11-26,2026-11-26 17:45,europe/europa-league,Royale Union SG,Lech Poznan,home,1.35,,{f} win or Under 2.5,Royale Union SG win or Under 2.5,0.89,,
+2026-11-26,2026-11-26 17:45,europe/europa-league,Salzburg,Ararat-Armenia,home,1.15,,{f} win or Under 2.5,Salzburg win or Under 2.5,0.946,W,2-0
+2026-11-26,2026-11-26 20:00,europe/europa-league,Ferencvaros,Celje,home,1.35,,{f} win or Under 2.5,Ferencvaros win or Under 2.5,0.89,W,0-0
+2026-11-26,2026-11-26 20:00,europe/europa-league,Hoffenheim,Sturm Graz,home,1.33,,{f} win or Under 2.5,Hoffenheim win or Under 2.5,0.89,W,3-1
+2026-11-26,2026-11-26 20:00,europe/europa-league,Juventus,Omonia,home,1.17,,{f} win or Under 2.5,Juventus win or Under 2.5,0.923,W,4-1
+2026-11-26,2026-11-26 20:00,europe/europa-league,Lyon,Lillestrom,home,1.21,,{f} win or Under 2.5,Lyon win or Under 2.5,0.923,W,0-0
+2026-11-26,2026-11-26 20:00,europe/europa-league,Sunderland,Jagiellonia,home,1.24,,{f} win or Under 2.5,Sunderland win or Under 2.5,0.923,W,1-1
+2026-11-26,2026-11-26 17:45,europe/conference-league,Ajax,Thun,home,1.17,,{f} win or Under 2.5,Ajax win or Under 2.5,0.923,W,4-0
+2026-11-26,2026-11-26 17:45,europe/conference-league,Brighton,Univ. Craiova,home,1.11,,{f} win or Under 2.5,Brighton win or Under 2.5,0.946,W,4-0
+2026-11-26,2026-11-26 17:45,europe/conference-league,Egnatia,Lincoln Red Imps,home,1.54,,{f} win or Under 2.5,Egnatia win or Under 2.5,0.858,W,2-1
+2026-11-26,2026-11-26 17:45,europe/conference-league,Hearts,Monaco,away,1.52,,{f} win or Under 2.5,Monaco win or Under 2.5,0.858,,
+2026-11-26,2026-11-26 17:45,europe/conference-league,Iberia 1999,Getafe,away,1.45,,{f} win or Under 2.5,Getafe win or Under 2.5,0.858,W,1-0
+2026-11-26,2026-11-26 20:00,europe/conference-league,Borac Banja Luka,Atalanta,away,1.39,,{f} win or Under 2.5,Atalanta win or Under 2.5,0.89,W,2-3
+2026-11-26,2026-11-26 20:00,europe/conference-league,Braga,KuPS,home,1.12,,{f} win or Under 2.5,Braga win or Under 2.5,0.946,W,4-0
+2026-11-26,2026-11-26 20:00,europe/conference-league,Inter Escaldes,FC Copenhagen,away,1.21,,{f} win or Under 2.5,FC Copenhagen win or Under 2.5,0.923,,
+2026-11-26,2026-11-26 10:00,asia/afc-champions-league-2,Gangwon,Kitchee,home,1.51,,{f} win or Under 2.5,Gangwon win or Under 2.5,0.858,W,3-2
+2026-11-26,2026-11-26 10:00,asia/afc-champions-league-2,Kuching City FC,Phnom Penh Crown,home,1.52,,{f} win or Under 2.5,Kuching City FC win or Under 2.5,0.858,W,3-0
+2026-11-26,2026-11-26 10:00,asia/afc-champions-league-2,Tampines,Shanghai Shenhua,away,1.37,,{f} win or Under 2.5,Shanghai Shenhua win or Under 2.5,0.89,W,1-7
+2026-11-26,2026-11-26 12:15,asia/afc-champions-league-2,Tai Po,Adelaide United,away,1.31,,{f} win or Under 2.5,Adelaide United win or Under 2.5,0.89,W,1-7
+2026-11-26,2026-11-26 12:45,iran/persian-gulf-pro-league,Chadormalu,Mes Shahr Babak,home,1.54,,{f} win or Under 2.5,Chadormalu win or Under 2.5,0.858,L,2-2
+2026-11-26,2026-11-26 16:00,kenya/premier-league,Gor Mahia,Mombasa United,home,1.24,,{f} win or Under 2.5,Gor Mahia win or Under 2.5,0.923,,
+2026-11-26,2026-11-26 14:20,kuwait/emir-cup,Al Salmiya,Al Tadamon,home,1.5,,{f} win or Under 2.5,Al Salmiya win or Under 2.5,0.858,W,0-1
+2026-11-26,2026-11-26 17:20,kuwait/emir-cup,Al Arabi,Khaitan,home,1.34,,{f} win or Under 2.5,Al Arabi win or Under 2.5,0.89,,
+2026-11-26,2026-11-26 16:30,qatar/qsl-2,Umm-Salal,Al Rayyan 2,home,1.26,,{f} win or Under 2.5,Umm-Salal win or Under 2.5,0.89,W,2-0
+2026-11-26,2026-11-26 16:30,russia/russian-cup,Dynamo Moscow,Fakel Voronezh,home,1.41,,{f} win or Under 2.5,Dynamo Moscow win or Under 2.5,0.858,W,2-1
+2026-11-26,2026-11-26 12:00,thailand/thai-league-2,Nong Bua Pitchaya,Muang Loei,home,1.59,,{f} win or Under 2.5,Nong Bua Pitchaya win or Under 2.5,0.858,W,2-1
+2026-11-27,2026-11-27 19:00,netherlands/eredivisie,Groningen,Willem II,home,1.4,,{f} win or Under 2.5,Groningen win or Under 2.5,0.89,,
+2026-11-27,2026-11-27 19:00,france/coupe-de-france,Saint-Omer,Caen,away,1.21,,{f} win or Under 2.5,Caen win or Under 2.5,0.923,,
+2026-11-27,2026-11-27 15:00,czech-republic/chnl,Jihlava,Trinec,home,1.47,,{f} win or Under 2.5,Jihlava win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 17:00,czech-republic/chnl,Usti nad Labem,Kromeriz,home,1.49,,{f} win or Under 2.5,Usti nad Labem win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 18:00,germany/3-liga,Hansa Rostock,TSV Havelse,home,1.25,,{f} win or Under 2.5,Hansa Rostock win or Under 2.5,0.923,,
+2026-11-27,2026-11-27 13:30,iraq/stars-league,Zakho,Karbala,home,1.34,,{f} win or Under 2.5,Zakho win or Under 2.5,0.89,,
+2026-11-27,2026-11-27 12:00,israel/ligat-ha-al,Maccabi Petah Tikva,Hapoel Tel Aviv,away,1.41,,{f} win or Under 2.5,Hapoel Tel Aviv win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 16:30,jordan/premier-league,Al Wehdat,Doqarah,home,1.52,,{f} win or Under 2.5,Al Wehdat win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 12:15,lebanon/premier-league,Tadamon,Al Ahed,away,1.54,,{f} win or Under 2.5,Al Ahed win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 19:00,netherlands/eerste-divisie,Jong Ajax,Heracles,away,1.4,,{f} win or Under 2.5,Heracles win or Under 2.5,0.89,,
+2026-11-27,2026-11-27 19:00,netherlands/eerste-divisie,NAC Breda,Den Bosch,home,1.37,,{f} win or Under 2.5,NAC Breda win or Under 2.5,0.89,,
+2026-11-27,2026-11-27 22:00,north-central-america/concacaf-championship-women,Jamaica W,Costa Rica W,home,1.37,,{f} win or Under 2.5,Jamaica W win or Under 2.5,0.89,,
+2026-11-27,2026-11-27 19:45,northern-ireland/nifl-premiership,Coleraine,Dungannon,home,1.41,,{f} win or Under 2.5,Coleraine win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 19:45,northern-ireland/nifl-championship,Moyola,Annagh,away,1.59,,{f} win or Under 2.5,Annagh win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 08:30,europe/euro-u19-women,Spain U19 W,Israel U19 W,home,1.03,,{f} win or Under 2.5,Spain U19 W win or Under 2.5,0.946,,
+2026-11-27,2026-11-27 19:30,poland/ekstraklasa,Gornik Zabrze,Wisla Plock,home,1.46,,{f} win or Under 2.5,Gornik Zabrze win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 13:00,qatar/qsl,Al Sailiya,Al Gharafa,away,1.49,,{f} win or Under 2.5,Al Gharafa win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 15:30,romania/superliga,U. Cluj,Sepsi Sf. Gheorghe,home,1.52,,{f} win or Under 2.5,U. Cluj win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 14:20,saudi-arabia/saudi-professional-league,Al Qadsiah,Al Fayha,home,1.17,,{f} win or Under 2.5,Al Qadsiah win or Under 2.5,0.923,,
+2026-11-27,2026-11-27 19:30,scotland/scottish-cup,Largs Thistle,Ayr,away,1.28,,{f} win or Under 2.5,Ayr win or Under 2.5,0.89,,
+2026-11-27,2026-11-27 16:00,serbia/mozzart-bet-super-liga,IMT Novi Beograd,Macva,home,1.44,,{f} win or Under 2.5,IMT Novi Beograd win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 11:30,singapore/premier-league,Geylang,Tanjong Pagar,home,1.47,,{f} win or Under 2.5,Geylang win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 16:00,slovenia/slovenian-cup,Brezice,Triglav,away,1.35,,{f} win or Under 2.5,Triglav win or Under 2.5,0.89,,
+2026-11-27,2026-11-27 19:15,switzerland/challenge-league,Winterthur,Rapperswil-Jona,home,1.44,,{f} win or Under 2.5,Winterthur win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 12:45,united-arab-emirates/division-1,Dubai City,Al Fujairah,away,1.57,,{f} win or Under 2.5,Al Fujairah win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 12:00,uzbekistan/super-league,Buxoro,Mashal Muborak,home,1.27,,{f} win or Under 2.5,Buxoro win or Under 2.5,0.89,,
+2026-11-27,2026-11-27 19:45,wales/cymru-premier,Briton Ferry,Penybont,away,1.53,,{f} win or Under 2.5,Penybont win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 19:45,wales/cymru-premier,Cambrian United,Trefelin,home,1.5,,{f} win or Under 2.5,Cambrian United win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 19:45,wales/cymru-premier,Colwyn Bay,Ammanford,home,1.08,,{f} win or Under 2.5,Colwyn Bay win or Under 2.5,0.946,,
+2026-11-27,2026-11-27 19:45,wales/cymru-premier,Flint,TNS,away,1.12,,{f} win or Under 2.5,TNS win or Under 2.5,0.946,,
+2026-11-27,2026-11-27 19:30,wales/cymru-south,Llanelli,Cardiff Draconians,away,1.6,,{f} win or Under 2.5,Cardiff Draconians win or Under 2.5,0.858,,
+2026-11-27,2026-11-27 20:00,world/friendly-international-women,France W,Venezuela W,home,1.03,,{f} win or Under 2.5,France W win or Under 2.5,0.946,,

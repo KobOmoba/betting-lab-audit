@@ -1,0 +1,122 @@
+ticket,placed,house,stake,leg,ko_utc,match,market,pick,odds,fair,close,clv,sport,score,result
+T001,2026-11-12 10:38,1xBet,1000,1,2026-11-12 19:45,England v Croatia,1X2 home,England to win,1.29,0.755,,,soccer_uefa_nations_league,2-1,W
+T001,2026-11-12 10:38,1xBet,1000,2,2026-11-12 19:45,Czech Republic v Spain,1X2 away,Spain to win,1.24,0.789,,,soccer_uefa_nations_league,0-2,W
+T001,2026-11-12 10:38,1xBet,1000,3,2026-11-12 19:45,Montenegro v Latvia,1X2 home,Montenegro to win,1.3,0.761,,,soccer_uefa_nations_league,2-1,W
+T002,2026-11-12 10:38,1xBet,1000,1,2026-11-13 19:45,Serbia v Germany,1X2 away,Germany to win,1.3,0.755,0.78,0.014,soccer_uefa_nations_league,1-3,W
+T002,2026-11-12 10:38,1xBet,1000,2,2026-11-13 19:45,Scotland v North Macedonia,1X2 home,Scotland to win,1.22,0.8,0.812,-0.0094,soccer_uefa_nations_league,2-1,W
+T002,2026-11-12 10:38,1xBet,1000,3,2026-11-13 19:45,Liechtenstein v Azerbaijan,1X2 away,Azerbaijan to win,1.3,0.739,0.791,0.0283,soccer_uefa_nations_league,0-1,W
+T003,2026-11-12 11:52,1xBet,1000,1,2026-11-14 17:00,Norway v Wales,1X2 home,Norway to win,1.24,0.792,0.755,-0.0638,soccer_uefa_nations_league,3-1,W
+T003,2026-11-12 11:52,1xBet,1000,2,2026-11-14 19:45,Portugal v Denmark,1X2 home,Portugal to win,1.53,0.639,0.605,-0.0744,soccer_uefa_nations_league,1-4,L
+T003,2026-11-12 11:52,1xBet,1000,3,2026-11-14 19:45,Sweden v Bosnia & Herzegovina,1X2 home,Sweden to win,1.55,0.628,0.657,0.0184,soccer_uefa_nations_league,3-2,W
+T004,2026-11-12 11:52,1xBet,500,1,2026-11-14 17:30,Fleetwood Town v Tranmere Rovers,1X2 home,Fleetwood Town to win,1.95,0.475,0.494,-0.0367,soccer_england_league2,1-0,W
+T004,2026-11-12 11:52,1xBet,500,2,2026-11-14 15:00,Colchester United v Gillingham,1X2 home,Colchester United to win,2.08,0.44,,,soccer_england_league2,2-0,W
+EN001,2026-11-14 10:21,BetExplorer avg (3 books),200,1,2026-11-15 03:10,New Zealand v India,1X2 home,New Zealand to win,1.24,0.742,,,bx:0CN7fHjd,3-0,W
+EN002,2026-11-14 10:21,BetExplorer avg (3 books),200,1,2026-11-15 19:45,Belgium v Italy,1X2 home,Belgium to win,2.13,0.441,0.428,-0.0884,bx:4YNzMsxg,4-1,W
+EN003,2026-11-14 10:21,BetExplorer avg (3 books),200,1,2026-11-15 19:45,Croatia v Czech Republic,1X2 home,Croatia to win,1.55,0.604,0.669,0.037,bx:GfK2VlAr,2-1,W
+EN004,2026-11-14 10:21,BetExplorer avg (3 books),200,1,2026-11-14 19:45,Portugal v Denmark,1X2 home,Portugal to win,1.54,0.61,0.595,-0.0837,bx:tv3rrSgl,1-4,L
+EN005,2026-11-14 10:21,BetExplorer avg (3 books),200,1,2026-11-14 21:30,Haiti v USA,1X2 home,Haiti to win,7.82,0.118,,,bx:tbZlPvmg,0-6,L
+NG001,2026-11-14 10:22,BetExplorer avg (1 books),200,1,2026-11-14 15:00,Doma United v Barau,1X2 draw,Draw,3.1,0.294,,,bx:nPwz4m4s,0-0,W
+WL001,2026-11-14 16:05,BetExplorer avg (1 books),200,1,2026-11-14 16:55,Wolfsburg W v Bayern Munich W,1X2 away,Bayern Munich W to win,1.79,0.513,0.524,-0.062,bx:KbukRTzi,1-4,W
+WL002,2026-11-14 16:05,BetExplorer avg (1 books),200,1,2026-11-15 15:00,1.FC Nurnberg W v Koln W,1X2 away,Koln W to win,1.8,0.507,,,bx:IVjBYBrH,0-1,W
+WL003,2026-11-14 16:05,BetExplorer avg (1 books),200,1,2026-11-14 17:30,Montpellier W v Fleury 91 W,1X2 away,Fleury 91 W to win,1.77,0.513,0.514,-0.0902,bx:A9eR8NRE,,
+WL004,2026-11-14 16:05,BetExplorer avg (1 books),200,1,2026-11-14 20:00,Marseille W v PSG W,1X2 away,PSG W to win,1.55,0.587,0.61,-0.0545,bx:IZbZ61dR,,
+WL006,2026-11-14 16:05,BetExplorer avg (1 books),200,1,2026-11-15 20:00,Gotham W v Kansas City Current W,1X2 away,Kansas City Current W to win,2.75,0.33,0.313,-0.1392,bx:xGwnuZ1C,1-2,W
+EN006,2026-11-14 20:00,BetExplorer avg (2 books),200,1,2026-11-15 17:00,Suriname v Eswatini,1X2 home,Suriname to win,1.46,0.628,0.681,-0.0057,bx:pCJTFMmA,4-0,W
+EN007,2026-11-14 20:00,BetExplorer avg (1 books),200,1,2026-11-17 13:00,Lesotho v Gabon,1X2 home,Lesotho to win,7.0,0.13,,,bx:Ea3vjd3M,2-1,W
+EN008,2026-11-14 20:00,BetExplorer avg (1 books),200,1,2026-11-16 13:00,Zimbabwe v Equatorial Guinea,1X2 home,Zimbabwe to win,2.19,0.416,,,bx:z56hdnrn,3-0,W
+EN009,2026-11-14 20:00,BetExplorer avg (1 books),200,1,2026-11-17 16:00,Libya v Tunisia,1X2 home,Libya to win,4.4,0.206,,,bx:tMsdjZXo,1-1,L
+WL006,2026-11-14 20:03,BetExplorer avg (1 books),200,1,2026-11-16 17:00,Stuttgart W v Bayer Leverkusen W,1X2 away,Bayer Leverkusen W to win,1.42,0.642,,,bx:A5m3zYD4,2-3,W
+T005,2026-11-16 10:18,1xBet,1000,1,2026-11-16 19:45,Germany v Netherlands,1X2 away,Netherlands to win,3.77,0.271,,,soccer_uefa_nations_league,5-0,L
+EN010,2026-11-16 10:19,BetExplorer avg (2 books),202,1,2026-11-17 15:30,Saudi Arabia v Uzbekistan,1X2 home,Saudi Arabia to win,2.42,0.381,,,bx:dxI5ITG6,1-2,L
+T006,2026-11-19 10:18,1xBet,1000,1,2026-11-20 20:00,Athletic Bilbao v Espanyol,Over 2.5,Over 2.5 goals,1.92,0.532,,,soccer_spain_la_liga,0-1,L
+WL006,2026-11-19 10:18,BetExplorer avg (1 books),218,1,2026-11-20 17:30,Union Berlin W v Bayer Leverkusen W,1X2 away,Bayer Leverkusen W to win,2.09,0.436,0.477,-0.0031,bx:lYJYYufc,0-3,W
+CC001,2026-11-19 10:19,1xBet,200,1,2026-11-20 18:00,Molde v Bodø/Glimt,1X2 away,Bodø/Glimt to win,1.87,0.516,0.573,0.0715,soccer_norway_eliteserien,2-4,W
+AE001,2026-11-19 10:19,BetExplorer avg (1 books),200,1,2026-11-20 12:45,Ittihad Kalba v Al Sharjah,1X2 draw,Draw,3.5,0.261,,,bx:l61wwAC6,,
+VN001,2026-11-19 10:20,BetExplorer avg (1 books),200,1,2026-11-20 10:00,Thanh Hoa v Gia Lai,1X2 draw,Draw,3.2,0.284,,,bx:KpGohbn3,2-1,L
+RU001,2026-11-19 10:20,BetExplorer avg (1 books),200,1,2026-11-20 16:30,FK Rostov v Krylya Sovetov,1X2 draw,Draw,3.25,0.28,,,bx:OflFXTeL,3-0,L
+T007,2026-11-20 12:12,1xBet,1000,1,2026-11-21 15:00,Coventry City v Crystal Palace,1X2 draw,Draw,3.77,0.273,,,soccer_epl,3-2,L
+T008,2026-11-20 12:12,1xBet,1000,1,2026-11-21 15:00,Bournemouth v Nottingham Forest,1X2 draw,Draw,3.85,0.265,,,soccer_epl,2-0,L
+WL006,2026-11-20 12:12,BetExplorer avg (1 books),206,1,2026-11-21 13:00,Koln W v Werder Bremen W,1X2 home,Koln W to win,2.2,0.415,,,bx:QeMJPyHq,2-2,L
+WL007,2026-11-20 12:12,BetExplorer avg (1 books),206,1,2026-11-20 20:00,Toulouse W v Marseille W,1X2 away,Marseille W to win,1.43,0.635,0.651,-0.0691,bx:fc1KccJD,1-1,L
+CC002,2026-11-20 12:13,1xBet,200,1,2026-11-21 15:30,NEC Nijmegen v PSV Eindhoven,1X2 away,PSV Eindhoven to win,1.79,0.55,,,soccer_netherlands_eredivisie,1-4,W
+CC003,2026-11-20 12:13,1xBet,200,1,2026-11-21 13:00,Galatasaray v Samsunspor,1X2 home,Galatasaray to win,1.23,0.768,,,soccer_turkey_super_league,2-1,W
+TH001,2026-11-20 12:13,BetExplorer avg (1 books),200,1,2026-11-21 11:00,Pattani v Sukhothai,1X2 draw,Draw,3.45,0.264,,,bx:AN4iQIYA,1-5,L
+TH002,2026-11-20 12:13,BetExplorer avg (1 books),200,1,2026-11-21 11:30,Chonburi v Uthai Thani,1X2 draw,Draw,3.4,0.268,,,bx:Im8aOd3N,1-2,L
+TH003,2026-11-20 12:13,BetExplorer avg (1 books),200,1,2026-11-21 12:30,Ratchaburi v Prachuap,1X2 draw,Draw,3.7,0.245,,,bx:tQoHtvJi,0-1,L
+AE002,2026-11-20 12:14,BetExplorer avg (1 books),200,1,2026-11-21 12:45,Bani Yas v Al Nasr,1X2 draw,Draw,3.9,0.233,,,bx:K8r3gVdm,2-1,L
+AE003,2026-11-20 12:14,BetExplorer avg (1 books),200,1,2026-11-21 15:25,United FC v Al Wahda,1X2 draw,Draw,3.8,0.239,,,bx:Q5oBi9Ra,1-1,W
+RU002,2026-11-20 12:14,BetExplorer avg (1 books),200,1,2026-11-21 10:00,Orenburg v Baltika,1X2 draw,Draw,3.05,0.298,,,bx:fwuoS7Jr,0-2,L
+RU003,2026-11-20 12:14,BetExplorer avg (1 books),200,1,2026-11-21 12:15,Akron Togliatti v Fakel Voronezh,1X2 draw,Draw,3.15,0.288,,,bx:0xsfp7uR,0-2,L
+RU004,2026-11-20 12:14,BetExplorer avg (1 books),200,1,2026-11-21 16:45,CSKA Moscow v Akhmat Grozny,1X2 draw,Draw,3.65,0.249,,,bx:SjwgQole,1-2,L
+AR001,2026-11-20 12:15,BetExplorer avg (3 books),200,1,2026-11-20 23:00,Velez Sarsfield v Belgrano,1X2 draw,Draw,3.22,0.29,,,bx:lSWVLQZo,2-2,W
+AR002,2026-11-20 12:15,BetExplorer avg (3 books),200,1,2026-11-21 18:00,Defensa y Justicia v Barracas Central,1X2 draw,Draw,3.17,0.294,,,bx:b3iM1NlU,0-1,L
+AR003,2026-11-20 12:15,BetExplorer avg (3 books),200,1,2026-11-21 20:00,Argentinos Jrs v Independiente,1X2 draw,Draw,3.13,0.299,0.313,-0.0203,bx:6kbRcEmd,1-2,L
+SB001,2026-11-20 12:15,1xBet,200,1,2026-11-21 14:00,Sampdoria v Benevento,1X2 draw,Draw,3.28,0.301,,,soccer_italy_serie_b,3-1,L
+SB002,2026-11-20 12:15,1xBet,200,1,2026-11-21 14:00,Carrarese v Virtus Entella,1X2 draw,Draw,3.12,0.313,,,soccer_italy_serie_b,1-0,L
+SB003,2026-11-20 12:15,1xBet,200,1,2026-11-21 14:00,Südtirol v Cremonese,1X2 draw,Draw,3.22,0.305,,,soccer_italy_serie_b,1-0,L
+SB004,2026-11-20 12:15,1xBet,200,1,2026-11-21 16:15,US Catanzaro 1929 v Palermo,1X2 draw,Draw,3.92,0.239,,,soccer_italy_serie_b,3-1,L
+SB005,2026-11-20 12:15,1xBet,200,1,2026-11-21 18:30,Empoli v Pisa,1X2 draw,Draw,3.66,0.258,,,soccer_italy_serie_b,0-1,L
+T009,2026-11-21 10:19,1xBet,1000,1,2026-11-21 15:00,Chelsea v Leeds United,1X2 draw,Draw,3.75,0.277,,,soccer_epl,1-4,L
+T010,2026-11-21 10:19,1xBet,1000,1,2026-11-22 20:00,Getafe v Atlético Madrid,1X2 away,Atlético Madrid to win,1.66,0.619,0.621,0.0309,soccer_spain_la_liga,0-3,W
+T011,2026-11-21 10:19,1xBet,1000,1,2026-11-22 14:00,Sassuolo v Genoa,1X2 draw,Draw,3.58,0.287,,,soccer_italy_serie_a,0-2,L
+T012,2026-11-21 10:19,1xBet,1000,1,2026-11-22 14:30,Augsburg v FSV Mainz 05,1X2 home,Augsburg to win,2.77,0.37,,,soccer_germany_bundesliga,3-1,W
+T013,2026-11-21 10:19,1xBet,1000,1,2026-11-21 15:15,Rayo Vallecano v Valencia,1X2 draw,Draw,3.69,0.277,,,soccer_spain_la_liga,0-1,L
+WL007,2026-11-21 10:19,BetExplorer avg (1 books),202,1,2026-11-22 13:00,Freiburg W v Stuttgart W,1X2 home,Freiburg W to win,2.4,0.379,,,bx:UBLlVcgM,2-0,W
+WL008,2026-11-21 10:19,BetExplorer avg (1 books),202,1,2026-11-22 17:30,Mainz W v 1.FC Nurnberg W,1X2 away,1.FC Nurnberg W to win,1.58,0.576,0.524,-0.1721,bx:dbNtXJO9,1-0,L
+WL009,2026-11-21 10:19,BetExplorer avg (1 books),202,1,2026-11-21 15:00,Lens W v Montpellier W,1X2 away,Montpellier W to win,1.88,0.483,,,bx:YNvBPKHt,0-1,W
+WL010,2026-11-21 10:19,BetExplorer avg (1 books),202,1,2026-11-21 17:00,Le Havre W v Nantes W,1X2 away,Nantes W to win,1.84,0.494,,,bx:SSUsbRUg,2-4,W
+WL011,2026-11-21 10:19,BetExplorer avg (1 books),202,1,2026-11-22 11:00,Granada CF W v Real Madrid W,1X2 away,Real Madrid W to win,1.25,0.728,,,bx:CnRaeN9a,1-5,W
+WL012,2026-11-21 10:19,BetExplorer avg (2 books),202,1,2026-11-22 01:00,Washington Spirit W v Kansas City Current W,1X2 away,Kansas City Current W to win,2.67,0.337,,,bx:bumITOI7,1-2,W
+TH004,2026-11-21 10:21,BetExplorer avg (1 books),200,1,2026-11-22 11:30,Chiangrai Utd v Lamphun Warrior,1X2 draw,Draw,3.15,0.287,,,bx:EB5vyzmT,5-0,L
+MX001,2026-11-21 10:22,BetExplorer avg (1 books),200,1,2026-11-22 02:00,Atl. Morelia v Atletico La Paz,1X2 draw,Draw,3.5,0.26,,,bx:tQ1FZyT7,4-1,L
+RU005,2026-11-21 10:22,BetExplorer avg (1 books),196,1,2026-11-22 11:00,Dynamo Moscow v Krasnodar,1X2 draw,Draw,3.4,0.267,,,bx:OzbLBnZ1,1-1,W
+RU006,2026-11-21 10:22,BetExplorer avg (1 books),196,1,2026-11-22 16:00,Rodina Moscow v Lokomotiv Moscow,1X2 draw,Draw,3.4,0.267,,,bx:0Ij0OPI7,0-1,L
+SB006,2026-11-21 10:22,1xBet,200,1,2026-11-22 14:00,Avellino v Mantova,1X2 draw,Draw,3.28,0.29,,,soccer_italy_serie_b,4-1,L
+SB007,2026-11-21 10:22,1xBet,200,1,2026-11-22 16:15,Arezzo v Padova,1X2 draw,Draw,3.25,0.292,,,soccer_italy_serie_b,1-1,W
+GR001,2026-11-21 10:22,1xBet,200,1,2026-11-22 14:00,Levadiakos v Atromitos Athens,1X2 draw,Draw,2.95,0.322,,,soccer_greece_super_league,1-1,W
+GR002,2026-11-21 10:22,1xBet,200,1,2026-11-22 15:00,Panetolikos Agrinio v Volos FC,1X2 draw,Draw,3.3,0.286,,,soccer_greece_super_league,1-0,L
+T014,2026-11-22 10:20,1xBet,1000,1,2026-11-22 14:00,Bologna v Udinese,1X2 draw,Draw,3.91,0.263,,,soccer_italy_serie_a,1-1,W
+EG001,2026-11-22 10:21,BetExplorer avg (1 books),200,1,2026-11-23 15:00,El Gouna v Zamalek,1X2 draw,Draw,3.25,0.279,,,bx:xj0K1tJP,1-2,L
+EG002,2026-11-22 10:21,BetExplorer avg (1 books),200,1,2026-11-23 18:00,Al Ahly v Pyramids,1X2 draw,Draw,3.05,0.297,0.304,-0.0728,bx:nPojdKtm,0-2,L
+NG002,2026-11-22 10:21,BetExplorer avg (1 books),208,1,2026-11-22 15:00,Abia Warriors v Enyimba,1X2 draw,Draw,2.95,0.308,,,bx:G0g4EeOG,0-0,W
+VN002,2026-11-22 10:21,BetExplorer avg (1 books),196,1,2026-11-22 11:00,Da Nang v Phu Dong Ninh Binh,1X2 draw,Draw,3.4,0.271,,,bx:4YLvsYw2,0-1,L
+AR004,2026-11-22 10:22,BetExplorer avg (3 books),201,1,2026-11-23 01:00,Instituto v Huracan,1X2 draw,Draw,2.94,0.318,,,bx:YejDLHu3,2-1,L
+AR005,2026-11-22 10:22,BetExplorer avg (3 books),201,1,2026-11-23 20:00,Gimnasia L.P. v Newells Old Boys,1X2 draw,Draw,3.15,0.296,0.297,-0.0645,bx:tMgLJeAF,4-2,L
+GR003,2026-11-22 10:22,1xBet,200,1,2026-11-23 15:00,Asteras Tripolis v Aris Thessaloniki,1X2 draw,Draw,3.0,0.322,,,soccer_greece_super_league,0-1,L
+T015,2026-11-23 10:18,1xBet,1000,1,2026-11-23 20:00,Levante v Elche CF,1X2 draw,Draw,3.82,0.269,0.273,0.0429,soccer_spain_la_liga,1-1,W
+EG003,2026-11-23 10:20,BetExplorer avg (1 books),200,1,2026-11-24 15:00,Smouha v National Bank Egypt,1X2 draw,Draw,2.8,0.325,,,bx:fkkbfbBa,1-1,W
+IZ001,2026-11-23 10:20,BetExplorer avg (1 books),200,1,2026-11-23 11:00,Mes Kerman v Besat Kermanshah,1X2 draw,Draw,2.8,0.32,,,bx:QRjDdxJP,0-0,W
+IZ002,2026-11-23 10:20,BetExplorer avg (1 books),200,1,2026-11-23 11:30,Kara Gostar v Ario Eslamshahr,1X2 draw,Draw,3.15,0.283,,,bx:UNuikfBa,2-0,L
+IZ003,2026-11-23 10:20,BetExplorer avg (1 books),200,1,2026-11-23 13:00,Novin Ahvaz v Mes Rafsanjan,1X2 draw,Draw,2.65,0.335,,,bx:xlqamYuC,,
+IZ004,2026-11-23 10:20,BetExplorer avg (1 books),200,1,2026-11-23 13:45,Shenavarsazi Qeshm v Naft Gachsaran,1X2 draw,Draw,2.8,0.319,,,bx:ron7oCAO,,
+SB008,2026-11-23 10:20,1xBet,185,1,2026-11-24 18:00,Juve Stabia v US Catanzaro 1929,1X2 draw,Draw,3.54,0.28,0.286,0.0124,soccer_italy_serie_b,1-3,L
+SB009,2026-11-23 10:20,1xBet,185,1,2026-11-24 19:00,Cesena FC v Ascoli,1X2 draw,Draw,3.42,0.283,0.312,0.067,soccer_italy_serie_b,5-1,L
+SB010,2026-11-23 10:20,1xBet,185,1,2026-11-24 19:00,Vicenza v Carrarese,1X2 draw,Draw,3.04,0.32,0.316,-0.0394,soccer_italy_serie_b,0-1,L
+SB011,2026-11-23 10:20,1xBet,185,1,2026-11-24 19:00,Virtus Entella v Hellas Verona,1X2 draw,Draw,3.26,0.3,0.276,-0.1002,soccer_italy_serie_b,2-1,L
+EG004,2026-11-24 10:20,BetExplorer avg (1 books),192,1,2026-11-25 15:00,El Gaish v Modern Sport,1X2 draw,Draw,2.48,0.367,,,bx:jDnw7ye5,0-0,W
+EG005,2026-11-24 10:20,BetExplorer avg (1 books),192,1,2026-11-25 18:00,Enppi v Ceramica Cleopatra,1X2 draw,Draw,3.1,0.293,0.301,-0.0669,bx:Wjlg3gfU,1-0,L
+IZ005,2026-11-24 10:20,BetExplorer avg (1 books),203,1,2026-11-24 11:30,Fard v Pars Janoobi Jam,1X2 draw,Draw,2.9,0.309,,,bx:6NPO3gQh,1-3,L
+IZ006,2026-11-24 10:20,BetExplorer avg (1 books),203,1,2026-11-24 14:00,Shahin Bandar Ameri v Naft M.I.S,1X2 draw,Draw,3.35,0.266,,,bx:EmTW1Xf5,,
+SB012,2026-11-24 10:20,1xBet,185,1,2026-11-25 18:00,Cremonese v Avellino,1X2 draw,Draw,3.3,0.302,0.297,-0.0199,soccer_italy_serie_b,0-1,L
+SB013,2026-11-24 10:20,1xBet,185,1,2026-11-25 19:00,Pisa v Modena,1X2 draw,Draw,3.15,0.309,0.283,-0.1086,soccer_italy_serie_b,1-1,W
+SB014,2026-11-24 10:20,1xBet,185,1,2026-11-25 19:00,Padova v Sampdoria,1X2 draw,Draw,3.12,0.309,0.316,-0.0141,soccer_italy_serie_b,1-2,L
+TH005,2026-11-26 04:31,BetExplorer avg (1 books),184,1,2026-11-27 12:00,Uthai Thani v Sisaket United,1X2 draw,Draw,3.85,0.236,,,bx:pY2Fi8j2,,
+T016,2026-11-27 04:34,1xBet,1000,1,2026-11-27 20:00,Nottingham Forest v Chelsea,1X2 draw,Draw,3.67,0.288,,,soccer_epl,,
+T017,2026-11-27 04:34,1xBet,1000,1,2026-11-27 19:45,Venezia v Bologna,1X2 draw,Draw,3.52,0.297,,,soccer_italy_serie_a,,
+T018,2026-11-27 04:34,1xBet,1000,1,2026-11-28 14:30,SC Paderborn v FC Schalke 04,1X2 draw,Draw,3.7,0.277,,,soccer_germany_bundesliga,,
+WF001,2026-11-27 04:35,BetExplorer avg (2 books),200,1,2026-11-27 09:00,Cyprus W v Luxembourg W,1X2 away,Luxembourg W to win,2.24,0.398,,,bx:Cz13r6lg,,
+WF002,2026-11-27 04:35,BetExplorer avg (1 books),200,1,2026-11-27 19:00,Northern Ireland W v Greece W,1X2 home,Northern Ireland W to win,2.0,0.444,,,bx:ptRV6Uwq,,
+CC004,2026-11-27 04:36,1xBet,208,1,2026-11-28 15:00,Bodø/Glimt v KFUM,1X2 home,Bodø/Glimt to win,1.07,0.883,,,soccer_norway_eliteserien,,
+TH006,2026-11-27 04:36,BetExplorer avg (1 books),184,1,2026-11-28 11:00,Pattani v Chiangrai Utd,1X2 draw,Draw,3.25,0.28,,,bx:04qYiHpo,,
+TH007,2026-11-27 04:36,BetExplorer avg (1 books),184,1,2026-11-28 12:30,Lamphun Warrior v Chonburi,1X2 draw,Draw,3.3,0.276,,,bx:beZRDb74,,
+NG003,2026-11-27 04:36,BetExplorer avg (1 books),217,1,2026-11-27 17:00,Shooting v Rivers United,1X2 draw,Draw,3.3,0.275,,,bx:UNuNJj0d,,
+VN003,2026-11-27 04:37,BetExplorer avg (1 books),192,1,2026-11-27 11:00,Nam Dinh v Cong An Ha Noi,1X2 draw,Draw,3.5,0.26,,,bx:zy34cgOr,,
+RU007,2026-11-27 04:37,BetExplorer avg (1 books),189,1,2026-11-28 11:00,Rubin Kazan v Akron Togliatti,1X2 draw,Draw,3.35,0.272,,,bx:SlEDk2H6,,
+RU008,2026-11-27 04:37,BetExplorer avg (1 books),189,1,2026-11-28 13:30,CSKA Moscow v Zenit,1X2 draw,Draw,3.4,0.268,,,bx:tYF5iOnf,,
+RU009,2026-11-27 04:37,BetExplorer avg (1 books),189,1,2026-11-28 16:00,Baltika v Akhmat Grozny,1X2 draw,Draw,3.1,0.293,,,bx:AVYuy32D,,
+SB015,2026-11-27 04:37,1xBet,171,1,2026-11-28 14:00,Ascoli v Virtus Entella,1X2 draw,Draw,3.5,0.27,,,soccer_italy_serie_b,,
+SB016,2026-11-27 04:37,1xBet,171,1,2026-11-28 14:00,Carrarese v Juve Stabia,1X2 draw,Draw,3.24,0.301,,,soccer_italy_serie_b,,
+SB017,2026-11-27 04:37,1xBet,171,1,2026-11-28 14:00,Empoli v Hellas Verona,1X2 draw,Draw,3.74,0.254,,,soccer_italy_serie_b,,
+SB018,2026-11-27 04:37,1xBet,171,1,2026-11-28 16:15,Vicenza v Cesena FC,1X2 draw,Draw,3.28,0.286,,,soccer_italy_serie_b,,
+GR004,2026-11-27 04:37,1xBet,200,1,2026-11-28 15:00,Volos FC v Asteras Tripolis,1X2 draw,Draw,3.16,0.292,,,soccer_greece_super_league,,
+GR005,2026-11-27 04:37,1xBet,200,1,2026-11-28 15:00,Iraklis FC v Panetolikos Agrinio,1X2 draw,Draw,3.54,0.269,,,soccer_greece_super_league,,

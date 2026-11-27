@@ -18,8 +18,8 @@ from datetime import datetime, timedelta, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUD = os.path.join(ROOT, 'audit')
 VARIANT = os.environ.get('COUNCIL_VARIANT', '')          # 'old' = the rollback version (aios ca47296), run side by side (IMPROVEMENT_PREREG.md)
-LIVE = os.path.join(AUD, 'live_old' if VARIANT == 'old' else 'live')
-TAG = '_old' if VARIANT == 'old' else ''
+LIVE = os.path.join(AUD, {'old': 'live_old', 'own': 'own'}.get(VARIANT, 'live'))   # 'own' = the replica's own council (picks + its own Telegram bot)
+TAG = {'old': '_old', 'own': '_own'}.get(VARIANT, '')
 sys.path.insert(0, AUD)
 import chain as CH
 LEDGER, PRICES, RESULTS = (os.path.join(AUD, f) for f in (f'council{TAG}_ledger.jsonl', f'council{TAG}_prices.jsonl', f'council{TAG}_results.jsonl'))
@@ -89,7 +89,7 @@ def freeze(day, tonight=False):
         CO.sbsay = say
     mp = os.path.join(LIVE, 'paper', 'council_market.csv' if VARIANT != 'old' else 'council_bids.csv')
     n0 = sum(1 for _ in open(mp)) if os.path.exists(mp) else 0
-    CO.main(day, send=False, tonight=tonight)                 # never sends: the mirror's Telegram is locked as well
+    CO.main(day, send=(VARIANT == 'own'), tonight=tonight)    # only the replica sends, and only to its OWN bot (own_send.py); mirrors never send
     rows = list(csv.reader(open(mp)))[max(n0, 1):] if os.path.exists(mp) else []
     legs = got.get('legs', [])
     chosen = {(f"{z['home']} v {z['away']}", z['win']['name']): z for z in legs}
@@ -258,7 +258,7 @@ def report():
     for ver in sorted({e['version'] for e in E}):
         L.append(line(f'version {ver}', [e for e in E if e['version'] == ver and e['status'] != 'bid']))
     try:
-        if VARIANT == 'old':
+        if VARIANT in ('old', 'own'):
             raise ImportError
         import sporelo as SP
         L += ['', '## Every Nigerian bookmaker (Sporelo backup; LINESHOP_PREREG.md)', ''] + SP.report()

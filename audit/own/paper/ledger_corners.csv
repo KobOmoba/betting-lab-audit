@@ -1,0 +1,707 @@
+date,div,match,home,away,market,line,side,hit_rate,stake,odds,odds_source,ref_odds,result,pnl,acca_id
+2026-11-01,England L1,Sheffield Weds v Blackpool,Sheffield Weds,Blackpool,Match corners Over 7.5,7.5,match,0.9,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver7.5
+2026-11-01,Netherlands 1,Groningen v Sparta Rotterdam,Groningen,Sparta Rotterdam,Match corners Over 7.5,7.5,match,0.883,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver7.5
+2026-11-01,Scotland Prem,Falkirk v Celtic (Celtic),Falkirk,Celtic,Team corners Over 3.5,3.5,away,0.85,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver3.5
+2026-11-01,Spain 1,Santander v Real Madrid,Santander,Real Madrid,Match corners Over 7.5,7.5,match,0.833,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver7.5
+2026-11-01,Germany 1,Ein Frankfurt v Hamburg,Ein Frankfurt,Hamburg,Match corners Over 7.5,7.5,match,0.833,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver7.5
+2026-11-01,Netherlands 1,Groningen v Sparta Rotterdam,Groningen,Sparta Rotterdam,Match corners Over 8.5,8.5,match,0.833,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver8.5
+2026-11-01,Italy 1,Frosinone v Torino (Frosinone),Frosinone,Torino,Team corners Over 3.5,3.5,home,0.833,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver3.5
+2026-11-01,Germany 2,St Pauli v Nurnberg,St Pauli,Nurnberg,Match corners Over 7.5,7.5,match,0.833,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver7.5
+2026-11-01,Belgium 1,Cercle Brugge v Antwerp (Antwerp),Cercle Brugge,Antwerp,Team corners Over 3.5,3.5,away,0.817,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver3.5
+2026-11-01,Belgium 1,St Truiden v Oud-Heverlee Leuven (St Truiden),St Truiden,Oud-Heverlee Leuven,Team corners Over 3.5,3.5,home,0.817,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver3.5
+2026-11-01,Scotland Prem,Falkirk v Celtic,Falkirk,Celtic,Match corners Over 7.5,7.5,match,0.817,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver7.5
+2026-11-01,Belgium 1,St Truiden v Oud-Heverlee Leuven,St Truiden,Oud-Heverlee Leuven,Match corners Over 7.5,7.5,match,0.817,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver7.5
+2026-11-01,Belgium 1,Cercle Brugge v Antwerp,Cercle Brugge,Antwerp,Match corners Over 7.5,7.5,match,0.817,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver7.5
+2026-11-02,France 2,Reims v Sochaux (Reims),Reims,Sochaux,Team corners Over 3.5,3.5,home,0.817,1000,,,,L,-1000.0,2026-11-01-corners-TeamcornersOver3.5
+2026-11-01,Germany 2,Hannover v Dresden,Hannover,Dresden,Match corners Over 7.5,7.5,match,0.817,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver7.5
+2026-11-01,Belgium 1,Charleroi v RAAL La Louviere,Charleroi,RAAL La Louviere,Match corners Over 7.5,7.5,match,0.8,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver7.5
+2026-11-01,Netherlands 1,Groningen v Sparta Rotterdam (Groningen),Groningen,Sparta Rotterdam,Team corners Over 3.5,3.5,home,0.8,1000,,,,L,-1000.0,2026-11-01-corners-TeamcornersOver3.5
+2026-11-01,Spain 2,Eldense v Granada (Eldense),Eldense,Granada,Team corners Over 3.5,3.5,home,0.788,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver3.5
+2026-11-01,Spain 1,Santander v Real Madrid (Real Madrid),Santander,Real Madrid,Team corners Over 3.5,3.5,away,0.783,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver3.5
+2026-11-01,Netherlands 1,Excelsior v Twente (Twente),Excelsior,Twente,Team corners Over 3.5,3.5,away,0.783,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver3.5
+2026-11-01,Belgium 1,Charleroi v RAAL La Louviere (RAAL La Louviere),Charleroi,RAAL La Louviere,Team corners Over 3.5,3.5,away,0.767,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver3.5
+2026-11-01,Netherlands 1,Telstar v Utrecht,Telstar,Utrecht,Match corners Over 8.5,8.5,match,0.75,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver8.5
+2026-11-01,Scotland Prem,Falkirk v Celtic,Falkirk,Celtic,Match corners Over 8.5,8.5,match,0.75,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver8.5
+2026-11-01,Netherlands 1,Groningen v Sparta Rotterdam (Groningen),Groningen,Sparta Rotterdam,Team corners Over 4.5,4.5,home,0.733,1000,,,,L,-1000.0,2026-11-01-corners-TeamcornersOver4.5
+2026-11-01,Belgium 1,Cercle Brugge v Antwerp,Cercle Brugge,Antwerp,Match corners Over 8.5,8.5,match,0.733,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver8.5
+2026-11-01,Germany 1,Ein Frankfurt v Hamburg,Ein Frankfurt,Hamburg,Match corners Over 8.5,8.5,match,0.717,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver8.5
+2026-11-01,Belgium 1,Charleroi v RAAL La Louviere,Charleroi,RAAL La Louviere,Match corners Over 8.5,8.5,match,0.717,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver8.5
+2026-11-01,Belgium 1,St Truiden v Oud-Heverlee Leuven,St Truiden,Oud-Heverlee Leuven,Match corners Over 8.5,8.5,match,0.717,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver8.5
+2026-11-01,France 1,Strasbourg v Auxerre,Strasbourg,Auxerre,Match corners Over 8.5,8.5,match,0.717,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver8.5
+2026-11-01,England L1,Sheffield Weds v Blackpool,Sheffield Weds,Blackpool,Match corners Over 8.5,8.5,match,0.717,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver8.5
+2026-11-01,Germany 2,Hannover v Dresden,Hannover,Dresden,Match corners Over 8.5,8.5,match,0.717,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver8.5
+2026-11-01,Italy 1,Frosinone v Torino (Frosinone),Frosinone,Torino,Team corners Over 4.5,4.5,home,0.683,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver4.5
+2026-11-01,Belgium 1,St Truiden v Oud-Heverlee Leuven (St Truiden),St Truiden,Oud-Heverlee Leuven,Team corners Over 4.5,4.5,home,0.683,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver4.5
+2026-11-01,Belgium 1,St Truiden v Oud-Heverlee Leuven,St Truiden,Oud-Heverlee Leuven,Match corners Over 9.5,9.5,match,0.683,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver9.5
+2026-11-01,Belgium 1,Cercle Brugge v Antwerp,Cercle Brugge,Antwerp,Match corners Over 9.5,9.5,match,0.667,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver9.5
+2026-11-01,Scotland Prem,Falkirk v Celtic (Celtic),Falkirk,Celtic,Team corners Over 4.5,4.5,away,0.667,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver4.5
+2026-11-01,Spain 1,Santander v Real Madrid (Real Madrid),Santander,Real Madrid,Team corners Over 4.5,4.5,away,0.667,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver4.5
+2026-11-01,Netherlands 1,Excelsior v Twente (Twente),Excelsior,Twente,Team corners Over 4.5,4.5,away,0.667,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver4.5
+2026-11-01,Germany 1,Ein Frankfurt v Hamburg (Ein Frankfurt),Ein Frankfurt,Hamburg,Team corners Over 4.5,4.5,home,0.65,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver4.5
+2026-11-01,Spain 1,Santander v Real Madrid,Santander,Real Madrid,Match corners Over 9.5,9.5,match,0.65,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver9.5
+2026-11-02,France 2,Reims v Sochaux (Reims),Reims,Sochaux,Team corners Over 4.5,4.5,home,0.65,1000,,,,L,-1000.0,2026-11-01-corners-TeamcornersOver4.5
+2026-11-01,Turkey 1,Kasimpasa v Besiktas (Besiktas),Kasimpasa,Besiktas,Team corners Over 4.5,4.5,away,0.633,1000,,,,L,-1000.0,2026-11-01-corners-TeamcornersOver4.5
+2026-11-01,Netherlands 1,Groningen v Sparta Rotterdam,Groningen,Sparta Rotterdam,Match corners Over 9.5,9.5,match,0.633,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver9.5
+2026-11-01,Belgium 1,Charleroi v RAAL La Louviere,Charleroi,RAAL La Louviere,Match corners Over 9.5,9.5,match,0.633,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver9.5
+2026-11-01,Netherlands 1,Telstar v Utrecht (Utrecht),Telstar,Utrecht,Team corners Over 4.5,4.5,away,0.633,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver4.5
+2026-11-01,Scotland Prem,Falkirk v Celtic,Falkirk,Celtic,Match corners Over 9.5,9.5,match,0.633,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver9.5
+2026-11-01,England L1,Sheffield Weds v Blackpool,Sheffield Weds,Blackpool,Match corners Over 9.5,9.5,match,0.617,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver9.5
+2026-11-01,Belgium 1,St Truiden v Oud-Heverlee Leuven,St Truiden,Oud-Heverlee Leuven,Match corners Over 10.5,10.5,match,0.583,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver10.5
+2026-11-01,Scotland Prem,Falkirk v Celtic (Celtic),Falkirk,Celtic,Team corners Over 5.5,5.5,away,0.583,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver5.5
+2026-11-01,Scotland Prem,Falkirk v Celtic,Falkirk,Celtic,Match corners Over 10.5,10.5,match,0.583,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver10.5
+2026-11-01,Netherlands 1,Telstar v Utrecht,Telstar,Utrecht,Match corners Over 9.5,9.5,match,0.583,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver9.5
+2026-11-01,Portugal 1,Arouca v Nacional,Arouca,Nacional,Match corners Over 9.5,9.5,match,0.567,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver9.5
+2026-11-01,Germany 2,Greuther Furth v Holstein Kiel,Greuther Furth,Holstein Kiel,Match corners Over 9.5,9.5,match,0.567,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver9.5
+2026-11-01,Netherlands 1,Groningen v Sparta Rotterdam (Groningen),Groningen,Sparta Rotterdam,Team corners Over 5.5,5.5,home,0.55,1000,,,,L,-1000.0,2026-11-01-corners-TeamcornersOver5.5
+2026-11-01,Spain 1,Santander v Real Madrid (Real Madrid),Santander,Real Madrid,Team corners Over 5.5,5.5,away,0.533,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver5.5
+2026-11-01,Netherlands 1,Groningen v Sparta Rotterdam,Groningen,Sparta Rotterdam,Match corners Over 10.5,10.5,match,0.533,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver10.5
+2026-11-01,Belgium 1,Cercle Brugge v Antwerp,Cercle Brugge,Antwerp,Match corners Over 10.5,10.5,match,0.517,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver10.5
+2026-11-01,Spain 1,Santander v Real Madrid,Santander,Real Madrid,Match corners Over 10.5,10.5,match,0.517,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver10.5
+2026-11-01,England L1,Sheffield Weds v Blackpool,Sheffield Weds,Blackpool,Match corners Over 10.5,10.5,match,0.5,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver10.5
+2026-11-01,Belgium 1,St Truiden v Oud-Heverlee Leuven (St Truiden),St Truiden,Oud-Heverlee Leuven,Team corners Over 5.5,5.5,home,0.5,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver5.5
+2026-11-01,Belgium 1,Charleroi v RAAL La Louviere,Charleroi,RAAL La Louviere,Match corners Over 10.5,10.5,match,0.5,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver10.5
+2026-11-02,England PL,Newcastle v Everton (Newcastle),Newcastle,Everton,Team corners Over 5.5,5.5,home,0.5,1000,,,,L,-1000.0,2026-11-01-corners-TeamcornersOver5.5
+2026-11-01,Italy 1,Frosinone v Torino (Frosinone),Frosinone,Torino,Team corners Over 5.5,5.5,home,0.5,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver5.5
+2026-11-01,Netherlands 1,Excelsior v Twente (Twente),Excelsior,Twente,Team corners Over 5.5,5.5,away,0.5,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver5.5
+2026-11-01,Netherlands 1,Telstar v Utrecht (Utrecht),Telstar,Utrecht,Team corners Over 5.5,5.5,away,0.5,1000,,unknown,,W,,2026-11-01-corners-TeamcornersOver5.5
+2026-11-01,Germany 2,Hannover v Dresden,Hannover,Dresden,Match corners Over 10.5,10.5,match,0.5,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver10.5
+2026-11-01,Netherlands 1,Telstar v Utrecht,Telstar,Utrecht,Match corners Over 10.5,10.5,match,0.5,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver10.5
+2026-11-02,France 2,Reims v Sochaux (Reims),Reims,Sochaux,Team corners Over 5.5,5.5,home,0.5,1000,,,,L,-1000.0,2026-11-01-corners-TeamcornersOver5.5
+2026-11-01,Spain 2,Burgos v Castellon (Castellon),Burgos,Castellon,Team corners Over 5.5,5.5,away,0.5,1000,,,,L,-1000.0,2026-11-01-corners-TeamcornersOver5.5
+2026-11-01,Italy 2,Verona v Carrarese,Verona,Carrarese,Match corners Over 10.5,10.5,match,0.467,1000,,unknown,,W,,2026-11-01-corners-MatchcornersOver10.5
+2026-11-01,ACCA,ACCA 10 legs,,,Match corners Over 10.5,,,0.001,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver10.5
+2026-11-01,ACCA,ACCA 10 legs,,,Match corners Over 7.5,,,0.164,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver7.5
+2026-11-01,ACCA,ACCA 10 legs,,,Match corners Over 8.5,,,0.047,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver8.5
+2026-11-01,ACCA,ACCA 10 legs,,,Match corners Over 9.5,,,0.009,1000,,,,L,-1000.0,2026-11-01-corners-MatchcornersOver9.5
+2026-11-01,ACCA,ACCA 10 legs,,,Team corners Over 3.5,,,0.114,1000,,,,L,-1000.0,2026-11-01-corners-TeamcornersOver3.5
+2026-11-01,ACCA,ACCA 10 legs,,,Team corners Over 4.5,,,0.017,1000,,,,L,-1000.0,2026-11-01-corners-TeamcornersOver4.5
+2026-11-01,ACCA,ACCA 10 legs,,,Team corners Over 5.5,,,0.001,1000,,,,L,-1000.0,2026-11-01-corners-TeamcornersOver5.5
+2026-11-04,England Champ,Cardiff v West Ham (Cardiff),Cardiff,West Ham,Team corners Over 3.5,3.5,home,0.817,1000,,unknown,,W,,2026-11-04-corners-TeamcornersOver3.5
+2026-11-04,England Champ,Wrexham v Middlesbrough,Wrexham,Middlesbrough,Match corners Over 7.5,7.5,match,0.817,1000,,,,L,-1000.0,2026-11-04-corners-MatchcornersOver7.5
+2026-11-04,England Champ,Cardiff v West Ham,Cardiff,West Ham,Match corners Over 7.5,7.5,match,0.8,1000,,unknown,,W,,2026-11-04-corners-MatchcornersOver7.5
+2026-11-04,England Champ,Bristol City v Wolves,Bristol City,Wolves,Match corners Over 7.5,7.5,match,0.783,1000,,,,L,-1000.0,2026-11-04-corners-MatchcornersOver7.5
+2026-11-04,England Champ,Wrexham v Middlesbrough,Wrexham,Middlesbrough,Match corners Over 8.5,8.5,match,0.717,1000,,,,L,-1000.0,2026-11-04-corners-MatchcornersOver8.5
+2026-11-04,England Champ,Cardiff v West Ham,Cardiff,West Ham,Match corners Over 8.5,8.5,match,0.717,1000,,unknown,,W,,2026-11-04-corners-MatchcornersOver8.5
+2026-11-04,England Champ,Bristol City v Wolves (Wolves),Bristol City,Wolves,Team corners Over 3.5,3.5,away,0.7,1000,,unknown,,W,,2026-11-04-corners-TeamcornersOver3.5
+2026-11-04,England Champ,Bristol City v Wolves,Bristol City,Wolves,Match corners Over 8.5,8.5,match,0.683,1000,,,,L,-1000.0,2026-11-04-corners-MatchcornersOver8.5
+2026-11-04,England Champ,Cardiff v West Ham (Cardiff),Cardiff,West Ham,Team corners Over 4.5,4.5,home,0.683,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver4.5
+2026-11-04,England Champ,Cardiff v West Ham,Cardiff,West Ham,Match corners Over 9.5,9.5,match,0.667,1000,,unknown,,W,,2026-11-04-corners-MatchcornersOver9.5
+2026-11-04,England Champ,Wrexham v Middlesbrough (Middlesbrough),Wrexham,Middlesbrough,Team corners Over 3.5,3.5,away,0.667,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver3.5
+2026-11-04,England Champ,Bristol City v Wolves (Bristol City),Bristol City,Wolves,Team corners Over 3.5,3.5,home,0.65,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver3.5
+2026-11-04,England Champ,Bristol City v Wolves (Wolves),Bristol City,Wolves,Team corners Over 4.5,4.5,away,0.617,1000,,unknown,,W,,2026-11-04-corners-TeamcornersOver4.5
+2026-11-04,England Champ,Cardiff v West Ham (West Ham),Cardiff,West Ham,Team corners Over 3.5,3.5,away,0.617,1000,,unknown,,W,,2026-11-04-corners-TeamcornersOver3.5
+2026-11-04,England Champ,Wrexham v Middlesbrough (Wrexham),Wrexham,Middlesbrough,Team corners Over 3.5,3.5,home,0.617,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver3.5
+2026-11-04,England Champ,Cardiff v West Ham (Cardiff),Cardiff,West Ham,Team corners Over 5.5,5.5,home,0.6,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver5.5
+2026-11-04,England Champ,Cardiff v West Ham,Cardiff,West Ham,Match corners Over 10.5,10.5,match,0.567,1000,,,,L,-1000.0,2026-11-04-corners-MatchcornersOver10.5
+2026-11-04,England Champ,Bristol City v Wolves,Bristol City,Wolves,Match corners Over 9.5,9.5,match,0.567,1000,,,,L,-1000.0,2026-11-04-corners-MatchcornersOver9.5
+2026-11-04,England Champ,Wrexham v Middlesbrough (Middlesbrough),Wrexham,Middlesbrough,Team corners Over 4.5,4.5,away,0.533,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver4.5
+2026-11-04,England Champ,Wrexham v Middlesbrough,Wrexham,Middlesbrough,Match corners Over 9.5,9.5,match,0.533,1000,,,,L,-1000.0,2026-11-04-corners-MatchcornersOver9.5
+2026-11-04,England Champ,Cardiff v West Ham (West Ham),Cardiff,West Ham,Team corners Over 4.5,4.5,away,0.533,1000,,unknown,,W,,2026-11-04-corners-TeamcornersOver4.5
+2026-11-04,England Champ,Bristol City v Wolves (Bristol City),Bristol City,Wolves,Team corners Over 4.5,4.5,home,0.517,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver4.5
+2026-11-04,England Champ,Wrexham v Middlesbrough (Wrexham),Wrexham,Middlesbrough,Team corners Over 4.5,4.5,home,0.517,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver4.5
+2026-11-04,England Champ,Wrexham v Middlesbrough (Middlesbrough),Wrexham,Middlesbrough,Team corners Over 5.5,5.5,away,0.467,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver5.5
+2026-11-04,England Champ,Wrexham v Middlesbrough,Wrexham,Middlesbrough,Match corners Over 10.5,10.5,match,0.417,1000,,,,L,-1000.0,2026-11-04-corners-MatchcornersOver10.5
+2026-11-04,England Champ,Bristol City v Wolves (Wolves),Bristol City,Wolves,Team corners Over 5.5,5.5,away,0.4,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver5.5
+2026-11-04,England Champ,Bristol City v Wolves,Bristol City,Wolves,Match corners Over 10.5,10.5,match,0.383,1000,,,,L,-1000.0,2026-11-04-corners-MatchcornersOver10.5
+2026-11-04,England Champ,Cardiff v West Ham (West Ham),Cardiff,West Ham,Team corners Over 5.5,5.5,away,0.35,1000,,unknown,,W,,2026-11-04-corners-TeamcornersOver5.5
+2026-11-04,England Champ,Bristol City v Wolves (Bristol City),Bristol City,Wolves,Team corners Over 5.5,5.5,home,0.317,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver5.5
+2026-11-04,England Champ,Wrexham v Middlesbrough (Wrexham),Wrexham,Middlesbrough,Team corners Over 5.5,5.5,home,0.3,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver5.5
+2026-11-04,ACCA,ACCA 3 legs,,,Match corners Over 10.5,,,0.091,1000,,,,L,-1000.0,2026-11-04-corners-MatchcornersOver10.5
+2026-11-04,ACCA,ACCA 3 legs,,,Match corners Over 7.5,,,0.512,1000,,,,L,-1000.0,2026-11-04-corners-MatchcornersOver7.5
+2026-11-04,ACCA,ACCA 3 legs,,,Match corners Over 8.5,,,0.351,1000,,,,L,-1000.0,2026-11-04-corners-MatchcornersOver8.5
+2026-11-04,ACCA,ACCA 3 legs,,,Match corners Over 9.5,,,0.202,1000,,,,L,-1000.0,2026-11-04-corners-MatchcornersOver9.5
+2026-11-04,ACCA,ACCA 6 legs,,,Team corners Over 3.5,,,0.094,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver3.5
+2026-11-04,ACCA,ACCA 6 legs,,,Team corners Over 4.5,,,0.032,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver4.5
+2026-11-04,ACCA,ACCA 6 legs,,,Team corners Over 5.5,,,0.004,1000,,,,L,-1000.0,2026-11-04-corners-TeamcornersOver5.5
+2026-11-07,Belgium 1,Antwerp v Lommel SK (Antwerp),Antwerp,Lommel SK,Team corners Over 3.5,3.5,home,0.883,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver3.5
+2026-11-07,Germany 2,Nurnberg v Darmstadt,Nurnberg,Darmstadt,Match corners Over 7.5,7.5,match,0.883,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver7.5
+2026-11-07,Scotland Prem,St Mirren v Rangers,St Mirren,Rangers,Match corners Over 7.5,7.5,match,0.883,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver7.5
+2026-11-07,Germany 2,Hertha v Wolfsburg,Hertha,Wolfsburg,Match corners Over 7.5,7.5,match,0.883,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver7.5
+2026-11-08,Netherlands 1,Cambuur v PSV Eindhoven (PSV Eindhoven),Cambuur,PSV Eindhoven,Team corners Over 3.5,3.5,away,0.876,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver3.5
+2026-11-07,Belgium 1,Antwerp v Lommel SK,Antwerp,Lommel SK,Match corners Over 7.5,7.5,match,0.867,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver7.5
+2026-11-07,Scotland Prem,Aberdeen v Hibernian,Aberdeen,Hibernian,Match corners Over 7.5,7.5,match,0.867,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver7.5
+2026-11-08,Netherlands 1,Cambuur v PSV Eindhoven,Cambuur,PSV Eindhoven,Match corners Over 7.5,7.5,match,0.859,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver7.5
+2026-11-07,England Champ,West Brom v Millwall,West Brom,Millwall,Match corners Over 7.5,7.5,match,0.85,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver7.5
+2026-11-08,Scotland Prem,Hearts v Falkirk,Hearts,Falkirk,Match corners Over 7.5,7.5,match,0.85,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver7.5
+2026-11-08,Italy 2,Vicenza v Cremonese (Vicenza),Vicenza,Cremonese,Team corners Over 3.5,3.5,home,0.85,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver3.5
+2026-11-07,England Champ,Preston v Southampton,Preston,Southampton,Match corners Over 7.5,7.5,match,0.833,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver7.5
+2026-11-08,Netherlands 1,AZ Alkmaar v Groningen,AZ Alkmaar,Groningen,Match corners Over 7.5,7.5,match,0.833,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver7.5
+2026-11-08,Portugal 1,Estrela v Benfica (Benfica),Estrela,Benfica,Team corners Over 3.5,3.5,away,0.833,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver3.5
+2026-11-08,Scotland Prem,Hearts v Falkirk (Hearts),Hearts,Falkirk,Team corners Over 3.5,3.5,home,0.833,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver3.5
+2026-11-07,Scotland Prem,St Mirren v Rangers (Rangers),St Mirren,Rangers,Team corners Over 3.5,3.5,away,0.833,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver3.5
+2026-11-08,Spain 2,Las Palmas v Eldense (Eldense),Las Palmas,Eldense,Team corners Over 3.5,3.5,away,0.825,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver3.5
+2026-11-08,Netherlands 1,AZ Alkmaar v Groningen,AZ Alkmaar,Groningen,Match corners Over 8.5,8.5,match,0.817,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver8.5
+2026-11-07,Germany 1,Mainz v Bayern Munich (Bayern Munich),Mainz,Bayern Munich,Team corners Over 3.5,3.5,away,0.817,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver3.5
+2026-11-07,England Champ,Preston v Southampton (Southampton),Preston,Southampton,Team corners Over 3.5,3.5,away,0.817,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver3.5
+2026-11-07,Germany 2,Nurnberg v Darmstadt (Nurnberg),Nurnberg,Darmstadt,Team corners Over 3.5,3.5,home,0.817,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver3.5
+2026-11-08,Netherlands 1,Cambuur v PSV Eindhoven,Cambuur,PSV Eindhoven,Match corners Over 8.5,8.5,match,0.809,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver8.5
+2026-11-07,Belgium 1,Westerlo v Charleroi,Westerlo,Charleroi,Match corners Over 8.5,8.5,match,0.767,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver8.5
+2026-11-07,England PL,Fulham v Newcastle,Fulham,Newcastle,Match corners Over 8.5,8.5,match,0.767,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver8.5
+2026-11-07,Scotland Prem,Aberdeen v Hibernian,Aberdeen,Hibernian,Match corners Over 8.5,8.5,match,0.767,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver8.5
+2026-11-07,Scotland Prem,St Mirren v Rangers (Rangers),St Mirren,Rangers,Team corners Over 4.5,4.5,away,0.767,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver4.5
+2026-11-08,Netherlands 1,Cambuur v PSV Eindhoven (PSV Eindhoven),Cambuur,PSV Eindhoven,Team corners Over 4.5,4.5,away,0.764,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver4.5
+2026-11-07,Germany 2,Osnabruck v Kaiserslautern,Osnabruck,Kaiserslautern,Match corners Over 8.5,8.5,match,0.75,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver8.5
+2026-11-07,Scotland Prem,St Mirren v Rangers,St Mirren,Rangers,Match corners Over 8.5,8.5,match,0.75,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver8.5
+2026-11-07,Scotland Prem,St Johnstone v Dundee,St Johnstone,Dundee,Match corners Over 8.5,8.5,match,0.75,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver8.5
+2026-11-07,England Champ,Preston v Southampton (Southampton),Preston,Southampton,Team corners Over 4.5,4.5,away,0.733,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver4.5
+2026-11-07,Germany 2,Hertha v Wolfsburg,Hertha,Wolfsburg,Match corners Over 8.5,8.5,match,0.733,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver8.5
+2026-11-07,England Champ,Portsmouth v Stoke,Portsmouth,Stoke,Match corners Over 8.5,8.5,match,0.717,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver8.5
+2026-11-08,Portugal 1,Estrela v Benfica (Benfica),Estrela,Benfica,Team corners Over 4.5,4.5,away,0.717,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver4.5
+2026-11-07,Belgium 1,Antwerp v Lommel SK (Antwerp),Antwerp,Lommel SK,Team corners Over 4.5,4.5,home,0.717,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver4.5
+2026-11-08,Netherlands 1,Heerenveen v Feyenoord (Feyenoord),Heerenveen,Feyenoord,Team corners Over 4.5,4.5,away,0.717,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver4.5
+2026-11-07,Germany 2,Nurnberg v Darmstadt (Nurnberg),Nurnberg,Darmstadt,Team corners Over 4.5,4.5,home,0.7,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver4.5
+2026-11-07,Belgium 1,Westerlo v Charleroi (Charleroi),Westerlo,Charleroi,Team corners Over 4.5,4.5,away,0.7,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver4.5
+2026-11-07,England Champ,Bristol City v Norwich (Norwich),Bristol City,Norwich,Team corners Over 4.5,4.5,away,0.7,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver4.5
+2026-11-07,Italy 1,Cagliari v Frosinone (Frosinone),Cagliari,Frosinone,Team corners Over 4.5,4.5,away,0.683,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver4.5
+2026-11-07,Scotland Prem,St Mirren v Rangers (Rangers),St Mirren,Rangers,Team corners Over 5.5,5.5,away,0.683,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver5.5
+2026-11-07,Germany 2,Osnabruck v Kaiserslautern,Osnabruck,Kaiserslautern,Match corners Over 9.5,9.5,match,0.683,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver9.5
+2026-11-07,Scotland Prem,St Mirren v Rangers,St Mirren,Rangers,Match corners Over 9.5,9.5,match,0.667,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver9.5
+2026-11-08,Scotland Prem,Celtic v Kilmarnock (Celtic),Celtic,Kilmarnock,Team corners Over 5.5,5.5,home,0.65,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver5.5
+2026-11-07,Scotland Prem,Aberdeen v Hibernian,Aberdeen,Hibernian,Match corners Over 9.5,9.5,match,0.65,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver9.5
+2026-11-07,Germany 2,Hertha v Wolfsburg,Hertha,Wolfsburg,Match corners Over 9.5,9.5,match,0.65,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver9.5
+2026-11-07,England Champ,Cardiff v Burnley (Cardiff),Cardiff,Burnley,Team corners Over 5.5,5.5,home,0.65,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver5.5
+2026-11-07,Italy 2,Benevento v Avellino,Benevento,Avellino,Match corners Over 9.5,9.5,match,0.65,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver9.5
+2026-11-07,Belgium 1,RAAL La Louviere v Cercle Brugge,RAAL La Louviere,Cercle Brugge,Match corners Over 9.5,9.5,match,0.633,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver9.5
+2026-11-08,Scotland Prem,Celtic v Kilmarnock,Celtic,Kilmarnock,Match corners Over 9.5,9.5,match,0.633,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver9.5
+2026-11-07,Scotland Prem,St Johnstone v Dundee,St Johnstone,Dundee,Match corners Over 9.5,9.5,match,0.633,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver9.5
+2026-11-08,England PL,Brighton v Brentford,Brighton,Brentford,Match corners Over 9.5,9.5,match,0.617,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver9.5
+2026-11-07,England PL,Fulham v Newcastle,Fulham,Newcastle,Match corners Over 9.5,9.5,match,0.617,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver9.5
+2026-11-08,Turkey 1,Corum v Fenerbahce (Fenerbahce),Corum,Fenerbahce,Team corners Over 5.5,5.5,away,0.617,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver5.5
+2026-11-08,Netherlands 1,Heerenveen v Feyenoord (Feyenoord),Heerenveen,Feyenoord,Team corners Over 5.5,5.5,away,0.617,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver5.5
+2026-11-08,Netherlands 1,Cambuur v PSV Eindhoven (PSV Eindhoven),Cambuur,PSV Eindhoven,Team corners Over 5.5,5.5,away,0.606,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver5.5
+2026-11-08,Portugal 1,Estrela v Benfica (Benfica),Estrela,Benfica,Team corners Over 5.5,5.5,away,0.6,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver5.5
+2026-11-07,Scotland Prem,St Mirren v Rangers,St Mirren,Rangers,Match corners Over 10.5,10.5,match,0.6,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver10.5
+2026-11-08,Scotland Prem,Celtic v Kilmarnock,Celtic,Kilmarnock,Match corners Over 10.5,10.5,match,0.567,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver10.5
+2026-11-07,Germany 2,Hertha v Wolfsburg,Hertha,Wolfsburg,Match corners Over 10.5,10.5,match,0.567,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver10.5
+2026-11-07,Germany 1,Mainz v Bayern Munich (Bayern Munich),Mainz,Bayern Munich,Team corners Over 5.5,5.5,away,0.567,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver5.5
+2026-11-07,Netherlands 1,For Sittard v Telstar,For Sittard,Telstar,Match corners Over 10.5,10.5,match,0.55,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver10.5
+2026-11-07,Belgium 1,Westerlo v Charleroi (Charleroi),Westerlo,Charleroi,Team corners Over 5.5,5.5,away,0.55,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver5.5
+2026-11-07,Scotland Prem,Aberdeen v Hibernian,Aberdeen,Hibernian,Match corners Over 10.5,10.5,match,0.55,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver10.5
+2026-11-07,Belgium 1,Antwerp v Lommel SK (Antwerp),Antwerp,Lommel SK,Team corners Over 5.5,5.5,home,0.55,1000,,unknown,,W,,2026-11-07-corners-TeamcornersOver5.5
+2026-11-07,Belgium 1,RAAL La Louviere v Cercle Brugge,RAAL La Louviere,Cercle Brugge,Match corners Over 10.5,10.5,match,0.533,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver10.5
+2026-11-07,England Champ,West Brom v Millwall,West Brom,Millwall,Match corners Over 10.5,10.5,match,0.533,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver10.5
+2026-11-07,Scotland Prem,St Johnstone v Dundee,St Johnstone,Dundee,Match corners Over 10.5,10.5,match,0.517,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver10.5
+2026-11-07,Germany 2,Osnabruck v Kaiserslautern,Osnabruck,Kaiserslautern,Match corners Over 10.5,10.5,match,0.517,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver10.5
+2026-11-07,England Champ,Watford v Middlesbrough,Watford,Middlesbrough,Match corners Over 10.5,10.5,match,0.517,1000,,unknown,,W,,2026-11-07-corners-MatchcornersOver10.5
+2026-11-07,ACCA,ACCA 10 legs,,,Match corners Over 10.5,,,0.002,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver10.5
+2026-11-07,ACCA,ACCA 10 legs,,,Match corners Over 7.5,,,0.223,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver7.5
+2026-11-07,ACCA,ACCA 10 legs,,,Match corners Over 8.5,,,0.066,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver8.5
+2026-11-07,ACCA,ACCA 10 legs,,,Match corners Over 9.5,,,0.012,1000,,,,L,-1000.0,2026-11-07-corners-MatchcornersOver9.5
+2026-11-07,ACCA,ACCA 10 legs,,,Team corners Over 3.5,,,0.171,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver3.5
+2026-11-07,ACCA,ACCA 10 legs,,,Team corners Over 4.5,,,0.037,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver4.5
+2026-11-07,ACCA,ACCA 10 legs,,,Team corners Over 5.5,,,0.007,1000,,,,L,-1000.0,2026-11-07-corners-TeamcornersOver5.5
+2026-11-14,England L1,AFC Wimbledon v Blackpool,AFC Wimbledon,Blackpool,Match corners Over 7.5,7.5,match,0.917,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver7.5
+2026-11-14,England Natl,Carlisle v Boston Utd,Carlisle,Boston Utd,Match corners Over 7.5,7.5,match,0.906,1000,,,,L,-1000.0,2026-11-14-corners-MatchcornersOver7.5
+2026-11-14,England L2,Swindon v Grimsby,Swindon,Grimsby,Match corners Over 7.5,7.5,match,0.9,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver7.5
+2026-11-14,England L1,Sheffield Weds v Plymouth,Sheffield Weds,Plymouth,Match corners Over 7.5,7.5,match,0.883,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver7.5
+2026-11-14,England Natl,Carlisle v Boston Utd (Carlisle),Carlisle,Boston Utd,Team corners Over 3.5,3.5,home,0.875,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver3.5
+2026-11-14,England Natl,Scunthorpe v Worthing (Scunthorpe),Scunthorpe,Worthing,Team corners Over 3.5,3.5,home,0.869,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver3.5
+2026-11-14,England L1,AFC Wimbledon v Blackpool (AFC Wimbledon),AFC Wimbledon,Blackpool,Team corners Over 3.5,3.5,home,0.85,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver3.5
+2026-11-14,England L2,Swindon v Grimsby,Swindon,Grimsby,Match corners Over 8.5,8.5,match,0.817,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver8.5
+2026-11-14,England L2,Colchester v Gillingham,Colchester,Gillingham,Match corners Over 7.5,7.5,match,0.817,1000,,,,L,-1000.0,2026-11-14-corners-MatchcornersOver7.5
+2026-11-14,England L2,Swindon v Grimsby (Grimsby),Swindon,Grimsby,Team corners Over 3.5,3.5,away,0.817,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver3.5
+2026-11-14,England Natl,Carlisle v Boston Utd,Carlisle,Boston Utd,Match corners Over 8.5,8.5,match,0.812,1000,,,,L,-1000.0,2026-11-14-corners-MatchcornersOver8.5
+2026-11-14,England Natl,Southend v Aldershot (Southend),Southend,Aldershot,Team corners Over 3.5,3.5,home,0.812,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver3.5
+2026-11-14,England Natl,Scunthorpe v Worthing,Scunthorpe,Worthing,Match corners Over 7.5,7.5,match,0.806,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver7.5
+2026-11-14,England L2,Port Vale v Accrington,Port Vale,Accrington,Match corners Over 7.5,7.5,match,0.8,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver7.5
+2026-11-14,Spain 2,Mallorca v Cordoba (Cordoba),Mallorca,Cordoba,Team corners Over 3.5,3.5,away,0.8,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver3.5
+2026-11-14,England L1,Wigan v Barnsley,Wigan,Barnsley,Match corners Over 7.5,7.5,match,0.8,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver7.5
+2026-11-14,England L2,Fleetwood Town v Tranmere (Fleetwood Town),Fleetwood Town,Tranmere,Team corners Over 3.5,3.5,home,0.8,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver3.5
+2026-11-14,Spain 2,Mallorca v Cordoba,Mallorca,Cordoba,Match corners Over 7.5,7.5,match,0.8,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver7.5
+2026-11-14,Scotland Champ,Stenhousemuir v Queens Park,Stenhousemuir,Queens Park,Match corners Over 7.5,7.5,match,0.795,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver7.5
+2026-11-14,England L2,Rochdale v York (York),Rochdale,York,Team corners Over 3.5,3.5,away,0.786,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver3.5
+2026-11-14,England L1,AFC Wimbledon v Blackpool,AFC Wimbledon,Blackpool,Match corners Over 8.5,8.5,match,0.783,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver8.5
+2026-11-14,England L1,Sheffield Weds v Plymouth (Plymouth),Sheffield Weds,Plymouth,Team corners Over 3.5,3.5,away,0.783,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver3.5
+2026-11-14,England Natl,Yeovil v Boreham Wood (Boreham Wood),Yeovil,Boreham Wood,Team corners Over 3.5,3.5,away,0.781,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver3.5
+2026-11-14,England Natl,Carlisle v Boston Utd (Carlisle),Carlisle,Boston Utd,Team corners Over 4.5,4.5,home,0.781,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver4.5
+2026-11-14,England Natl,Southend v Aldershot,Southend,Aldershot,Match corners Over 8.5,8.5,match,0.75,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver8.5
+2026-11-14,England Natl,Hornchurch v Tamworth,Hornchurch,Tamworth,Match corners Over 8.5,8.5,match,0.742,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver8.5
+2026-11-14,England L2,Swindon v Grimsby,Swindon,Grimsby,Match corners Over 9.5,9.5,match,0.733,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver9.5
+2026-11-14,England L1,Sheffield Weds v Plymouth,Sheffield Weds,Plymouth,Match corners Over 8.5,8.5,match,0.733,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver8.5
+2026-11-14,England L1,AFC Wimbledon v Blackpool (AFC Wimbledon),AFC Wimbledon,Blackpool,Team corners Over 4.5,4.5,home,0.733,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver4.5
+2026-11-14,England Natl,Carlisle v Boston Utd,Carlisle,Boston Utd,Match corners Over 9.5,9.5,match,0.719,1000,,,,L,-1000.0,2026-11-14-corners-MatchcornersOver9.5
+2026-11-14,England L1,Stockport v Reading,Stockport,Reading,Match corners Over 8.5,8.5,match,0.717,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver8.5
+2026-11-14,Spain 2,Mallorca v Cordoba,Mallorca,Cordoba,Match corners Over 8.5,8.5,match,0.717,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver8.5
+2026-11-14,England Natl,Scunthorpe v Worthing (Scunthorpe),Scunthorpe,Worthing,Team corners Over 4.5,4.5,home,0.706,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver4.5
+2026-11-14,England L1,Wigan v Barnsley,Wigan,Barnsley,Match corners Over 8.5,8.5,match,0.7,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver8.5
+2026-11-14,Scotland Champ,Stenhousemuir v Queens Park,Stenhousemuir,Queens Park,Match corners Over 8.5,8.5,match,0.693,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver8.5
+2026-11-14,England Natl,Carlisle v Boston Utd (Carlisle),Carlisle,Boston Utd,Team corners Over 5.5,5.5,home,0.688,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver5.5
+2026-11-14,England L2,Swindon v Grimsby (Grimsby),Swindon,Grimsby,Team corners Over 4.5,4.5,away,0.683,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver4.5
+2026-11-14,England L1,AFC Wimbledon v Blackpool,AFC Wimbledon,Blackpool,Match corners Over 9.5,9.5,match,0.683,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver9.5
+2026-11-14,England L1,Stockport v Reading (Stockport),Stockport,Reading,Team corners Over 4.5,4.5,home,0.683,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver4.5
+2026-11-14,Spain 2,Mallorca v Cordoba (Cordoba),Mallorca,Cordoba,Team corners Over 4.5,4.5,away,0.667,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver4.5
+2026-11-14,England Natl,Southend v Aldershot,Southend,Aldershot,Match corners Over 9.5,9.5,match,0.656,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver9.5
+2026-11-14,England Natl,Southend v Aldershot (Southend),Southend,Aldershot,Team corners Over 4.5,4.5,home,0.656,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver4.5
+2026-11-14,England L1,Sheffield Weds v Plymouth,Sheffield Weds,Plymouth,Match corners Over 9.5,9.5,match,0.65,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver9.5
+2026-11-14,England L2,Port Vale v Accrington,Port Vale,Accrington,Match corners Over 9.5,9.5,match,0.633,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver9.5
+2026-11-14,England L1,Wigan v Barnsley,Wigan,Barnsley,Match corners Over 9.5,9.5,match,0.633,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver9.5
+2026-11-14,England L1,Sheffield Weds v Plymouth (Plymouth),Sheffield Weds,Plymouth,Team corners Over 4.5,4.5,away,0.633,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver4.5
+2026-11-14,England L2,Fleetwood Town v Tranmere (Fleetwood Town),Fleetwood Town,Tranmere,Team corners Over 4.5,4.5,home,0.633,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver4.5
+2026-11-14,England Natl,Carlisle v Boston Utd (Boston Utd),Carlisle,Boston Utd,Team corners Over 4.5,4.5,away,0.625,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver4.5
+2026-11-14,England L1,AFC Wimbledon v Blackpool,AFC Wimbledon,Blackpool,Match corners Over 10.5,10.5,match,0.617,1000,,,,L,-1000.0,2026-11-14-corners-MatchcornersOver10.5
+2026-11-14,Spain 2,Mallorca v Cordoba,Mallorca,Cordoba,Match corners Over 9.5,9.5,match,0.617,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver9.5
+2026-11-14,England Natl,Hornchurch v Tamworth,Hornchurch,Tamworth,Match corners Over 9.5,9.5,match,0.61,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver9.5
+2026-11-14,England L1,Stockport v Reading,Stockport,Reading,Match corners Over 9.5,9.5,match,0.6,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver9.5
+2026-11-14,England L2,Swindon v Grimsby,Swindon,Grimsby,Match corners Over 10.5,10.5,match,0.6,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver10.5
+2026-11-14,England L2,Swindon v Grimsby (Grimsby),Swindon,Grimsby,Team corners Over 5.5,5.5,away,0.6,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver5.5
+2026-11-14,England Natl,Carlisle v Boston Utd,Carlisle,Boston Utd,Match corners Over 10.5,10.5,match,0.594,1000,,,,L,-1000.0,2026-11-14-corners-MatchcornersOver10.5
+2026-11-14,England Natl,Hornchurch v Tamworth,Hornchurch,Tamworth,Match corners Over 10.5,10.5,match,0.579,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver10.5
+2026-11-14,England L1,Stockport v Reading (Stockport),Stockport,Reading,Team corners Over 5.5,5.5,home,0.567,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver5.5
+2026-11-14,England L1,AFC Wimbledon v Blackpool (AFC Wimbledon),AFC Wimbledon,Blackpool,Team corners Over 5.5,5.5,home,0.55,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver5.5
+2026-11-14,England Natl,Hornchurch v Tamworth (Tamworth),Hornchurch,Tamworth,Team corners Over 5.5,5.5,away,0.548,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver5.5
+2026-11-14,England Natl,Scunthorpe v Worthing,Scunthorpe,Worthing,Match corners Over 10.5,10.5,match,0.546,1000,,,,L,-1000.0,2026-11-14-corners-MatchcornersOver10.5
+2026-11-14,England Natl,Southend v Aldershot,Southend,Aldershot,Match corners Over 10.5,10.5,match,0.531,1000,,,,L,-1000.0,2026-11-14-corners-MatchcornersOver10.5
+2026-11-14,Scotland Champ,Stenhousemuir v Queens Park (Stenhousemuir),Stenhousemuir,Queens Park,Team corners Over 5.5,5.5,home,0.531,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver5.5
+2026-11-14,England Natl,Scunthorpe v Worthing (Scunthorpe),Scunthorpe,Worthing,Team corners Over 5.5,5.5,home,0.512,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver5.5
+2026-11-14,England Natl,Southend v Aldershot (Southend),Southend,Aldershot,Team corners Over 5.5,5.5,home,0.5,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver5.5
+2026-11-14,England Natl,Yeovil v Boreham Wood (Boreham Wood),Yeovil,Boreham Wood,Team corners Over 5.5,5.5,away,0.5,1000,,unknown,,W,,2026-11-14-corners-TeamcornersOver5.5
+2026-11-14,England L1,Wigan v Barnsley,Wigan,Barnsley,Match corners Over 10.5,10.5,match,0.5,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver10.5
+2026-11-14,Spain 2,Mallorca v Cordoba (Cordoba),Mallorca,Cordoba,Team corners Over 5.5,5.5,away,0.5,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver5.5
+2026-11-14,England L1,Sheffield Weds v Plymouth,Sheffield Weds,Plymouth,Match corners Over 10.5,10.5,match,0.45,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver10.5
+2026-11-14,Spain 2,Mallorca v Cordoba,Mallorca,Cordoba,Match corners Over 10.5,10.5,match,0.45,1000,,unknown,,W,,2026-11-14-corners-MatchcornersOver10.5
+2026-11-14,England L2,Port Vale v Accrington,Port Vale,Accrington,Match corners Over 10.5,10.5,match,0.433,1000,,,,L,-1000.0,2026-11-14-corners-MatchcornersOver10.5
+2026-11-14,ACCA,ACCA 10 legs,,,Match corners Over 10.5,,,0.002,1000,,,,L,-1000.0,2026-11-14-corners-MatchcornersOver10.5
+2026-11-14,ACCA,ACCA 10 legs,,,Match corners Over 7.5,,,0.177,1000,,,,L,-1000.0,2026-11-14-corners-MatchcornersOver7.5
+2026-11-14,ACCA,ACCA 10 legs,,,Match corners Over 8.5,,,0.053,1000,,,,L,-1000.0,2026-11-14-corners-MatchcornersOver8.5
+2026-11-14,ACCA,ACCA 10 legs,,,Match corners Over 9.5,,,0.014,1000,,,,L,-1000.0,2026-11-14-corners-MatchcornersOver9.5
+2026-11-14,ACCA,ACCA 10 legs,,,Team corners Over 3.5,,,0.132,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver3.5
+2026-11-14,ACCA,ACCA 10 legs,,,Team corners Over 4.5,,,0.021,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver4.5
+2026-11-14,ACCA,ACCA 10 legs,,,Team corners Over 5.5,,,0.002,1000,,,,L,-1000.0,2026-11-14-corners-TeamcornersOver5.5
+2026-11-16,Spain 2,Albacete v Celta B,Albacete,Celta B,Match corners Over 7.5,7.5,match,0.785,1000,,unknown,,W,,2026-11-15-corners-MatchcornersOver7.5
+2026-11-16,Spain 2,Albacete v Celta B (Albacete),Albacete,Celta B,Team corners Over 3.5,3.5,home,0.785,1000,,unknown,,W,,2026-11-15-corners-TeamcornersOver3.5
+2026-11-15,Spain 2,Eldense v Sabadell,Eldense,Sabadell,Match corners Over 7.5,7.5,match,0.731,1000,,,,L,-1000.0,2026-11-15-corners-MatchcornersOver7.5
+2026-11-15,Spain 2,Eibar v Cadiz,Eibar,Cadiz,Match corners Over 7.5,7.5,match,0.717,1000,,,,L,-1000.0,2026-11-15-corners-MatchcornersOver7.5
+2026-11-15,Spain 2,Granada v Las Palmas (Granada),Granada,Las Palmas,Team corners Over 3.5,3.5,home,0.7,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver3.5
+2026-11-15,Spain 2,Granada v Las Palmas (Las Palmas),Granada,Las Palmas,Team corners Over 3.5,3.5,away,0.683,1000,,unknown,,W,,2026-11-15-corners-TeamcornersOver3.5
+2026-11-15,Spain 2,Granada v Las Palmas,Granada,Las Palmas,Match corners Over 7.5,7.5,match,0.667,1000,,unknown,,W,,2026-11-15-corners-MatchcornersOver7.5
+2026-11-15,Spain 2,Eibar v Cadiz (Cadiz),Eibar,Cadiz,Team corners Over 3.5,3.5,away,0.667,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver3.5
+2026-11-15,Spain 2,Eldense v Sabadell (Sabadell),Eldense,Sabadell,Team corners Over 3.5,3.5,away,0.654,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver3.5
+2026-11-16,Spain 2,Albacete v Celta B (Albacete),Albacete,Celta B,Team corners Over 4.5,4.5,home,0.624,1000,,unknown,,W,,2026-11-15-corners-TeamcornersOver4.5
+2026-11-16,Spain 2,Albacete v Celta B (Celta B),Albacete,Celta B,Team corners Over 3.5,3.5,away,0.619,1000,,unknown,,W,,2026-11-15-corners-TeamcornersOver3.5
+2026-11-15,Spain 2,Eldense v Sabadell (Eldense),Eldense,Sabadell,Team corners Over 3.5,3.5,home,0.615,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver3.5
+2026-11-16,Spain 2,Albacete v Celta B,Albacete,Celta B,Match corners Over 8.5,8.5,match,0.603,1000,,unknown,,W,,2026-11-15-corners-MatchcornersOver8.5
+2026-11-15,Spain 2,Tenerife v Ceuta,Tenerife,Ceuta,Match corners Over 7.5,7.5,match,0.6,1000,,unknown,,W,,2026-11-15-corners-MatchcornersOver7.5
+2026-11-15,Spain 2,Eibar v Cadiz (Eibar),Eibar,Cadiz,Team corners Over 3.5,3.5,home,0.583,1000,,unknown,,W,,2026-11-15-corners-TeamcornersOver3.5
+2026-11-15,Spain 2,Eldense v Sabadell,Eldense,Sabadell,Match corners Over 8.5,8.5,match,0.577,1000,,,,L,-1000.0,2026-11-15-corners-MatchcornersOver8.5
+2026-11-15,Spain 2,Eibar v Cadiz,Eibar,Cadiz,Match corners Over 8.5,8.5,match,0.567,1000,,,,L,-1000.0,2026-11-15-corners-MatchcornersOver8.5
+2026-11-15,Spain 2,Tenerife v Ceuta (Tenerife),Tenerife,Ceuta,Team corners Over 3.5,3.5,home,0.558,1000,,unknown,,W,,2026-11-15-corners-TeamcornersOver3.5
+2026-11-15,Spain 2,Eibar v Cadiz (Cadiz),Eibar,Cadiz,Team corners Over 4.5,4.5,away,0.55,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver4.5
+2026-11-15,Spain 2,Tenerife v Ceuta (Ceuta),Tenerife,Ceuta,Team corners Over 3.5,3.5,away,0.533,1000,,unknown,,W,,2026-11-15-corners-TeamcornersOver3.5
+2026-11-15,Spain 2,Granada v Las Palmas,Granada,Las Palmas,Match corners Over 8.5,8.5,match,0.517,1000,,unknown,,W,,2026-11-15-corners-MatchcornersOver8.5
+2026-11-16,Spain 2,Albacete v Celta B,Albacete,Celta B,Match corners Over 9.5,9.5,match,0.514,1000,,unknown,,W,,2026-11-15-corners-MatchcornersOver9.5
+2026-11-15,Spain 2,Eldense v Sabadell,Eldense,Sabadell,Match corners Over 9.5,9.5,match,0.5,1000,,,,L,-1000.0,2026-11-15-corners-MatchcornersOver9.5
+2026-11-15,Spain 2,Tenerife v Ceuta,Tenerife,Ceuta,Match corners Over 8.5,8.5,match,0.492,1000,,unknown,,W,,2026-11-15-corners-MatchcornersOver8.5
+2026-11-16,Spain 2,Albacete v Celta B (Albacete),Albacete,Celta B,Team corners Over 5.5,5.5,home,0.474,1000,,unknown,,W,,2026-11-15-corners-TeamcornersOver5.5
+2026-11-15,Spain 2,Eibar v Cadiz,Eibar,Cadiz,Match corners Over 9.5,9.5,match,0.467,1000,,,,L,-1000.0,2026-11-15-corners-MatchcornersOver9.5
+2026-11-15,Spain 2,Granada v Las Palmas (Granada),Granada,Las Palmas,Team corners Over 4.5,4.5,home,0.467,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver4.5
+2026-11-15,Spain 2,Eldense v Sabadell (Eldense),Eldense,Sabadell,Team corners Over 4.5,4.5,home,0.462,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver4.5
+2026-11-15,Spain 2,Eldense v Sabadell (Sabadell),Eldense,Sabadell,Team corners Over 4.5,4.5,away,0.462,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver4.5
+2026-11-15,Spain 2,Granada v Las Palmas (Las Palmas),Granada,Las Palmas,Team corners Over 4.5,4.5,away,0.45,1000,,unknown,,W,,2026-11-15-corners-TeamcornersOver4.5
+2026-11-16,Spain 2,Albacete v Celta B,Albacete,Celta B,Match corners Over 10.5,10.5,match,0.442,1000,,unknown,,W,,2026-11-15-corners-MatchcornersOver10.5
+2026-11-15,Spain 2,Eibar v Cadiz (Cadiz),Eibar,Cadiz,Team corners Over 5.5,5.5,away,0.417,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver5.5
+2026-11-16,Spain 2,Albacete v Celta B (Celta B),Albacete,Celta B,Team corners Over 4.5,4.5,away,0.415,1000,,unknown,,W,,2026-11-15-corners-TeamcornersOver4.5
+2026-11-15,Spain 2,Eibar v Cadiz (Eibar),Eibar,Cadiz,Team corners Over 4.5,4.5,home,0.4,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver4.5
+2026-11-15,Spain 2,Tenerife v Ceuta (Tenerife),Tenerife,Ceuta,Team corners Over 4.5,4.5,home,0.392,1000,,unknown,,W,,2026-11-15-corners-TeamcornersOver4.5
+2026-11-15,Spain 2,Eldense v Sabadell (Sabadell),Eldense,Sabadell,Team corners Over 5.5,5.5,away,0.385,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver5.5
+2026-11-15,Spain 2,Granada v Las Palmas,Granada,Las Palmas,Match corners Over 9.5,9.5,match,0.383,1000,,,,L,-1000.0,2026-11-15-corners-MatchcornersOver9.5
+2026-11-15,Spain 2,Tenerife v Ceuta,Tenerife,Ceuta,Match corners Over 9.5,9.5,match,0.358,1000,,unknown,,W,,2026-11-15-corners-MatchcornersOver9.5
+2026-11-15,Spain 2,Eldense v Sabadell,Eldense,Sabadell,Match corners Over 10.5,10.5,match,0.346,1000,,,,L,-1000.0,2026-11-15-corners-MatchcornersOver10.5
+2026-11-15,Spain 2,Granada v Las Palmas (Granada),Granada,Las Palmas,Team corners Over 5.5,5.5,home,0.333,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver5.5
+2026-11-15,Spain 2,Tenerife v Ceuta (Ceuta),Tenerife,Ceuta,Team corners Over 4.5,4.5,away,0.317,1000,,unknown,,W,,2026-11-15-corners-TeamcornersOver4.5
+2026-11-15,Spain 2,Eibar v Cadiz,Eibar,Cadiz,Match corners Over 10.5,10.5,match,0.317,1000,,,,L,-1000.0,2026-11-15-corners-MatchcornersOver10.5
+2026-11-15,Spain 2,Eldense v Sabadell (Eldense),Eldense,Sabadell,Team corners Over 5.5,5.5,home,0.308,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver5.5
+2026-11-16,Spain 2,Albacete v Celta B (Celta B),Albacete,Celta B,Team corners Over 5.5,5.5,away,0.288,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver5.5
+2026-11-15,Spain 2,Eibar v Cadiz (Eibar),Eibar,Cadiz,Team corners Over 5.5,5.5,home,0.283,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver5.5
+2026-11-15,Spain 2,Tenerife v Ceuta (Ceuta),Tenerife,Ceuta,Team corners Over 5.5,5.5,away,0.267,1000,,unknown,,W,,2026-11-15-corners-TeamcornersOver5.5
+2026-11-15,Spain 2,Granada v Las Palmas (Las Palmas),Granada,Las Palmas,Team corners Over 5.5,5.5,away,0.25,1000,,unknown,,W,,2026-11-15-corners-TeamcornersOver5.5
+2026-11-15,Spain 2,Tenerife v Ceuta,Tenerife,Ceuta,Match corners Over 10.5,10.5,match,0.233,1000,,unknown,,W,,2026-11-15-corners-MatchcornersOver10.5
+2026-11-15,Spain 2,Tenerife v Ceuta (Tenerife),Tenerife,Ceuta,Team corners Over 5.5,5.5,home,0.233,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver5.5
+2026-11-15,Spain 2,Granada v Las Palmas,Granada,Las Palmas,Match corners Over 10.5,10.5,match,0.217,1000,,,,L,-1000.0,2026-11-15-corners-MatchcornersOver10.5
+2026-11-15,ACCA,ACCA 5 legs,,,Match corners Over 10.5,,,0.002,1000,,,,L,-1000.0,2026-11-15-corners-MatchcornersOver10.5
+2026-11-15,ACCA,ACCA 5 legs,,,Match corners Over 7.5,,,0.165,1000,,,,L,-1000.0,2026-11-15-corners-MatchcornersOver7.5
+2026-11-15,ACCA,ACCA 5 legs,,,Match corners Over 8.5,,,0.05,1000,,,,L,-1000.0,2026-11-15-corners-MatchcornersOver8.5
+2026-11-15,ACCA,ACCA 5 legs,,,Match corners Over 9.5,,,0.016,1000,,,,L,-1000.0,2026-11-15-corners-MatchcornersOver9.5
+2026-11-15,ACCA,ACCA 10 legs,,,Team corners Over 3.5,,,0.011,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver3.5
+2026-11-15,ACCA,ACCA 10 legs,,,Team corners Over 4.5,,,0.0,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver4.5
+2026-11-15,ACCA,ACCA 10 legs,,,Team corners Over 5.5,,,0.0,1000,,,,L,-1000.0,2026-11-15-corners-TeamcornersOver5.5
+2026-11-21,England L1,Cambridge v Stockport,Cambridge,Stockport,Match corners Over 7.5,7.5,match,0.917,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver7.5
+2026-11-21,England L1,Oxford v Wycombe (Wycombe),Oxford,Wycombe,Team corners Over 3.5,3.5,away,0.9,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver3.5
+2026-11-21,Scotland Prem,Hibernian v Dundee United,Hibernian,Dundee United,Match corners Over 7.5,7.5,match,0.9,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver7.5
+2026-11-21,Germany 2,Wolfsburg v Holstein Kiel,Wolfsburg,Holstein Kiel,Match corners Over 7.5,7.5,match,0.883,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver7.5
+2026-11-21,England L1,Plymouth v Peterboro,Plymouth,Peterboro,Match corners Over 7.5,7.5,match,0.883,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver7.5
+2026-11-21,England L1,Huddersfield v Leicester,Huddersfield,Leicester,Match corners Over 7.5,7.5,match,0.867,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver7.5
+2026-11-21,England L1,Oxford v Wycombe,Oxford,Wycombe,Match corners Over 7.5,7.5,match,0.867,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver7.5
+2026-11-21,England L2,York v Walsall,York,Walsall,Match corners Over 7.5,7.5,match,0.85,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver7.5
+2026-11-20,Belgium 1,Cercle Brugge v Westerlo,Cercle Brugge,Westerlo,Match corners Over 7.5,7.5,match,0.85,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver7.5
+2026-11-21,Germany 1,Ein Frankfurt v Hoffenheim,Ein Frankfurt,Hoffenheim,Match corners Over 7.5,7.5,match,0.85,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver7.5
+2026-11-20,Germany 2,Darmstadt v Heidenheim,Darmstadt,Heidenheim,Match corners Over 7.5,7.5,match,0.85,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver7.5
+2026-11-21,England L2,York v Walsall (York),York,Walsall,Team corners Over 3.5,3.5,home,0.85,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver3.5
+2026-11-21,England L1,Oxford v Wycombe,Oxford,Wycombe,Match corners Over 8.5,8.5,match,0.85,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver8.5
+2026-11-20,Germany 1,Bayern Munich v FC Koln (Bayern Munich),Bayern Munich,FC Koln,Team corners Over 3.5,3.5,home,0.833,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver3.5
+2026-11-21,England Natl,Worthing v Harrogate (Harrogate),Worthing,Harrogate,Team corners Over 3.5,3.5,away,0.821,1000,,,,L,-1000.0,2026-11-20-corners-TeamcornersOver3.5
+2026-11-21,Italy 2,Ascoli v Vicenza (Vicenza),Ascoli,Vicenza,Team corners Over 3.5,3.5,away,0.818,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver3.5
+2026-11-20,Germany 2,Darmstadt v Heidenheim (Heidenheim),Darmstadt,Heidenheim,Team corners Over 3.5,3.5,away,0.817,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver3.5
+2026-11-21,Scotland Prem,Celtic v St Mirren (Celtic),Celtic,St Mirren,Team corners Over 3.5,3.5,home,0.817,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver3.5
+2026-11-20,England L1,Barnsley v Sheffield Weds (Barnsley),Barnsley,Sheffield Weds,Team corners Over 3.5,3.5,home,0.817,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver3.5
+2026-11-21,England L2,Barnet v Port Vale (Barnet),Barnet,Port Vale,Team corners Over 3.5,3.5,home,0.817,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver3.5
+2026-11-21,Scotland Champ,Arbroath v Stenhousemuir (Arbroath),Arbroath,Stenhousemuir,Team corners Over 3.5,3.5,home,0.817,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver3.5
+2026-11-21,England L2,Newport County v Swindon,Newport County,Swindon,Match corners Over 8.5,8.5,match,0.817,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver8.5
+2026-11-21,England L1,Cambridge v Stockport,Cambridge,Stockport,Match corners Over 8.5,8.5,match,0.8,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver8.5
+2026-11-21,Scotland Prem,Falkirk v St Johnstone,Falkirk,St Johnstone,Match corners Over 8.5,8.5,match,0.8,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver8.5
+2026-11-21,Scotland Prem,Hibernian v Dundee United,Hibernian,Dundee United,Match corners Over 8.5,8.5,match,0.783,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver8.5
+2026-11-21,England L1,Plymouth v Peterboro,Plymouth,Peterboro,Match corners Over 8.5,8.5,match,0.767,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver8.5
+2026-11-21,England L1,Leyton Orient v AFC Wimbledon,Leyton Orient,AFC Wimbledon,Match corners Over 8.5,8.5,match,0.767,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver8.5
+2026-11-21,Germany 2,Wolfsburg v Holstein Kiel,Wolfsburg,Holstein Kiel,Match corners Over 8.5,8.5,match,0.767,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver8.5
+2026-11-21,England L1,Oxford v Wycombe (Wycombe),Oxford,Wycombe,Team corners Over 4.5,4.5,away,0.767,1000,,,,L,-1000.0,2026-11-20-corners-TeamcornersOver4.5
+2026-11-21,Netherlands 1,Utrecht v Cambuur,Utrecht,Cambuur,Match corners Over 8.5,8.5,match,0.758,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver8.5
+2026-11-21,England Natl,Worthing v Harrogate,Worthing,Harrogate,Match corners Over 8.5,8.5,match,0.753,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver8.5
+2026-11-21,England L2,Newport County v Swindon,Newport County,Swindon,Match corners Over 9.5,9.5,match,0.75,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver9.5
+2026-11-21,Scotland Prem,Celtic v St Mirren (Celtic),Celtic,St Mirren,Team corners Over 4.5,4.5,home,0.75,1000,,,,L,-1000.0,2026-11-20-corners-TeamcornersOver4.5
+2026-11-20,Germany 1,Bayern Munich v FC Koln (Bayern Munich),Bayern Munich,FC Koln,Team corners Over 4.5,4.5,home,0.733,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver4.5
+2026-11-21,Germany 2,Wolfsburg v Holstein Kiel,Wolfsburg,Holstein Kiel,Match corners Over 9.5,9.5,match,0.733,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver9.5
+2026-11-21,England L1,Oxford v Wycombe,Oxford,Wycombe,Match corners Over 9.5,9.5,match,0.733,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver9.5
+2026-11-21,England L2,Barnet v Port Vale (Barnet),Barnet,Port Vale,Team corners Over 4.5,4.5,home,0.717,1000,,,,L,-1000.0,2026-11-20-corners-TeamcornersOver4.5
+2026-11-21,Greece 1,Kalamata v AEK (AEK),Kalamata,AEK,Team corners Over 4.5,4.5,away,0.717,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver4.5
+2026-11-21,Netherlands 1,Feyenoord v Excelsior (Feyenoord),Feyenoord,Excelsior,Team corners Over 4.5,4.5,home,0.7,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver4.5
+2026-11-21,England Champ,West Ham v Preston (West Ham),West Ham,Preston,Team corners Over 4.5,4.5,home,0.7,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver4.5
+2026-11-21,Scotland Prem,Hibernian v Dundee United,Hibernian,Dundee United,Match corners Over 9.5,9.5,match,0.7,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver9.5
+2026-11-21,England L1,Plymouth v Peterboro,Plymouth,Peterboro,Match corners Over 9.5,9.5,match,0.7,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver9.5
+2026-11-21,England L2,Newport County v Swindon (Newport County),Newport County,Swindon,Team corners Over 4.5,4.5,home,0.7,1000,,,,L,-1000.0,2026-11-20-corners-TeamcornersOver4.5
+2026-11-21,England L1,Bradford v Doncaster (Bradford),Bradford,Doncaster,Team corners Over 4.5,4.5,home,0.683,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver4.5
+2026-11-21,Scotland Prem,Celtic v St Mirren (Celtic),Celtic,St Mirren,Team corners Over 5.5,5.5,home,0.683,1000,,,,L,-1000.0,2026-11-20-corners-TeamcornersOver5.5
+2026-11-21,England PL,Man City v Fulham (Man City),Man City,Fulham,Team corners Over 4.5,4.5,home,0.683,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver4.5
+2026-11-21,England Natl,Barrow v Carlisle,Barrow,Carlisle,Match corners Over 9.5,9.5,match,0.67,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver9.5
+2026-11-21,England L1,Blackpool v Wigan,Blackpool,Wigan,Match corners Over 9.5,9.5,match,0.667,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver9.5
+2026-11-21,England L1,Cambridge v Stockport,Cambridge,Stockport,Match corners Over 9.5,9.5,match,0.667,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver9.5
+2026-11-21,Scotland Prem,Celtic v St Mirren,Celtic,St Mirren,Match corners Over 9.5,9.5,match,0.667,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver9.5
+2026-11-21,England L2,York v Walsall,York,Walsall,Match corners Over 9.5,9.5,match,0.667,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver9.5
+2026-11-21,Germany 2,Wolfsburg v Holstein Kiel,Wolfsburg,Holstein Kiel,Match corners Over 10.5,10.5,match,0.65,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver10.5
+2026-11-21,Scotland Prem,Hibernian v Dundee United,Hibernian,Dundee United,Match corners Over 10.5,10.5,match,0.633,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver10.5
+2026-11-21,England L2,Barnet v Port Vale (Barnet),Barnet,Port Vale,Team corners Over 5.5,5.5,home,0.633,1000,,,,L,-1000.0,2026-11-20-corners-TeamcornersOver5.5
+2026-11-21,Scotland Prem,Celtic v St Mirren,Celtic,St Mirren,Match corners Over 10.5,10.5,match,0.617,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver10.5
+2026-11-21,England L2,Newport County v Swindon (Newport County),Newport County,Swindon,Team corners Over 5.5,5.5,home,0.583,1000,,,,L,-1000.0,2026-11-20-corners-TeamcornersOver5.5
+2026-11-21,England PL,Man City v Fulham (Man City),Man City,Fulham,Team corners Over 5.5,5.5,home,0.583,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver5.5
+2026-11-21,Netherlands 1,Nijmegen v PSV Eindhoven,Nijmegen,PSV Eindhoven,Match corners Over 10.5,10.5,match,0.583,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver10.5
+2026-11-21,England L1,Bradford v Doncaster (Bradford),Bradford,Doncaster,Team corners Over 5.5,5.5,home,0.567,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver5.5
+2026-11-20,Germany 1,Bayern Munich v FC Koln (Bayern Munich),Bayern Munich,FC Koln,Team corners Over 5.5,5.5,home,0.567,1000,,,,L,-1000.0,2026-11-20-corners-TeamcornersOver5.5
+2026-11-21,Scotland Prem,Motherwell v Rangers (Rangers),Motherwell,Rangers,Team corners Over 5.5,5.5,away,0.567,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver5.5
+2026-11-21,England Natl,Yeovil v Forest Green (Forest Green),Yeovil,Forest Green,Team corners Over 5.5,5.5,away,0.557,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver5.5
+2026-11-21,England L2,York v Walsall,York,Walsall,Match corners Over 10.5,10.5,match,0.55,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver10.5
+2026-11-21,Greece 1,Kalamata v AEK (AEK),Kalamata,AEK,Team corners Over 5.5,5.5,away,0.55,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver5.5
+2026-11-21,England L1,Leyton Orient v AFC Wimbledon (AFC Wimbledon),Leyton Orient,AFC Wimbledon,Team corners Over 5.5,5.5,away,0.55,1000,,unknown,,W,,2026-11-20-corners-TeamcornersOver5.5
+2026-11-20,England L1,Barnsley v Sheffield Weds,Barnsley,Sheffield Weds,Match corners Over 10.5,10.5,match,0.55,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver10.5
+2026-11-21,England L1,Oxford v Wycombe,Oxford,Wycombe,Match corners Over 10.5,10.5,match,0.533,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver10.5
+2026-11-21,Scotland Prem,Motherwell v Rangers,Motherwell,Rangers,Match corners Over 10.5,10.5,match,0.533,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver10.5
+2026-11-21,England Champ,Norwich v Cardiff,Norwich,Cardiff,Match corners Over 10.5,10.5,match,0.533,1000,,unknown,,W,,2026-11-20-corners-MatchcornersOver10.5
+2026-11-21,England L2,Newport County v Swindon,Newport County,Swindon,Match corners Over 10.5,10.5,match,0.533,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver10.5
+2026-11-20,ACCA,ACCA 10 legs,,,Match corners Over 10.5,,,0.004,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver10.5
+2026-11-20,ACCA,ACCA 10 legs,,,Match corners Over 7.5,,,0.252,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver7.5
+2026-11-20,ACCA,ACCA 10 legs,,,Match corners Over 8.5,,,0.09,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver8.5
+2026-11-20,ACCA,ACCA 10 legs,,,Match corners Over 9.5,,,0.026,1000,,,,L,-1000.0,2026-11-20-corners-MatchcornersOver9.5
+2026-11-20,ACCA,ACCA 10 legs,,,Team corners Over 3.5,,,0.156,1000,,,,L,-1000.0,2026-11-20-corners-TeamcornersOver3.5
+2026-11-20,ACCA,ACCA 10 legs,,,Team corners Over 4.5,,,0.035,1000,,,,L,-1000.0,2026-11-20-corners-TeamcornersOver4.5
+2026-11-20,ACCA,ACCA 10 legs,,,Team corners Over 5.5,,,0.005,1000,,,,L,-1000.0,2026-11-20-corners-TeamcornersOver5.5
+2026-11-22,Belgium 1,Lommel SK v Standard,Lommel SK,Standard,Match corners Over 7.5,7.5,match,0.9,1000,,unknown,,W,,2026-11-21-corners-MatchcornersOver7.5
+2026-11-22,Germany 2,Cottbus v Hertha,Cottbus,Hertha,Match corners Over 7.5,7.5,match,0.9,1000,,unknown,,W,,2026-11-21-corners-MatchcornersOver7.5
+2026-11-22,Netherlands 1,Go Ahead Eagles v For Sittard (Go Ahead Eagles),Go Ahead Eagles,For Sittard,Team corners Over 3.5,3.5,home,0.85,1000,,unknown,,W,,2026-11-21-corners-TeamcornersOver3.5
+2026-11-21,England L1,Blackpool v Wigan,Blackpool,Wigan,Match corners Over 7.5,7.5,match,0.85,1000,,unknown,,W,,2026-11-21-corners-MatchcornersOver7.5
+2026-11-22,Belgium 1,Kortrijk v St. Gilloise (St. Gilloise),Kortrijk,St. Gilloise,Team corners Over 3.5,3.5,away,0.838,1000,,unknown,,W,,2026-11-21-corners-TeamcornersOver3.5
+2026-11-21,England L1,Bradford v Doncaster (Bradford),Bradford,Doncaster,Team corners Over 3.5,3.5,home,0.817,1000,,unknown,,W,,2026-11-21-corners-TeamcornersOver3.5
+2026-11-21,England PL,Man City v Fulham (Man City),Man City,Fulham,Team corners Over 3.5,3.5,home,0.817,1000,,unknown,,W,,2026-11-21-corners-TeamcornersOver3.5
+2026-11-22,Netherlands 1,Sparta Rotterdam v AZ Alkmaar,Sparta Rotterdam,AZ Alkmaar,Match corners Over 8.5,8.5,match,0.8,1000,,unknown,,W,,2026-11-21-corners-MatchcornersOver8.5
+2026-11-22,Germany 2,Cottbus v Hertha,Cottbus,Hertha,Match corners Over 8.5,8.5,match,0.771,1000,,unknown,,W,,2026-11-21-corners-MatchcornersOver8.5
+2026-11-22,Belgium 1,Anderlecht v Oud-Heverlee Leuven,Anderlecht,Oud-Heverlee Leuven,Match corners Over 8.5,8.5,match,0.767,1000,,unknown,,W,,2026-11-21-corners-MatchcornersOver8.5
+2026-11-22,Netherlands 1,Go Ahead Eagles v For Sittard (Go Ahead Eagles),Go Ahead Eagles,For Sittard,Team corners Over 4.5,4.5,home,0.7,1000,,unknown,,W,,2026-11-21-corners-TeamcornersOver4.5
+2026-11-22,Netherlands 1,Sparta Rotterdam v AZ Alkmaar (AZ Alkmaar),Sparta Rotterdam,AZ Alkmaar,Team corners Over 4.5,4.5,away,0.7,1000,,,,L,-1000.0,2026-11-21-corners-TeamcornersOver4.5
+2026-11-22,Belgium 1,Lommel SK v Standard (Standard),Lommel SK,Standard,Team corners Over 4.5,4.5,away,0.688,1000,,,,L,-1000.0,2026-11-21-corners-TeamcornersOver4.5
+2026-11-22,Belgium 1,Anderlecht v Oud-Heverlee Leuven,Anderlecht,Oud-Heverlee Leuven,Match corners Over 9.5,9.5,match,0.683,1000,,unknown,,W,,
+2026-11-22,Netherlands 1,Twente v Willem II (Twente),Twente,Willem II,Team corners Over 5.5,5.5,home,0.65,1000,,unknown,,W,,2026-11-21-corners-TeamcornersOver5.5
+2026-11-22,Belgium 1,Lommel SK v Standard (Standard),Lommel SK,Standard,Team corners Over 5.5,5.5,away,0.592,1000,,,,L,-1000.0,2026-11-21-corners-TeamcornersOver5.5
+2026-11-22,Belgium 1,Anderlecht v Oud-Heverlee Leuven,Anderlecht,Oud-Heverlee Leuven,Match corners Over 10.5,10.5,match,0.567,1000,,,,L,-1000.0,2026-11-21-corners-MatchcornersOver10.5
+2026-11-22,Netherlands 1,Sparta Rotterdam v AZ Alkmaar (AZ Alkmaar),Sparta Rotterdam,AZ Alkmaar,Team corners Over 5.5,5.5,away,0.567,1000,,,,L,-1000.0,2026-11-21-corners-TeamcornersOver5.5
+2026-11-22,Netherlands 1,Go Ahead Eagles v For Sittard,Go Ahead Eagles,For Sittard,Match corners Over 10.5,10.5,match,0.55,1000,,unknown,,W,,2026-11-21-corners-MatchcornersOver10.5
+2026-11-22,Belgium 1,Lommel SK v Standard,Lommel SK,Standard,Match corners Over 10.5,10.5,match,0.535,1000,,,,L,-1000.0,2026-11-21-corners-MatchcornersOver10.5
+2026-11-22,Germany 2,Kaiserslautern v Dresden,Kaiserslautern,Dresden,Match corners Over 10.5,10.5,match,0.533,1000,,,,L,-1000.0,2026-11-21-corners-MatchcornersOver10.5
+2026-11-21,ACCA,ACCA 4 legs,,,Match corners Over 10.5,,,0.089,1000,,,,L,-1000.0,2026-11-21-corners-MatchcornersOver10.5
+2026-11-21,ACCA,ACCA 3 legs,,,Match corners Over 7.5,,,0.688,1000,,unknown,,W,,2026-11-21-corners-MatchcornersOver7.5
+2026-11-21,ACCA,ACCA 3 legs,,,Match corners Over 8.5,,,0.473,1000,,unknown,,W,,2026-11-21-corners-MatchcornersOver8.5
+2026-11-21,ACCA,ACCA 4 legs,,,Team corners Over 3.5,,,0.475,1000,,unknown,,W,,2026-11-21-corners-TeamcornersOver3.5
+2026-11-21,ACCA,ACCA 3 legs,,,Team corners Over 4.5,,,0.337,1000,,,,L,-1000.0,2026-11-21-corners-TeamcornersOver4.5
+2026-11-21,ACCA,ACCA 3 legs,,,Team corners Over 5.5,,,0.218,1000,,,,L,-1000.0,2026-11-21-corners-TeamcornersOver5.5
+2026-11-22,Netherlands 1,Go Ahead Eagles v For Sittard,Go Ahead Eagles,For Sittard,Match corners Over 7.5,7.5,match,0.85,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver7.5
+2026-11-22,Spain 1,Santander v Sociedad,Santander,Sociedad,Match corners Over 7.5,7.5,match,0.85,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver7.5
+2026-11-22,Netherlands 1,Sparta Rotterdam v AZ Alkmaar,Sparta Rotterdam,AZ Alkmaar,Match corners Over 7.5,7.5,match,0.833,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver7.5
+2026-11-22,Netherlands 1,Twente v Willem II,Twente,Willem II,Match corners Over 7.5,7.5,match,0.833,1000,,,,L,-1000.0,2026-11-22-corners-MatchcornersOver7.5
+2026-11-22,Belgium 1,Anderlecht v Oud-Heverlee Leuven,Anderlecht,Oud-Heverlee Leuven,Match corners Over 7.5,7.5,match,0.833,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver7.5
+2026-11-22,Germany 2,Kaiserslautern v Dresden,Kaiserslautern,Dresden,Match corners Over 7.5,7.5,match,0.833,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver7.5
+2026-11-22,Belgium 1,Anderlecht v Oud-Heverlee Leuven (Anderlecht),Anderlecht,Oud-Heverlee Leuven,Team corners Over 3.5,3.5,home,0.817,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver3.5
+2026-11-22,Germany 2,Cottbus v Hertha (Hertha),Cottbus,Hertha,Team corners Over 3.5,3.5,away,0.805,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver3.5
+2026-11-22,France 1,Lorient v Rennes (Rennes),Lorient,Rennes,Team corners Over 3.5,3.5,away,0.8,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver3.5
+2026-11-23,France 2,Sochaux v Dunkerque,Sochaux,Dunkerque,Match corners Over 7.5,7.5,match,0.8,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver7.5
+2026-11-22,England PL,Hull v Brighton (Brighton),Hull,Brighton,Team corners Over 3.5,3.5,away,0.8,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver3.5
+2026-11-22,England PL,Hull v Brighton,Hull,Brighton,Match corners Over 7.5,7.5,match,0.8,1000,,,,L,-1000.0,2026-11-22-corners-MatchcornersOver7.5
+2026-11-22,Netherlands 1,Twente v Willem II (Twente),Twente,Willem II,Team corners Over 3.5,3.5,home,0.792,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver3.5
+2026-11-22,Netherlands 1,Sparta Rotterdam v AZ Alkmaar (AZ Alkmaar),Sparta Rotterdam,AZ Alkmaar,Team corners Over 3.5,3.5,away,0.783,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver3.5
+2026-11-22,Belgium 1,Lommel SK v Standard (Standard),Lommel SK,Standard,Team corners Over 3.5,3.5,away,0.783,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver3.5
+2026-11-23,France 2,Nantes v Grenoble (Nantes),Nantes,Grenoble,Team corners Over 3.5,3.5,home,0.767,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver3.5
+2026-11-22,Germany 2,Kaiserslautern v Dresden,Kaiserslautern,Dresden,Match corners Over 8.5,8.5,match,0.767,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver8.5
+2026-11-22,Spain 1,Santander v Sociedad,Santander,Sociedad,Match corners Over 8.5,8.5,match,0.75,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver8.5
+2026-11-22,Netherlands 1,Go Ahead Eagles v For Sittard,Go Ahead Eagles,For Sittard,Match corners Over 8.5,8.5,match,0.733,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver8.5
+2026-11-22,Belgium 1,Lommel SK v Standard,Lommel SK,Standard,Match corners Over 8.5,8.5,match,0.726,1000,,,,L,-1000.0,2026-11-22-corners-MatchcornersOver8.5
+2026-11-22,Germany 1,Werder Bremen v Hamburg,Werder Bremen,Hamburg,Match corners Over 8.5,8.5,match,0.717,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver8.5
+2026-11-22,Netherlands 1,Twente v Willem II,Twente,Willem II,Match corners Over 8.5,8.5,match,0.7,1000,,,,L,-1000.0,2026-11-22-corners-MatchcornersOver8.5
+2026-11-22,Spain 2,Cordoba v Oviedo,Cordoba,Oviedo,Match corners Over 8.5,8.5,match,0.7,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver8.5
+2026-11-22,France 1,Lorient v Rennes (Rennes),Lorient,Rennes,Team corners Over 4.5,4.5,away,0.683,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver4.5
+2026-11-22,Netherlands 1,Twente v Willem II (Twente),Twente,Willem II,Team corners Over 4.5,4.5,home,0.683,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver4.5
+2026-11-22,Belgium 1,Kortrijk v St. Gilloise (St. Gilloise),Kortrijk,St. Gilloise,Team corners Over 4.5,4.5,away,0.668,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver4.5
+2026-11-22,Belgium 1,Beveren v Gent (Beveren),Beveren,Gent,Team corners Over 4.5,4.5,home,0.668,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver4.5
+2026-11-22,Germany 2,Cottbus v Hertha (Hertha),Cottbus,Hertha,Team corners Over 4.5,4.5,away,0.664,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver4.5
+2026-11-22,Germany 2,Kaiserslautern v Dresden (Dresden),Kaiserslautern,Dresden,Team corners Over 4.5,4.5,away,0.65,1000,,,,L,-1000.0,2026-11-22-corners-TeamcornersOver4.5
+2026-11-22,Belgium 1,Lommel SK v Standard,Lommel SK,Standard,Match corners Over 9.5,9.5,match,0.647,1000,,,,L,-1000.0,2026-11-22-corners-MatchcornersOver9.5
+2026-11-22,Belgium 1,Anderlecht v Oud-Heverlee Leuven (Anderlecht),Anderlecht,Oud-Heverlee Leuven,Team corners Over 4.5,4.5,home,0.633,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver4.5
+2026-11-22,England PL,Hull v Brighton,Hull,Brighton,Match corners Over 9.5,9.5,match,0.633,1000,,,,L,-1000.0,2026-11-22-corners-MatchcornersOver9.5
+2026-11-22,Germany 2,Kaiserslautern v Dresden,Kaiserslautern,Dresden,Match corners Over 9.5,9.5,match,0.617,1000,,,,L,-1000.0,2026-11-22-corners-MatchcornersOver9.5
+2026-11-22,Germany 2,Cottbus v Hertha,Cottbus,Hertha,Match corners Over 9.5,9.5,match,0.614,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver9.5
+2026-11-22,Spain 2,Cordoba v Oviedo,Cordoba,Oviedo,Match corners Over 9.5,9.5,match,0.6,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver9.5
+2026-11-22,Spain 1,Santander v Sociedad,Santander,Sociedad,Match corners Over 9.5,9.5,match,0.6,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver9.5
+2026-11-22,Spain 1,Barcelona v Villarreal,Barcelona,Villarreal,Match corners Over 9.5,9.5,match,0.6,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver9.5
+2026-11-22,France 1,Lorient v Rennes,Lorient,Rennes,Match corners Over 9.5,9.5,match,0.583,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver9.5
+2026-11-22,Netherlands 1,Go Ahead Eagles v For Sittard,Go Ahead Eagles,For Sittard,Match corners Over 9.5,9.5,match,0.583,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver9.5
+2026-11-22,France 1,Lorient v Rennes (Rennes),Lorient,Rennes,Team corners Over 5.5,5.5,away,0.55,1000,,,,L,-1000.0,2026-11-22-corners-TeamcornersOver5.5
+2026-11-22,Spain 2,Celta B v Valladolid (Valladolid),Celta B,Valladolid,Team corners Over 5.5,5.5,away,0.538,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver5.5
+2026-11-22,Germany 2,Cottbus v Hertha,Cottbus,Hertha,Match corners Over 10.5,10.5,match,0.518,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver10.5
+2026-11-22,Netherlands 1,Go Ahead Eagles v For Sittard (Go Ahead Eagles),Go Ahead Eagles,For Sittard,Team corners Over 5.5,5.5,home,0.517,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver5.5
+2026-11-22,Spain 2,Cordoba v Oviedo,Cordoba,Oviedo,Match corners Over 10.5,10.5,match,0.517,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver10.5
+2026-11-22,Italy 1,Juventus v Venezia (Juventus),Juventus,Venezia,Team corners Over 5.5,5.5,home,0.517,1000,,,,L,-1000.0,2026-11-22-corners-TeamcornersOver5.5
+2026-11-22,Belgium 1,Beveren v Gent (Beveren),Beveren,Gent,Team corners Over 5.5,5.5,home,0.506,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver5.5
+2026-11-22,Belgium 1,Kortrijk v St. Gilloise (St. Gilloise),Kortrijk,St. Gilloise,Team corners Over 5.5,5.5,away,0.506,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver5.5
+2026-11-22,Belgium 1,Anderlecht v Oud-Heverlee Leuven (Anderlecht),Anderlecht,Oud-Heverlee Leuven,Team corners Over 5.5,5.5,home,0.5,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver5.5
+2026-11-22,Netherlands 1,Twente v Willem II,Twente,Willem II,Match corners Over 10.5,10.5,match,0.5,1000,,,,L,-1000.0,2026-11-22-corners-MatchcornersOver10.5
+2026-11-22,England PL,Hull v Brighton,Hull,Brighton,Match corners Over 10.5,10.5,match,0.5,1000,,,,L,-1000.0,2026-11-22-corners-MatchcornersOver10.5
+2026-11-22,England PL,Liverpool v Man United,Liverpool,Man United,Match corners Over 10.5,10.5,match,0.5,1000,,unknown,,W,,2026-11-22-corners-MatchcornersOver10.5
+2026-11-22,Netherlands 1,Sparta Rotterdam v AZ Alkmaar,Sparta Rotterdam,AZ Alkmaar,Match corners Over 10.5,10.5,match,0.467,1000,,,,L,-1000.0,2026-11-22-corners-MatchcornersOver10.5
+2026-11-22,ACCA,ACCA 6 legs,,,Match corners Over 10.5,,,0.016,1000,,,,L,-1000.0,2026-11-22-corners-MatchcornersOver10.5
+2026-11-22,ACCA,ACCA 8 legs,,,Match corners Over 7.5,,,0.223,1000,,,,L,-1000.0,2026-11-22-corners-MatchcornersOver7.5
+2026-11-22,ACCA,ACCA 7 legs,,,Match corners Over 8.5,,,0.108,1000,,,,L,-1000.0,2026-11-22-corners-MatchcornersOver8.5
+2026-11-22,ACCA,ACCA 9 legs,,,Match corners Over 9.5,,,0.011,1000,,,,L,-1000.0,2026-11-22-corners-MatchcornersOver9.5
+2026-11-22,ACCA,ACCA 8 legs,,,Team corners Over 3.5,,,0.157,1000,,unknown,,W,,2026-11-22-corners-TeamcornersOver3.5
+2026-11-22,ACCA,ACCA 7 legs,,,Team corners Over 4.5,,,0.057,1000,,,,L,-1000.0,2026-11-22-corners-TeamcornersOver4.5
+2026-11-22,ACCA,ACCA 7 legs,,,Team corners Over 5.5,,,0.01,1000,,,,L,-1000.0,2026-11-22-corners-TeamcornersOver5.5
+2026-11-23,England PL,Brentford v Everton,Brentford,Everton,Match corners Over 7.5,7.5,match,0.733,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver7.5
+2026-11-23,France 2,Sochaux v Dunkerque (Dunkerque),Sochaux,Dunkerque,Team corners Over 3.5,3.5,away,0.717,1000,,unknown,,W,,2026-11-23-corners-TeamcornersOver3.5
+2026-11-23,Greece 1,Asteras Tripolis v Aris (Aris),Asteras Tripolis,Aris,Team corners Over 3.5,3.5,away,0.717,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver3.5
+2026-11-23,Greece 1,Asteras Tripolis v Aris,Asteras Tripolis,Aris,Match corners Over 7.5,7.5,match,0.717,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver7.5
+2026-11-23,Spain 2,Ceuta v Almeria,Ceuta,Almeria,Match corners Over 7.5,7.5,match,0.717,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver7.5
+2026-11-23,Turkey 1,Buyuksehyr v Corum,Buyuksehyr,Corum,Match corners Over 7.5,7.5,match,0.714,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver7.5
+2026-11-23,Spain 2,Ceuta v Almeria (Ceuta),Ceuta,Almeria,Team corners Over 3.5,3.5,home,0.7,1000,,unknown,,W,,2026-11-23-corners-TeamcornersOver3.5
+2026-11-23,Italy 1,Monza v Fiorentina (Monza),Monza,Fiorentina,Team corners Over 3.5,3.5,home,0.667,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver3.5
+2026-11-23,France 2,Nantes v Grenoble,Nantes,Grenoble,Match corners Over 7.5,7.5,match,0.667,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver7.5
+2026-11-23,England PL,Brentford v Everton (Everton),Brentford,Everton,Team corners Over 3.5,3.5,away,0.667,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver3.5
+2026-11-23,France 2,Sochaux v Dunkerque,Sochaux,Dunkerque,Match corners Over 8.5,8.5,match,0.667,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver8.5
+2026-11-23,England PL,Brentford v Everton,Brentford,Everton,Match corners Over 8.5,8.5,match,0.65,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver8.5
+2026-11-23,Italy 1,Monza v Fiorentina,Monza,Fiorentina,Match corners Over 7.5,7.5,match,0.65,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver7.5
+2026-11-23,Spain 1,Levante v Elche,Levante,Elche,Match corners Over 7.5,7.5,match,0.633,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver7.5
+2026-11-23,Greece 1,Asteras Tripolis v Aris,Asteras Tripolis,Aris,Match corners Over 8.5,8.5,match,0.633,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver8.5
+2026-11-23,Greece 1,Asteras Tripolis v Aris (Asteras Tripolis),Asteras Tripolis,Aris,Team corners Over 3.5,3.5,home,0.6,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver3.5
+2026-11-23,England PL,Brentford v Everton (Brentford),Brentford,Everton,Team corners Over 3.5,3.5,home,0.6,1000,,unknown,,W,,2026-11-23-corners-TeamcornersOver3.5
+2026-11-23,Greece 1,Asteras Tripolis v Aris (Aris),Asteras Tripolis,Aris,Team corners Over 4.5,4.5,away,0.6,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver4.5
+2026-11-23,Spain 1,Levante v Elche (Elche),Levante,Elche,Team corners Over 3.5,3.5,away,0.583,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver3.5
+2026-11-23,Spain 2,Ceuta v Almeria,Ceuta,Almeria,Match corners Over 8.5,8.5,match,0.583,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver8.5
+2026-11-23,France 2,Sochaux v Dunkerque (Dunkerque),Sochaux,Dunkerque,Team corners Over 4.5,4.5,away,0.583,1000,,unknown,,W,,2026-11-23-corners-TeamcornersOver4.5
+2026-11-23,Spain 2,Ceuta v Almeria (Ceuta),Ceuta,Almeria,Team corners Over 4.5,4.5,home,0.567,1000,,unknown,,W,,2026-11-23-corners-TeamcornersOver4.5
+2026-11-23,Italy 1,Monza v Fiorentina (Fiorentina),Monza,Fiorentina,Team corners Over 3.5,3.5,away,0.567,1000,,unknown,,W,,2026-11-23-corners-TeamcornersOver3.5
+2026-11-23,France 2,Nantes v Grenoble,Nantes,Grenoble,Match corners Over 8.5,8.5,match,0.567,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver8.5
+2026-11-23,France 2,Nantes v Grenoble (Nantes),Nantes,Grenoble,Team corners Over 4.5,4.5,home,0.55,1000,,unknown,,W,,2026-11-23-corners-TeamcornersOver4.5
+2026-11-23,England PL,Brentford v Everton,Brentford,Everton,Match corners Over 9.5,9.5,match,0.533,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver9.5
+2026-11-23,Italy 1,Monza v Fiorentina (Monza),Monza,Fiorentina,Team corners Over 4.5,4.5,home,0.533,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver4.5
+2026-11-23,Turkey 1,Buyuksehyr v Corum,Buyuksehyr,Corum,Match corners Over 8.5,8.5,match,0.523,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver8.5
+2026-11-23,England PL,Brentford v Everton (Brentford),Brentford,Everton,Team corners Over 4.5,4.5,home,0.517,1000,,unknown,,W,,2026-11-23-corners-TeamcornersOver4.5
+2026-11-23,Greece 1,Asteras Tripolis v Aris,Asteras Tripolis,Aris,Match corners Over 9.5,9.5,match,0.5,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver9.5
+2026-11-23,Italy 1,Monza v Fiorentina,Monza,Fiorentina,Match corners Over 8.5,8.5,match,0.5,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver8.5
+2026-11-23,Turkey 1,Buyuksehyr v Corum (Corum),Buyuksehyr,Corum,Team corners Over 4.5,4.5,away,0.494,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver4.5
+2026-11-23,Turkey 1,Buyuksehyr v Corum (Buyuksehyr),Buyuksehyr,Corum,Team corners Over 4.5,4.5,home,0.489,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver4.5
+2026-11-23,Spain 1,Levante v Elche,Levante,Elche,Match corners Over 8.5,8.5,match,0.483,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver8.5
+2026-11-23,Spain 2,Ceuta v Almeria,Ceuta,Almeria,Match corners Over 9.5,9.5,match,0.483,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver9.5
+2026-11-23,Spain 1,Levante v Elche (Elche),Levante,Elche,Team corners Over 4.5,4.5,away,0.45,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver4.5
+2026-11-23,France 2,Nantes v Grenoble (Nantes),Nantes,Grenoble,Team corners Over 5.5,5.5,home,0.45,1000,,unknown,,W,,2026-11-23-corners-TeamcornersOver5.5
+2026-11-23,England PL,Brentford v Everton,Brentford,Everton,Match corners Over 10.5,10.5,match,0.45,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver10.5
+2026-11-23,France 2,Sochaux v Dunkerque,Sochaux,Dunkerque,Match corners Over 9.5,9.5,match,0.45,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver9.5
+2026-11-23,France 2,Sochaux v Dunkerque (Dunkerque),Sochaux,Dunkerque,Team corners Over 5.5,5.5,away,0.442,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver5.5
+2026-11-23,France 2,Sochaux v Dunkerque (Sochaux),Sochaux,Dunkerque,Team corners Over 4.5,4.5,home,0.442,1000,,unknown,,W,,2026-11-23-corners-TeamcornersOver4.5
+2026-11-23,England PL,Brentford v Everton (Brentford),Brentford,Everton,Team corners Over 5.5,5.5,home,0.433,1000,,unknown,,W,,2026-11-23-corners-TeamcornersOver5.5
+2026-11-23,Spain 1,Levante v Elche,Levante,Elche,Match corners Over 9.5,9.5,match,0.433,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver9.5
+2026-11-23,Turkey 1,Buyuksehyr v Corum (Buyuksehyr),Buyuksehyr,Corum,Team corners Over 5.5,5.5,home,0.423,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver5.5
+2026-11-23,Spain 2,Ceuta v Almeria (Ceuta),Ceuta,Almeria,Team corners Over 5.5,5.5,home,0.417,1000,,unknown,,W,,2026-11-23-corners-TeamcornersOver5.5
+2026-11-23,France 2,Nantes v Grenoble,Nantes,Grenoble,Match corners Over 9.5,9.5,match,0.417,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver9.5
+2026-11-23,Greece 1,Asteras Tripolis v Aris (Aris),Asteras Tripolis,Aris,Team corners Over 5.5,5.5,away,0.417,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver5.5
+2026-11-23,Italy 1,Monza v Fiorentina,Monza,Fiorentina,Match corners Over 9.5,9.5,match,0.4,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver9.5
+2026-11-23,Turkey 1,Buyuksehyr v Corum,Buyuksehyr,Corum,Match corners Over 9.5,9.5,match,0.394,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver9.5
+2026-11-23,France 2,Nantes v Grenoble,Nantes,Grenoble,Match corners Over 10.5,10.5,match,0.383,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver10.5
+2026-11-23,Spain 2,Ceuta v Almeria,Ceuta,Almeria,Match corners Over 10.5,10.5,match,0.383,1000,,unknown,,W,,2026-11-23-corners-MatchcornersOver10.5
+2026-11-23,Spain 1,Levante v Elche (Elche),Levante,Elche,Team corners Over 5.5,5.5,away,0.367,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver5.5
+2026-11-23,Greece 1,Asteras Tripolis v Aris,Asteras Tripolis,Aris,Match corners Over 10.5,10.5,match,0.333,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver10.5
+2026-11-23,Italy 1,Monza v Fiorentina,Monza,Fiorentina,Match corners Over 10.5,10.5,match,0.333,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver10.5
+2026-11-23,Turkey 1,Buyuksehyr v Corum (Corum),Buyuksehyr,Corum,Team corners Over 5.5,5.5,away,0.332,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver5.5
+2026-11-23,Italy 1,Monza v Fiorentina (Monza),Monza,Fiorentina,Team corners Over 5.5,5.5,home,0.317,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver5.5
+2026-11-23,France 2,Sochaux v Dunkerque (Sochaux),Sochaux,Dunkerque,Team corners Over 5.5,5.5,home,0.317,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver5.5
+2026-11-23,France 2,Sochaux v Dunkerque,Sochaux,Dunkerque,Match corners Over 10.5,10.5,match,0.308,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver10.5
+2026-11-23,Spain 1,Levante v Elche,Levante,Elche,Match corners Over 10.5,10.5,match,0.3,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver10.5
+2026-11-23,Turkey 1,Buyuksehyr v Corum,Buyuksehyr,Corum,Match corners Over 10.5,10.5,match,0.253,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver10.5
+2026-11-23,ACCA,ACCA 8 legs,,,Match corners Over 10.5,,,0.0,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver10.5
+2026-11-23,ACCA,ACCA 7 legs,,,Match corners Over 7.5,,,0.074,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver7.5
+2026-11-23,ACCA,ACCA 8 legs,,,Match corners Over 8.5,,,0.011,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver8.5
+2026-11-23,ACCA,ACCA 8 legs,,,Match corners Over 9.5,,,0.002,1000,,,,L,-1000.0,2026-11-23-corners-MatchcornersOver9.5
+2026-11-23,ACCA,ACCA 9 legs,,,Team corners Over 3.5,,,0.019,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver3.5
+2026-11-23,ACCA,ACCA 10 legs,,,Team corners Over 4.5,,,0.001,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver4.5
+2026-11-23,ACCA,ACCA 10 legs,,,Team corners Over 5.5,,,0.0,1000,,,,L,-1000.0,2026-11-23-corners-TeamcornersOver5.5
+2026-11-24,England L1,Blackpool v Leicester,Blackpool,Leicester,Match corners Over 7.5,7.5,match,0.95,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver7.5
+2026-11-25,England Champ,Stoke v Millwall,Stoke,Millwall,Match corners Over 7.5,7.5,match,0.883,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver7.5
+2026-11-24,England L1,Bromley v Wycombe,Bromley,Wycombe,Match corners Over 7.5,7.5,match,0.883,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver7.5
+2026-11-24,Italy 2,Cesena v Ascoli (Ascoli),Cesena,Ascoli,Team corners Over 3.5,3.5,away,0.875,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver3.5
+2026-11-24,England L1,Bromley v Wycombe (Wycombe),Bromley,Wycombe,Team corners Over 3.5,3.5,away,0.867,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver3.5
+2026-11-24,Scotland Prem,Rangers v Aberdeen,Rangers,Aberdeen,Match corners Over 7.5,7.5,match,0.867,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver7.5
+2026-11-24,Scotland Prem,Hibernian v Dundee,Hibernian,Dundee,Match corners Over 7.5,7.5,match,0.867,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver7.5
+2026-11-24,England Champ,Cardiff v Preston (Cardiff),Cardiff,Preston,Team corners Over 3.5,3.5,home,0.867,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver3.5
+2026-11-25,England Natl,Boreham Wood v Aldershot (Boreham Wood),Boreham Wood,Aldershot,Team corners Over 3.5,3.5,home,0.861,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver3.5
+2026-11-24,Italy 2,Benevento v Empoli,Benevento,Empoli,Match corners Over 7.5,7.5,match,0.858,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver7.5
+2026-11-24,England L2,Crawley Town v Barnet (Barnet),Crawley Town,Barnet,Team corners Over 3.5,3.5,away,0.85,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver3.5
+2026-11-24,England L1,Blackpool v Leicester,Blackpool,Leicester,Match corners Over 8.5,8.5,match,0.85,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver8.5
+2026-11-24,England Natl,Boston Utd v Barrow,Boston Utd,Barrow,Match corners Over 7.5,7.5,match,0.844,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver7.5
+2026-11-24,Scotland Prem,Rangers v Aberdeen (Rangers),Rangers,Aberdeen,Team corners Over 3.5,3.5,home,0.833,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver3.5
+2026-11-24,Italy 2,Vicenza v Carrarese (Vicenza),Vicenza,Carrarese,Team corners Over 3.5,3.5,home,0.833,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver3.5
+2026-11-24,England L1,Bromley v Wycombe,Bromley,Wycombe,Match corners Over 8.5,8.5,match,0.833,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver8.5
+2026-11-24,England Champ,Cardiff v Preston,Cardiff,Preston,Match corners Over 7.5,7.5,match,0.833,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver7.5
+2026-11-24,England Champ,Wolves v Derby,Wolves,Derby,Match corners Over 7.5,7.5,match,0.833,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver7.5
+2026-11-25,England Champ,Bolton v West Brom,Bolton,West Brom,Match corners Over 7.5,7.5,match,0.833,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver7.5
+2026-11-24,England Natl,Scunthorpe v Gateshead (Scunthorpe),Scunthorpe,Gateshead,Team corners Over 3.5,3.5,home,0.824,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver3.5
+2026-11-24,England Natl,Forest Green v Southend (Southend),Forest Green,Southend,Team corners Over 3.5,3.5,away,0.817,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver3.5
+2026-11-24,England L1,Bradford v Barnsley (Bradford),Bradford,Barnsley,Team corners Over 3.5,3.5,home,0.8,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver3.5
+2026-11-24,Scotland Prem,Rangers v Aberdeen,Rangers,Aberdeen,Match corners Over 8.5,8.5,match,0.783,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver8.5
+2026-11-24,England Champ,Cardiff v Preston (Cardiff),Cardiff,Preston,Team corners Over 4.5,4.5,home,0.767,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver4.5
+2026-11-24,Italy 2,Cesena v Ascoli (Ascoli),Cesena,Ascoli,Team corners Over 4.5,4.5,away,0.758,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver4.5
+2026-11-24,England Natl,Forest Green v Southend,Forest Green,Southend,Match corners Over 8.5,8.5,match,0.756,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver8.5
+2026-11-24,England L1,Blackpool v Leicester,Blackpool,Leicester,Match corners Over 9.5,9.5,match,0.75,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver9.5
+2026-11-24,England L1,Bradford v Barnsley,Bradford,Barnsley,Match corners Over 8.5,8.5,match,0.75,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver8.5
+2026-11-24,England Natl,Carlisle v Tamworth,Carlisle,Tamworth,Match corners Over 8.5,8.5,match,0.743,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver8.5
+2026-11-24,Scotland Prem,Hibernian v Dundee,Hibernian,Dundee,Match corners Over 8.5,8.5,match,0.733,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver8.5
+2026-11-24,England Champ,Portsmouth v West Ham,Portsmouth,West Ham,Match corners Over 8.5,8.5,match,0.733,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver8.5
+2026-11-24,England Champ,Cardiff v Preston,Cardiff,Preston,Match corners Over 8.5,8.5,match,0.717,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver8.5
+2026-11-24,Italy 2,Benevento v Empoli,Benevento,Empoli,Match corners Over 8.5,8.5,match,0.717,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver8.5
+2026-11-24,England L1,Bromley v Wycombe,Bromley,Wycombe,Match corners Over 9.5,9.5,match,0.717,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver9.5
+2026-11-24,Scotland Prem,Rangers v Aberdeen (Rangers),Rangers,Aberdeen,Team corners Over 4.5,4.5,home,0.717,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver4.5
+2026-11-24,England L1,Bromley v Wycombe (Wycombe),Bromley,Wycombe,Team corners Over 4.5,4.5,away,0.7,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver4.5
+2026-11-24,Scotland Prem,Rangers v Aberdeen,Rangers,Aberdeen,Match corners Over 9.5,9.5,match,0.7,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver9.5
+2026-11-25,England Natl,Boreham Wood v Aldershot (Boreham Wood),Boreham Wood,Aldershot,Team corners Over 4.5,4.5,home,0.694,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver4.5
+2026-11-24,England L1,Bradford v Barnsley,Bradford,Barnsley,Match corners Over 9.5,9.5,match,0.683,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver9.5
+2026-11-24,England L1,Blackpool v Leicester (Leicester),Blackpool,Leicester,Team corners Over 4.5,4.5,away,0.683,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver4.5
+2026-11-24,England L2,Crawley Town v Barnet (Barnet),Crawley Town,Barnet,Team corners Over 4.5,4.5,away,0.683,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver4.5
+2026-11-24,England Champ,Sheffield United v Southampton (Southampton),Sheffield United,Southampton,Team corners Over 4.5,4.5,away,0.683,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver4.5
+2026-11-24,England L1,Blackpool v Leicester,Blackpool,Leicester,Match corners Over 10.5,10.5,match,0.683,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver10.5
+2026-11-24,Italy 2,Benevento v Empoli,Benevento,Empoli,Match corners Over 9.5,9.5,match,0.667,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver9.5
+2026-11-24,Scotland Prem,Rangers v Aberdeen (Rangers),Rangers,Aberdeen,Team corners Over 5.5,5.5,home,0.667,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver5.5
+2026-11-24,England L1,Bradford v Barnsley (Bradford),Bradford,Barnsley,Team corners Over 4.5,4.5,home,0.667,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver4.5
+2026-11-24,England L1,Blackpool v Leicester (Blackpool),Blackpool,Leicester,Team corners Over 4.5,4.5,home,0.667,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver4.5
+2026-11-24,England Champ,Portsmouth v West Ham,Portsmouth,West Ham,Match corners Over 9.5,9.5,match,0.667,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver9.5
+2026-11-24,England Champ,Cardiff v Preston (Cardiff),Cardiff,Preston,Team corners Over 5.5,5.5,home,0.65,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver5.5
+2026-11-24,England L2,Port Vale v Northampton,Port Vale,Northampton,Match corners Over 9.5,9.5,match,0.633,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver9.5
+2026-11-24,England Champ,Cardiff v Preston,Cardiff,Preston,Match corners Over 9.5,9.5,match,0.633,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver9.5
+2026-11-24,England L1,Bradford v Barnsley,Bradford,Barnsley,Match corners Over 10.5,10.5,match,0.633,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver10.5
+2026-11-24,England Natl,Boston Utd v Barrow,Boston Utd,Barrow,Match corners Over 9.5,9.5,match,0.633,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver9.5
+2026-11-24,England Natl,Woking v Worthing,Woking,Worthing,Match corners Over 9.5,9.5,match,0.631,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver9.5
+2026-11-24,Scotland Prem,Rangers v Aberdeen,Rangers,Aberdeen,Match corners Over 10.5,10.5,match,0.583,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver10.5
+2026-11-24,England Champ,Cardiff v Preston,Cardiff,Preston,Match corners Over 10.5,10.5,match,0.583,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver10.5
+2026-11-24,England Natl,Woking v Worthing,Woking,Worthing,Match corners Over 10.5,10.5,match,0.572,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver10.5
+2026-11-24,Scotland Prem,Hibernian v Dundee,Hibernian,Dundee,Match corners Over 10.5,10.5,match,0.567,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver10.5
+2026-11-25,England Champ,Stoke v Millwall,Stoke,Millwall,Match corners Over 10.5,10.5,match,0.567,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver10.5
+2026-11-25,England Natl,Boreham Wood v Aldershot (Boreham Wood),Boreham Wood,Aldershot,Team corners Over 5.5,5.5,home,0.556,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver5.5
+2026-11-24,England L1,Blackpool v Leicester (Leicester),Blackpool,Leicester,Team corners Over 5.5,5.5,away,0.55,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver5.5
+2026-11-25,England Champ,Burnley v Birmingham (Birmingham),Burnley,Birmingham,Team corners Over 5.5,5.5,away,0.55,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver5.5
+2026-11-24,England L2,Crawley Town v Barnet (Barnet),Crawley Town,Barnet,Team corners Over 5.5,5.5,away,0.55,1000,,unknown,,W,,2026-11-24-corners-TeamcornersOver5.5
+2026-11-24,England L1,Bradford v Barnsley (Bradford),Bradford,Barnsley,Team corners Over 5.5,5.5,home,0.55,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver5.5
+2026-11-24,England Natl,Boston Utd v Barrow (Barrow),Boston Utd,Barrow,Team corners Over 5.5,5.5,away,0.539,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver5.5
+2026-11-24,England Natl,Boston Utd v Barrow,Boston Utd,Barrow,Match corners Over 10.5,10.5,match,0.533,1000,,unknown,,W,,2026-11-24-corners-MatchcornersOver10.5
+2026-11-24,England Champ,Portsmouth v West Ham,Portsmouth,West Ham,Match corners Over 10.5,10.5,match,0.533,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver10.5
+2026-11-24,England L1,Blackpool v Leicester (Blackpool),Blackpool,Leicester,Team corners Over 5.5,5.5,home,0.533,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver5.5
+2026-11-24,England L2,Port Vale v Northampton (Northampton),Port Vale,Northampton,Team corners Over 5.5,5.5,away,0.517,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver5.5
+2026-11-24,England Natl,Carlisle v Tamworth,Carlisle,Tamworth,Match corners Over 10.5,10.5,match,0.516,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver10.5
+2026-11-24,ACCA,ACCA 10 legs,,,Match corners Over 10.5,,,0.004,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver10.5
+2026-11-24,ACCA,ACCA 10 legs,,,Match corners Over 7.5,,,0.233,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver7.5
+2026-11-24,ACCA,ACCA 10 legs,,,Match corners Over 8.5,,,0.065,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver8.5
+2026-11-24,ACCA,ACCA 10 legs,,,Match corners Over 9.5,,,0.018,1000,,,,L,-1000,2026-11-24-corners-MatchcornersOver9.5
+2026-11-24,ACCA,ACCA 10 legs,,,Team corners Over 3.5,,,0.18,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver3.5
+2026-11-24,ACCA,ACCA 10 legs,,,Team corners Over 4.5,,,0.029,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver4.5
+2026-11-24,ACCA,ACCA 10 legs,,,Team corners Over 5.5,,,0.003,1000,,,,L,-1000,2026-11-24-corners-TeamcornersOver5.5
+2026-11-25,England Natl,Hartlepool v Solihull,Hartlepool,Solihull,Match corners Over 7.5,7.5,match,0.806,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver7.5
+2026-11-25,England Champ,Burnley v Birmingham,Burnley,Birmingham,Match corners Over 7.5,7.5,match,0.783,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver7.5
+2026-11-25,England Champ,Bolton v West Brom (West Brom),Bolton,West Brom,Team corners Over 3.5,3.5,away,0.767,1000,,unknown,,W,,2026-11-25-corners-TeamcornersOver3.5
+2026-11-25,Italy 2,Padova v Sampdoria,Padova,Sampdoria,Match corners Over 7.5,7.5,match,0.767,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver7.5
+2026-11-25,England Champ,Stoke v Millwall (Stoke),Stoke,Millwall,Team corners Over 3.5,3.5,home,0.767,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver3.5
+2026-11-25,England Natl,Harrogate v Kidderminster,Harrogate,Kidderminster,Match corners Over 7.5,7.5,match,0.75,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver7.5
+2026-11-25,England Natl,Hartlepool v Solihull (Hartlepool),Hartlepool,Solihull,Team corners Over 3.5,3.5,home,0.75,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver3.5
+2026-11-26,England L1,Doncaster v Huddersfield (Huddersfield),Doncaster,Huddersfield,Team corners Over 3.5,3.5,away,0.75,1000,,,,,,2026-11-25-corners-TeamcornersOver3.5
+2026-11-25,Italy 2,Padova v Sampdoria (Sampdoria),Padova,Sampdoria,Team corners Over 3.5,3.5,away,0.75,1000,,unknown,,W,,2026-11-25-corners-TeamcornersOver3.5
+2026-11-26,England L1,Doncaster v Huddersfield,Doncaster,Huddersfield,Match corners Over 7.5,7.5,match,0.733,1000,,,,,,2026-11-25-corners-MatchcornersOver7.5
+2026-11-25,England Champ,Watford v Blackburn (Blackburn),Watford,Blackburn,Team corners Over 3.5,3.5,away,0.733,1000,,unknown,,W,,2026-11-25-corners-TeamcornersOver3.5
+2026-11-25,England Natl,Harrogate v Kidderminster,Harrogate,Kidderminster,Match corners Over 8.5,8.5,match,0.717,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver8.5
+2026-11-25,England Champ,Burnley v Birmingham (Birmingham),Burnley,Birmingham,Team corners Over 3.5,3.5,away,0.717,1000,,unknown,,W,,2026-11-25-corners-TeamcornersOver3.5
+2026-11-25,England Champ,Bolton v West Brom (Bolton),Bolton,West Brom,Team corners Over 3.5,3.5,home,0.7,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver3.5
+2026-11-25,England Champ,Stoke v Millwall,Stoke,Millwall,Match corners Over 8.5,8.5,match,0.7,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver8.5
+2026-11-25,England Natl,Harrogate v Kidderminster (Harrogate),Harrogate,Kidderminster,Team corners Over 3.5,3.5,home,0.694,1000,,unknown,,W,,2026-11-25-corners-TeamcornersOver3.5
+2026-11-25,England Natl,Boreham Wood v Aldershot,Boreham Wood,Aldershot,Match corners Over 7.5,7.5,match,0.694,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver7.5
+2026-11-25,England Champ,Watford v Blackburn,Watford,Blackburn,Match corners Over 7.5,7.5,match,0.683,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver7.5
+2026-11-25,England Champ,Bolton v West Brom,Bolton,West Brom,Match corners Over 8.5,8.5,match,0.667,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver8.5
+2026-11-25,England Champ,Stoke v Millwall (Stoke),Stoke,Millwall,Team corners Over 4.5,4.5,home,0.65,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver4.5
+2026-11-25,England Natl,Boreham Wood v Aldershot,Boreham Wood,Aldershot,Match corners Over 8.5,8.5,match,0.639,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver8.5
+2026-11-25,Italy 2,Cremonese v Avellino,Cremonese,Avellino,Match corners Over 7.5,7.5,match,0.633,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver7.5
+2026-11-25,England Champ,Burnley v Birmingham (Birmingham),Burnley,Birmingham,Team corners Over 4.5,4.5,away,0.633,1000,,unknown,,W,,2026-11-25-corners-TeamcornersOver4.5
+2026-11-25,Italy 2,Padova v Sampdoria (Sampdoria),Padova,Sampdoria,Team corners Over 4.5,4.5,away,0.617,1000,,unknown,,W,,2026-11-25-corners-TeamcornersOver4.5
+2026-11-25,Italy 2,Padova v Sampdoria,Padova,Sampdoria,Match corners Over 8.5,8.5,match,0.617,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver8.5
+2026-11-25,England Champ,Watford v Blackburn,Watford,Blackburn,Match corners Over 8.5,8.5,match,0.617,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver8.5
+2026-11-25,England Champ,Stoke v Millwall,Stoke,Millwall,Match corners Over 9.5,9.5,match,0.617,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver9.5
+2026-11-25,England Champ,Bolton v West Brom,Bolton,West Brom,Match corners Over 9.5,9.5,match,0.617,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver9.5
+2026-11-25,England Natl,Hartlepool v Solihull,Hartlepool,Solihull,Match corners Over 8.5,8.5,match,0.611,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver8.5
+2026-11-25,England Champ,Bolton v West Brom (Bolton),Bolton,West Brom,Team corners Over 4.5,4.5,home,0.6,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver4.5
+2026-11-25,England Champ,Burnley v Birmingham,Burnley,Birmingham,Match corners Over 8.5,8.5,match,0.6,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver8.5
+2026-11-25,England Champ,Stoke v Millwall (Millwall),Stoke,Millwall,Team corners Over 4.5,4.5,away,0.583,1000,,unknown,,W,,2026-11-25-corners-TeamcornersOver4.5
+2026-11-26,England L1,Doncaster v Huddersfield (Huddersfield),Doncaster,Huddersfield,Team corners Over 4.5,4.5,away,0.583,1000,,,,,,2026-11-25-corners-TeamcornersOver4.5
+2026-11-25,England Natl,Hartlepool v Solihull (Hartlepool),Hartlepool,Solihull,Team corners Over 4.5,4.5,home,0.583,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver4.5
+2026-11-26,England L1,Doncaster v Huddersfield,Doncaster,Huddersfield,Match corners Over 8.5,8.5,match,0.567,1000,,,,,,2026-11-25-corners-MatchcornersOver8.5
+2026-11-25,England Natl,Hartlepool v Solihull (Solihull),Hartlepool,Solihull,Team corners Over 4.5,4.5,away,0.556,1000,,unknown,,W,,2026-11-25-corners-TeamcornersOver4.5
+2026-11-25,England Champ,Watford v Blackburn,Watford,Blackburn,Match corners Over 9.5,9.5,match,0.55,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver9.5
+2026-11-25,England Champ,Watford v Blackburn (Blackburn),Watford,Blackburn,Team corners Over 4.5,4.5,away,0.55,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver4.5
+2026-11-25,England Natl,Harrogate v Kidderminster,Harrogate,Kidderminster,Match corners Over 9.5,9.5,match,0.55,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver9.5
+2026-11-25,Italy 2,Cremonese v Avellino,Cremonese,Avellino,Match corners Over 8.5,8.5,match,0.533,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver8.5
+2026-11-25,Italy 2,Padova v Sampdoria,Padova,Sampdoria,Match corners Over 9.5,9.5,match,0.517,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver9.5
+2026-11-25,England Champ,Stoke v Millwall (Millwall),Stoke,Millwall,Team corners Over 5.5,5.5,away,0.483,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver5.5
+2026-11-25,England Champ,Bolton v West Brom,Bolton,West Brom,Match corners Over 10.5,10.5,match,0.483,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver10.5
+2026-11-25,England Champ,Burnley v Birmingham,Burnley,Birmingham,Match corners Over 9.5,9.5,match,0.483,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver9.5
+2026-11-25,England Natl,Hartlepool v Solihull,Hartlepool,Solihull,Match corners Over 9.5,9.5,match,0.472,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver9.5
+2026-11-25,England Champ,Watford v Blackburn,Watford,Blackburn,Match corners Over 10.5,10.5,match,0.467,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver10.5
+2026-11-25,Italy 2,Cremonese v Avellino,Cremonese,Avellino,Match corners Over 9.5,9.5,match,0.467,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver9.5
+2026-11-25,England Champ,Stoke v Millwall (Stoke),Stoke,Millwall,Team corners Over 5.5,5.5,home,0.467,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver5.5
+2026-11-26,England L1,Doncaster v Huddersfield,Doncaster,Huddersfield,Match corners Over 9.5,9.5,match,0.467,1000,,,,,,2026-11-25-corners-MatchcornersOver9.5
+2026-11-26,England L1,Doncaster v Huddersfield (Huddersfield),Doncaster,Huddersfield,Team corners Over 5.5,5.5,away,0.45,1000,,,,,,2026-11-25-corners-TeamcornersOver5.5
+2026-11-25,England Natl,Boreham Wood v Aldershot,Boreham Wood,Aldershot,Match corners Over 9.5,9.5,match,0.444,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver9.5
+2026-11-25,England Natl,Harrogate v Kidderminster (Harrogate),Harrogate,Kidderminster,Team corners Over 5.5,5.5,home,0.439,1000,,unknown,,W,,2026-11-25-corners-TeamcornersOver5.5
+2026-11-25,Italy 2,Padova v Sampdoria,Padova,Sampdoria,Match corners Over 10.5,10.5,match,0.433,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver10.5
+2026-11-25,Italy 2,Padova v Sampdoria (Sampdoria),Padova,Sampdoria,Team corners Over 5.5,5.5,away,0.417,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver5.5
+2026-11-25,England Champ,Watford v Blackburn (Blackburn),Watford,Blackburn,Team corners Over 5.5,5.5,away,0.417,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver5.5
+2026-11-25,England Champ,Bolton v West Brom (West Brom),Bolton,West Brom,Team corners Over 5.5,5.5,away,0.4,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver5.5
+2026-11-25,England Champ,Bolton v West Brom (Bolton),Bolton,West Brom,Team corners Over 5.5,5.5,home,0.4,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver5.5
+2026-11-25,England Champ,Burnley v Birmingham,Burnley,Birmingham,Match corners Over 10.5,10.5,match,0.367,1000,,unknown,,W,,2026-11-25-corners-MatchcornersOver10.5
+2026-11-25,England Natl,Boreham Wood v Aldershot,Boreham Wood,Aldershot,Match corners Over 10.5,10.5,match,0.361,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver10.5
+2026-11-25,England Natl,Hartlepool v Solihull,Hartlepool,Solihull,Match corners Over 10.5,10.5,match,0.361,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver10.5
+2026-11-25,Italy 2,Mantova v Arezzo,Mantova,Arezzo,Match corners Over 10.5,10.5,match,0.35,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver10.5
+2026-11-25,Italy 2,Cremonese v Avellino,Cremonese,Avellino,Match corners Over 10.5,10.5,match,0.333,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver10.5
+2026-11-25,England Natl,Harrogate v Kidderminster,Harrogate,Kidderminster,Match corners Over 10.5,10.5,match,0.328,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver10.5
+2026-11-25,ACCA,ACCA 9 legs,,,Match corners Over 10.5,,,0.0,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver10.5
+2026-11-25,ACCA,ACCA 8 legs,,,Match corners Over 7.5,,,0.08,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver7.5
+2026-11-25,ACCA,ACCA 10 legs,,,Match corners Over 8.5,,,0.009,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver8.5
+2026-11-25,ACCA,ACCA 10 legs,,,Match corners Over 9.5,,,0.001,1000,,,,L,-1000,2026-11-25-corners-MatchcornersOver9.5
+2026-11-25,ACCA,ACCA 9 legs,,,Team corners Over 3.5,,,0.063,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver3.5
+2026-11-25,ACCA,ACCA 9 legs,,,Team corners Over 4.5,,,0.009,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver4.5
+2026-11-25,ACCA,ACCA 8 legs,,,Team corners Over 5.5,,,0.001,1000,,,,L,-1000,2026-11-25-corners-TeamcornersOver5.5
+2026-11-26,England L1,Doncaster v Huddersfield (Doncaster),Doncaster,Huddersfield,Team corners Over 3.5,3.5,home,0.533,1000,,,,,,
+2026-11-26,England L1,Doncaster v Huddersfield (Doncaster),Doncaster,Huddersfield,Team corners Over 4.5,4.5,home,0.383,1000,,,,,,
+2026-11-26,England L1,Doncaster v Huddersfield,Doncaster,Huddersfield,Match corners Over 10.5,10.5,match,0.267,1000,,,,,,
+2026-11-26,England L1,Doncaster v Huddersfield (Doncaster),Doncaster,Huddersfield,Team corners Over 5.5,5.5,home,0.25,1000,,,,,,
