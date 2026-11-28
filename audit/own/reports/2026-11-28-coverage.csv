@@ -1,0 +1,566 @@
+league,match,status
+usa/mls,Charlotte v Chicago Fire,bid
+usa/mls,Houston Dynamo v San Jose Earthquakes,bid
+usa/mls,Philadelphia Union v New England Revolution,bid
+england/premier-league,Leeds v Coventry,bid
+england/premier-league,Manchester Utd v Brentford,bid
+england/premier-league,Ipswich v Aston Villa,bid
+spain/laliga,Malaga v Ath Bilbao,bid
+spain/laliga,Elche v Atl. Madrid,bid
+spain/laliga,Real Madrid v Alaves,bid
+germany/bundesliga,Stuttgart v Eintracht Frankfurt,bid
+italy/serie-a,Torino v Lazio,bid
+italy/serie-a,Inter v Genoa,bid
+france/ligue-1,Angers v Lens,bid
+france/ligue-1,Le Havre v Strasbourg,bid
+france/ligue-1,Le Mans v Lille,bid
+france/ligue-1,Nice v Troyes,bid
+france/ligue-1,PSG v Lorient,bid
+netherlands/eredivisie,Excelsior v Telstar,bid
+netherlands/eredivisie,PSV v G.A. Eagles,bid
+netherlands/eredivisie,Cambuur v Sparta Rotterdam,bid
+portugal/liga-portugal,Arouca v Rio Ave,bid
+portugal/liga-portugal,Moreirense v Santa Clara,bid
+portugal/liga-portugal,Academico Viseu v Alverca,bid
+portugal/liga-portugal,Vitoria Guimaraes v Estrela,bid
+turkey/super-lig,Gaziantep v Amedspor,bid
+france/coupe-de-france,Biesheim v Besancon,bid
+france/coupe-de-france,Feurs v Annecy,bid
+france/coupe-de-france,La Roche v Chateaubriant,bid
+france/coupe-de-france,Bourg en Bresse v Thionville,bid
+france/coupe-de-france,Chambly v Avranches,bid
+france/coupe-de-france,Nimes v Grenoble,bid
+france/coupe-de-france,Saint-Pryve v Selongey,bid
+france/coupe-de-france,US Castanet v Pau FC,bid
+france/coupe-de-france,St Etienne v Villefranche,bid
+france/coupe-de-france,Vannes v Concarneau,bid
+africa/caf-champions-league,Esperance Tunis v Wiliete,bid
+africa/caf-champions-league,Pyramids v Maghreb Fez,SKIPPED: no score grid
+africa/caf-champions-league,Zamalek v Club Africain,bid
+africa/caf-champions-league,Berkane v Colombe,bid
+africa/caf-confederation-cup,FAR Rabat v Durban City,bid
+africa/caf-confederation-cup,Raja Casablanca v Kara,bid
+andorra/primera-divisio,Esperanca v FC Rangers,bid
+armenia/premier-league,Noah v BKMA,bid
+austria/bundesliga,Austria Vienna v Wolfsberger AC,bid
+austria/bundesliga,A. Lustenau v SK Rapid,bid
+austria/2-liga,BW Linz v Sturm Graz II,bid
+azerbaijan/premier-league,Sabah FC v Araz,bid
+bahrain/premier-league,Aali Club v Al Riffa,bid
+bahrain/premier-league,Sitra v Al Ahli Manama,bid
+belgium/jupiler-pro-league,Westerlo v RAAL La Louviere,bid
+belgium/jupiler-pro-league,Cercle Brugge KSV v KV Mechelen,bid
+belgium/jupiler-pro-league,Charleroi v Beveren,bid
+belgium/jupiler-pro-league,Lommel SK v Waregem,bid
+belgium/challenger-pro-league,Club Brugge KV U23 v K. Lierse S.K.,bid
+belgium/challenger-pro-league,Patro Eisden v Gent U23,bid
+belgium/challenger-pro-league,Sporting Lokeren v Beerschot VA,bid
+bolivia/division-profesional,GV San Jose v Real Potosi,bid
+bolivia/division-profesional,Guabira v Universitario de Vinto,bid
+bosnia-and-herzegovina/wwin-liga-bih,Velez Mostar v Zeljeznicar,bid
+bosnia-and-herzegovina/wwin-liga-bih,Siroki Brijeg v Zrinjski,bid
+bulgaria/efbet-league,Cherno More v Botev Plovdiv,bid
+chile/liga-de-primera,Coquimbo v Limache,bid
+chile/liga-de-ascenso,Magallanes v San Marcos de Arica,bid
+colombia/primera-b,Quindio v Boca Juniors,bid
+croatia/hnl,Osijek v Rijeka,bid
+cyprus/cyprus-league,Anorthosis v Karmiotissa,bid
+cyprus/cyprus-league,APOEL v Krasava,bid
+czech-republic/chance-liga,Hradec Kralove v Bohemians,bid
+ecuador/liga-pro,U. Catolica v Ind. del Valle,bid
+ecuador/liga-pro,Macara v LDU Quito,bid
+ecuador/liga-pro,Barcelona SC v Aucas,bid
+el-salvador/primera-division,Aguila v Inter Santa Tecla,bid
+england/championship,Birmingham v Bolton,bid
+england/championship,Derby v Watford,bid
+england/championship,Millwall v Burnley,bid
+england/championship,QPR v Sheffield Utd,bid
+england/championship,West Brom v Bristol City,bid
+england/championship,West Ham v Stoke,bid
+england/championship,Wrexham v Portsmouth,bid
+england/league-one,AFC Wimbledon v Barnsley,SKIPPED: under 10 past games for a team
+england/league-one,Bromley v Burton,SKIPPED: under 10 past games for a team
+england/league-one,Leicester v Mansfield,SKIPPED: under 10 past games for a team
+england/league-one,Luton v Oxford Utd,bid
+england/league-one,Sheffield Wed v Reading,SKIPPED: under 10 past games for a team
+england/league-one,Stevenage v Blackpool,SKIPPED: under 10 past games for a team
+england/league-one,Stockport County v Leyton Orient,SKIPPED: under 10 past games for a team
+england/league-one,Wigan v Plymouth,SKIPPED: under 10 past games for a team
+england/league-one,Wycombe v Bradford City,SKIPPED: under 10 past games for a team
+albania/abissnet-superiore,Vllaznia v Laci,SKIPPED: no prices posted yet
+antigua-barbuda/abfa-premier-league,Freemansville v Greenbay Hoppers,SKIPPED: no prices posted yet
+aruba/division-di-honor,Deportivo Nacional v Sporting,SKIPPED: no prices posted yet
+belgium/national-division-1-acff,St. Liege U23 v OC Charleroi,SKIPPED: no prices posted yet
+belgium/national-division-1-acff,Flenu v Habay La Neuve,SKIPPED: no prices posted yet
+belgium/national-division-1-acff,Meux v Renaissance Mons,SKIPPED: no prices posted yet
+belgium/national-division-1-acff,RWDM Brussels v Onhaye,SKIPPED: no prices posted yet
+belgium/national-division-1-acff,Union Rochefortoise v Royal Union SG 2,SKIPPED: no prices posted yet
+belgium/national-division-1-vv,Heist v SK Roeselare,SKIPPED: no prices posted yet
+belgium/national-division-1-vv,Lyra-Lierse v Tienen,SKIPPED: no prices posted yet
+belgium/national-division-1-vv,Thes Sport v Merelbeke,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-acff,La Calamine v Namur,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-acff,Richelle Utd. v Hutoise,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-acff,Stade Mouscronnois v Jette,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-vfv-a,Waregem 2 v Ninove,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-vfv-a,Torhout v Oostkamp,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-vfv-a,KRC Gent v Kalken,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-vfv-a,Petegem v Eendracht Aalst,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-vfv-b,Antwerp B v St. Truiden 2,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-vfv-b,Hades v Eendr. Termien,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-vfv-b,Bocholter v Boom,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-vfv-b,KRC Mechelen v De Kempen,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-vfv-b,Nijlen v Wilrijk,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-vfv-b,Overijse v Cappellen,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-vfv-b,Wellen v Tongeren,SKIPPED: no prices posted yet
+belgium/second-amateur-division-group-vfv-b,Rotselaar v Diegem,SKIPPED: no prices posted yet
+belgium/1st-national-women,Mechelen W v Herk Sport Hasselt W,SKIPPED: no prices posted yet
+belgium/1st-national-women,KFC Damme W v Club Brugge II W,SKIPPED: no prices posted yet
+belgium/1st-national-women,Mons W v RSC Anderlecht II W,SKIPPED: no prices posted yet
+benin/ligue-1,ASPAC v AS Sobemap,SKIPPED: no prices posted yet
+benin/ligue-1,Buffles du Borgou v ASVO,SKIPPED: no prices posted yet
+benin/ligue-1,Djeffa v Damissa,SKIPPED: no prices posted yet
+benin/ligue-1,Dynamo Abomey v Dragons,SKIPPED: no prices posted yet
+benin/ligue-1,Espoir v Hodio,SKIPPED: no prices posted yet
+botswana/premier-league,Extension Gunners v Tonota,SKIPPED: no prices posted yet
+brazil/carioca-b1,Niteroiense v Serrano FC,SKIPPED: no prices posted yet
+brazil/gaucho-3,Real SC v Futvida,SKIPPED: no prices posted yet
+brazil/sergipano-3,Atletico Central v Forca Jovem Aquidaba,SKIPPED: no prices posted yet
+brazil/sergipano-3,Propria v Botafogo ASF,SKIPPED: no prices posted yet
+brazil/sergipano-3,Riachao v Sete de Junho,SKIPPED: no prices posted yet
+brazil/carioca-u20,Vasco U20 v Botafogo U20,SKIPPED: no prices posted yet
+brazil/pernambucano-u20,Sport Recife U20 v Santa Cruz U20,SKIPPED: no prices posted yet
+brazil/copinha-women,Corinthians U20 W v Atletico-MG U20 W,SKIPPED: no prices posted yet
+brazil/copinha-women,Sport Recife U20 W v Botafogo U20 W,SKIPPED: no prices posted yet
+brazil/pernambucano-women,Ibis W v America PE W,SKIPPED: no prices posted yet
+brazil/pernambucano-women,Sport Recife W v Ipojuca W,SKIPPED: no prices posted yet
+brazil/potiguar-women,Gramore W v Potiguar de Mossoró W,SKIPPED: no prices posted yet
+brazil/sergipano-women,Forca Jovem Aquidaba W v Falcon W,SKIPPED: no prices posted yet
+brazil/sergipano-women,Lagarto W v Atletico Central W,SKIPPED: no prices posted yet
+brazil/copa-paulista-women,Santos W v Mauaense W,SKIPPED: no prices posted yet
+brazil/copa-paulista-women,Taubate W v Sao Jose W,SKIPPED: no prices posted yet
+burkina-faso/premier-league,ASFA Yennega v Maya,SKIPPED: no prices posted yet
+burkina-faso/premier-league,ASF Dioulasso v AS Douanes,SKIPPED: no prices posted yet
+burkina-faso/premier-league,Majestic v Rahimo,SKIPPED: no prices posted yet
+burkina-faso/premier-league,US Comoe v Sporting Cascades,SKIPPED: no prices posted yet
+cameroon/elite-one,Unisport Bafang v Gazelle,SKIPPED: no prices posted yet
+chile/segunda-division,Lota Schwager v Real San Joaquin,SKIPPED: no prices posted yet
+chile/segunda-division,Osorno v Colchagua,SKIPPED: no prices posted yet
+chile/segunda-division,Dep. Linares v Brujas Salamanca,SKIPPED: no prices posted yet
+dominican-republic/ldf,Cibao v Vega Real,SKIPPED: no prices posted yet
+england/league-two,Colchester v York City,SKIPPED: under 10 past games for a team
+england/league-two,Crewe v Grimsby,SKIPPED: under 10 past games for a team
+england/league-two,Fleetwood v Accrington,SKIPPED: under 10 past games for a team
+england/league-two,Port Vale v Newport,SKIPPED: under 10 past games for a team
+england/league-two,Rochdale v Barnet,SKIPPED: under 10 past games for a team
+england/league-two,Rotherham v Oldham,SKIPPED: under 10 past games for a team
+england/league-two,Salford v Gillingham,SKIPPED: under 10 past games for a team
+england/league-two,Shrewsbury v Cheltenham,SKIPPED: under 10 past games for a team
+england/league-two,Swindon v Chesterfield,SKIPPED: under 10 past games for a team
+england/league-two,Walsall v Northampton,SKIPPED: under 10 past games for a team
+england/national-league,Altrincham v Worthing,SKIPPED: under 10 past games for a team
+england/national-league,Boreham Wood v Gateshead,SKIPPED: no score grid
+england/national-league,Boston Utd v Kidderminster,SKIPPED: under 10 past games for a team
+england/national-league,Carlisle v Sutton,SKIPPED: under 10 past games for a team
+england/national-league,Eastleigh v FC Halifax,SKIPPED: under 10 past games for a team
+england/national-league,Forest Green v Tamworth,SKIPPED: no score grid
+england/national-league,Hornchurch v Solihull Moors,SKIPPED: under 10 past games for a team
+england/national-league,Hartlepool v Southend,SKIPPED: under 10 past games for a team
+england/national-league-north,AFC Telford v South Shields,SKIPPED: no score grid
+england/national-league-north,Buxton v Spennymoor,SKIPPED: no score grid
+england/national-league-north,Chorley v Harborough,SKIPPED: under 10 past games for a team
+england/national-league-north,Darlington v Brackley Town,SKIPPED: under 10 past games for a team
+england/national-league-north,Hebburn Town v Bedford,SKIPPED: under 10 past games for a team
+england/national-league-north,King’s Lynn v Macclesfield,SKIPPED: under 10 past games for a team
+england/national-league-north,Marine v Hednesford,SKIPPED: under 10 past games for a team
+england/national-league-north,Merthyr Town v Worksop,SKIPPED: no score grid
+england/national-league-north,Morecambe v Spalding United,SKIPPED: under 10 past games for a team
+england/national-league-north,Oxford City v Southport,SKIPPED: no score grid
+england/national-league-north,Radcliffe v Chester,SKIPPED: no score grid
+england/national-league-north,Scarborough v Hereford,SKIPPED: under 10 past games for a team
+england/national-league-south,Billericay v Horsham FC,SKIPPED: under 10 past games for a team
+england/national-league-south,Braintree v AFC Totton,SKIPPED: under 10 past games for a team
+england/national-league-south,Dorking v Farnborough,SKIPPED: no score grid
+england/national-league-south,Farnham v Ebbsfleet,SKIPPED: no score grid
+england/national-league-south,Folkestone v Hampton & Richmond,SKIPPED: no score grid
+england/national-league-south,Hemel Hempstead v Walton & Hersham,SKIPPED: under 10 past games for a team
+england/national-league-south,Maidstone v Chesham,SKIPPED: no score grid
+england/national-league-south,Salisbury v Dag & Red,SKIPPED: under 10 past games for a team
+england/national-league-south,Slough v Tonbridge,SKIPPED: no score grid
+england/national-league-south,Torquay v Chelmsford,SKIPPED: under 10 past games for a team
+england/national-league-south,Truro v Dover,SKIPPED: no score grid
+england/national-league-south,Weston-super-Mare v Maidenhead,SKIPPED: under 10 past games for a team
+england/npl-premier-division,Ashton Utd v Stockton,SKIPPED: under 10 past games for a team
+england/npl-premier-division,Avro v Bamber Bridge,SKIPPED: no score grid
+england/npl-premier-division,Cleethorpes v Quorn,SKIPPED: no score grid
+england/npl-premier-division,Curzon Ashton v Bury,SKIPPED: under 10 past games for a team
+england/npl-premier-division,Gainsborough v Alfreton,SKIPPED: under 10 past games for a team
+england/npl-premier-division,Hyde v Warrington,SKIPPED: under 10 past games for a team
+england/npl-premier-division,Ilkeston v Emley,SKIPPED: under 10 past games for a team
+england/npl-premier-division,Leek v FC United,SKIPPED: no score grid
+england/npl-premier-division,Redcar Athletic v Workington,SKIPPED: no score grid
+england/southern-league-premier-central,Banbury v Halesowen,SKIPPED: under 10 past games for a team
+england/southern-league-premier-central,Bishop's Stortford v Peterborough Sports,SKIPPED: no score grid
+england/southern-league-premier-central,Bromsgrove v Hitchin,SKIPPED: no score grid
+england/southern-league-premier-central,Leamington v Alvechurch,SKIPPED: under 10 past games for a team
+england/southern-league-premier-central,Racing Club Warwick v Kettering,SKIPPED: under 10 past games for a team
+england/southern-league-premier-central,Real Bedford v Needham Market,SKIPPED: no score grid
+england/southern-league-premier-central,Redditch v Bury Town,SKIPPED: under 10 past games for a team
+england/southern-league-premier-central,Stamford v Leighton Town,SKIPPED: under 10 past games for a team
+england/southern-league-premier-central,Stourbridge v Rushall,SKIPPED: no score grid
+england/southern-league-premier-central,Worcester v Leiston,SKIPPED: under 10 past games for a team
+england/southern-league-premier-south,Basingstoke v Gloucester,SKIPPED: under 10 past games for a team
+england/southern-league-premier-south,Berkhamsted v Evesham,SKIPPED: under 10 past games for a team
+england/southern-league-premier-south,Bracknell v Wimborne,SKIPPED: under 10 past games for a team
+england/southern-league-premier-south,Chichester v Uxbridge,SKIPPED: under 10 past games for a team
+england/southern-league-premier-south,Chippenham v Bath,SKIPPED: under 10 past games for a team
+england/southern-league-premier-south,Hanwell Town v Frome,SKIPPED: under 10 past games for a team
+england/southern-league-premier-south,Malvern Town v Chertsey,SKIPPED: no score grid
+england/southern-league-premier-south,Plymouth Parkway v Sholing,SKIPPED: under 10 past games for a team
+england/southern-league-premier-south,Poole v Havant & W,SKIPPED: no score grid
+england/southern-league-premier-south,Yate Town v Hanworth,SKIPPED: under 10 past games for a team
+england/isthmian-league-premier-division,Brentwood v Whitehawk,SKIPPED: no score grid
+england/isthmian-league-premier-division,Burgess Hill v Eastbourne Boro,SKIPPED: no score grid
+england/isthmian-league-premier-division,Chatham v Carshalton,SKIPPED: no score grid
+england/isthmian-league-premier-division,Cheshunt v Ramsgate,SKIPPED: no score grid
+england/isthmian-league-premier-division,Dartford v Cray Wanderers,SKIPPED: under 10 past games for a team
+england/isthmian-league-premier-division,Dulwich Hamlet v Stanway,SKIPPED: under 10 past games for a team
+england/isthmian-league-premier-division,Leatherhead v Lewes,SKIPPED: under 10 past games for a team
+england/isthmian-league-premier-division,Maldon & Tiptree v St. Albans,SKIPPED: no score grid
+england/isthmian-league-premier-division,Three Bridges v Wingate & Finchley,SKIPPED: no score grid
+england/isthmian-league-premier-division,Welling v Enfield Town,SKIPPED: no score grid
+england/isthmian-league-premier-division,Whyteleafe v Aveley,SKIPPED: no score grid
+europe/euro-u19-women,Austria U19 W v Belarus U19 W,SKIPPED: no score grid
+europe/euro-u19-women,Germany U19 W v Slovenia U19 W,SKIPPED: no prices posted yet
+france/coupe-de-france,Bayonne v Franciscain,SKIPPED: no prices posted yet
+france/coupe-de-france,Cosne v Sedan,SKIPPED: no prices posted yet
+france/coupe-de-france,Loon Plage v Racing CFF,SKIPPED: no prices posted yet
+france/coupe-de-france,Reipertswiller v Sundhoffen,SKIPPED: no prices posted yet
+france/coupe-de-france,Le Poire Sur Vie v Sable,SKIPPED: no prices posted yet
+france/coupe-de-france,Milizac v Pontivyen,SKIPPED: no prices posted yet
+france/coupe-de-france,Sottevillais v Quevilly Rouen,SKIPPED: no prices posted yet
+france/coupe-de-france,St Ouen v RC Calais,SKIPPED: no prices posted yet
+france/coupe-de-france,US Vermelles v Thaon,SKIPPED: no prices posted yet
+france/coupe-de-france,Avenir Lozere v Montpellier,SKIPPED: no prices posted yet
+france/coupe-de-france,Bressuire v La Baule,SKIPPED: no prices posted yet
+france/coupe-de-france,Furiani Agliani v Nancy,SKIPPED: no prices posted yet
+france/coupe-de-france,Lannion v Laval,SKIPPED: no prices posted yet
+france/coupe-de-france,Massay v Orleans,SKIPPED: no prices posted yet
+france/coupe-de-france,Montlucon v Clermont,SKIPPED: no prices posted yet
+france/coupe-de-france,Puissalicon v Riviera,SKIPPED: no prices posted yet
+france/coupe-de-france,TA Rennes v Rouen,SKIPPED: no prices posted yet
+germany/2-bundesliga,VfL Osnabruck v Hannover,bid
+germany/3-liga,Grossaspach v Duisburg,SKIPPED: under 10 past games for a team
+germany/regionalliga-nordost,Hallescher v Greifswald,SKIPPED: no prices posted yet
+gibraltar/national-league,Glacis United v Mons Calpe,SKIPPED: no prices posted yet
+gibraltar/national-league,College 1975 FC v Lynx,SKIPPED: no prices posted yet
+greece/super-league,Iraklis 1908 v Panetolikos,bid
+greece/super-league,Volos v Asteras Tripolis,bid
+greece/super-league,Kifisia v Kalamata,bid
+guatemala/liga-nacional,Antigua v Deportivo Mixco,bid
+guatemala/liga-nacional,Aurora F.C. v Coban Imperial,bid
+guatemala/liga-nacional,Comunicaciones v Xelaju,bid
+guatemala/liga-nacional,Deportivo San Pedro v Guastatoya,bid
+guatemala/liga-nacional,Malacateco v Marquense,bid
+guatemala/liga-nacional,Suchitepequez v Municipal,bid
+hungary/nb-i,MTK Budapest v Ujpest,bid
+hungary/nb-i,Kisvarda v Nyiregyhaza,bid
+hungary/nb-ii,Gyirmot v Videoton,bid
+iraq/stars-league,Newroz v Al Kahraba,bid
+ireland/national-league,Lucan Utd v Home Farm,SKIPPED: no prices posted yet
+israel/ligat-ha-al,Hap. Ramat Gan v Kiryat Shmona,bid
+israel/ligat-ha-al,Hapoel Haifa v Ironi Tiberias,bid
+israel/ligat-ha-al,Maccabi Tel Aviv v Hapoel Petah Tikva,bid
+israel/ligat-ha-al,Beitar Jerusalem v Hapoel Jerusalem,bid
+israel/liga-alef-north,Maccabi Neve Shaanan Eldad v H. Migdal HaEmek,SKIPPED: no prices posted yet
+italy/serie-b,L.R. Vicenza v Cesena,bid
+italy/serie-b,Palermo v Benevento,bid
+italy/serie-c-group-a,Lumezzane v Desenzano,SKIPPED: under 10 past games for a team
+italy/serie-c-group-a,Ospitaletto v Brescia,SKIPPED: under 10 past games for a team
+italy/serie-c-group-a,Pergolettese v Giana Erminio,SKIPPED: under 10 past games for a team
+italy/serie-c-group-c,Salernitana v Monopoli,SKIPPED: under 10 past games for a team
+italy/serie-c-group-c,Sorrento v Cosenza,SKIPPED: no score grid
+italy/serie-d-group-g,Gelbison v Monastir,SKIPPED: no prices posted yet
+ivory-coast/ligue-1,ASEC Mimosas v Adiake,SKIPPED: no prices posted yet
+ivory-coast/ligue-1,Stade d'Abidjan v SO Armee,SKIPPED: no prices posted yet
+ivory-coast/ligue-1,Yamoussoukro v ISCA,SKIPPED: no prices posted yet
+jordan/premier-league,Al Ramtha v Al Hussein,bid
+libya/premier-league,Asswehly v Al Majd,SKIPPED: no prices posted yet
+libya/premier-league,Al Jadida v Al Taawun,SKIPPED: no prices posted yet
+luxembourg/bgl-ligue,Wiltz v Hostert,bid
+mali/premiere-division,Bougouba v Derby Academie,bid
+mali/premiere-division,CS Bamako v Stade Malien,SKIPPED: under 10 past games for a team
+mali/premiere-division,AS Kayes v Onze Createurs,SKIPPED: under 10 past games for a team
+malta/premier-league,Zabbar v Balzan,bid
+malta/challenge-league,Fgura v Tarxien,bid
+malta/challenge-league,Zurrieq v Melita,bid
+martinique/trophee-gerard-janvion,Assaut v Club Peleen,SKIPPED: no prices posted yet
+martinique/trophee-gerard-janvion,Inter de Sainte-Anne v Trenelle,SKIPPED: no prices posted yet
+mauritania/ligue-1,Nouakchott King's v Chemal,SKIPPED: no prices posted yet
+mauritania/ligue-1,Armee v Police,SKIPPED: no prices posted yet
+mexico/primera-premier,Purepechas v Irapuato,SKIPPED: no prices posted yet
+mexico/primera-premier,Cordobes FC v Tritones Vallarta,SKIPPED: no prices posted yet
+mexico/primera-premier,Racing de Veracruz v Pioneros,SKIPPED: no prices posted yet
+mexico/primera-premier,Zacatepec v Los Cabos,SKIPPED: no prices posted yet
+mexico/liga-premier-serie-a,Canoneros v Halcones Negros,SKIPPED: no prices posted yet
+mexico/liga-premier-serie-a,Delfines Coatzacoalcos v Ciervos,SKIPPED: no prices posted yet
+mexico/liga-premier-serie-a,Acambaro v Real Refineros,SKIPPED: no prices posted yet
+mexico/liga-premier-serie-a,Apodaca v Heroes de Zaci,SKIPPED: no prices posted yet
+mexico/liga-premier-serie-a,Guerreros de Autlan v Saltillo,SKIPPED: no prices posted yet
+mexico/liga-mx-u21,Club Leon U21 v Atlante U21,SKIPPED: no prices posted yet
+mexico/liga-mx-u21,Puebla U21 v UNAM Pumas U21,SKIPPED: no prices posted yet
+morocco/botola-pro,COD Meknes v Renaissance Zemamra,bid
+morocco/botola-2,Dcheira v USM Oujda,SKIPPED: no prices posted yet
+morocco/botola-2,KAC Kenitra v Chabab Atlas Khenifra,SKIPPED: no prices posted yet
+morocco/botola-2,US Boujaad v Stade Marocain,SKIPPED: no prices posted yet
+morocco/botola-2,Wydad Fes v Olympique Khouribga,SKIPPED: no prices posted yet
+netherlands/derde-divisie,HVV Hollandia v Excelsior 31,SKIPPED: no prices posted yet
+niger/super-ligue,Espoir v Tahoua,SKIPPED: no prices posted yet
+niger/super-ligue,Niima v Urana,SKIPPED: no prices posted yet
+niger/super-ligue,Tagour Provincial Club v Nigelec,SKIPPED: no prices posted yet
+niger/super-ligue,US Gendarmerie v AS ZAM,SKIPPED: no prices posted yet
+niger/super-ligue,Wombeye v Liberte,SKIPPED: no prices posted yet
+nigeria/npfl,Doma United v Rangers Int'l,bid
+nigeria/npfl,Plateau United v Ikorodu City,bid
+nigeria/nnl,Abakaliki v Bayelsa United,SKIPPED: no prices posted yet
+nigeria/nnl,Beyond Limits FC v Smart City,SKIPPED: no prices posted yet
+nigeria/nnl,Crown FC v Stormers,SKIPPED: no prices posted yet
+nigeria/nnl,Daurama v Adamawa Utd,SKIPPED: no prices posted yet
+nigeria/nnl,Eko United v Remo Stars,SKIPPED: no prices posted yet
+nigeria/nnl,Jigawa Golden Stars v Kebbi,SKIPPED: no prices posted yet
+nigeria/nnl,Kada Warriors v Sokoto,SKIPPED: no prices posted yet
+nigeria/nnl,Sunshine Stars v Godswill Akpabio,SKIPPED: no prices posted yet
+nigeria/nnl,Wikki Tourist v Lobi Stars,SKIPPED: no prices posted yet
+nigeria/nnl,Yobe Stars v ABS,SKIPPED: no prices posted yet
+north-central-america/concacaf-championship-women,Canada W v Panama W,bid
+north-central-america/concacaf-championship-women,Mexico W v Haiti W,bid
+northern-ireland/nifl-premiership,Bangor FC v Carrick Rangers,bid
+northern-ireland/nifl-premiership,Limavady v Portadown,bid
+northern-ireland/nifl-premiership,Ballymena v Cliftonville,bid
+northern-ireland/nifl-championship,Dundela v Armagh,SKIPPED: no prices posted yet
+northern-ireland/nifl-championship,Loughgall v Strabane Athletic,bid
+northern-ireland/nifl-championship,Newington v Glenavon,bid
+northern-ireland/nifl-championship,Queens Univ. v Rathfriland,SKIPPED: no prices posted yet
+norway/eliteserien,Bodo/Glimt v KFUM Oslo,bid
+norway/eliteserien,Rosenborg v Molde,bid
+oman/sultan-cup,Al Nasr v Al Msnaa,bid
+poland/ekstraklasa,Slask Wroclaw v GKS Katowice,bid
+poland/ekstraklasa,Wisla v Motor Lublin,bid
+poland/division-1,Arka Gdynia v Ruch Chorzow,bid
+poland/iii-liga-group-i,Warta Sieradz v LKS Lodz II,SKIPPED: no prices posted yet
+poland/iii-liga-group-i,Lidzbark Warminski v Olimpia Elblag,SKIPPED: no prices posted yet
+portugal/liga-portugal-2,SC Farense v Leiria,bid
+portugal/liga-portugal-2,Lusitania FC v Vizela,bid
+portugal/liga-portugal-2,Sporting CP B v Amarante,bid
+portugal/liga-3,Varzim v Trofense,SKIPPED: no score grid
+portugal/liga-3,Pacos Ferreira v AD Marco 09,SKIPPED: no score grid
+portugal/campeonato-de-portugal-group-a,Braga B v Rebordosa,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-a,CDC Montalegre v Chaves B,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-a,GD Braganca v Vila Mea,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-a,Maia Lidador v AD Limianos,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-b,Beira Mar v Salgueiros,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-b,Castro Daire v Camacha,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-b,Cinfaes v Sanjoanense,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-b,Estrela Calheta v FC Alpendorada,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-b,Ovarense v Guarda FC,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-b,Uniao Lamas v Machico,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-c,Fatima v SB Castelo Branco,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-c,Malveira v Alverca B,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-c,Nazarenos v Uniao Da Serra,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-c,O Elvas CAD v Nogueirense,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-c,Oliveira Hospital v Mortagua,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-c,Os Marialvas v Naval 1893,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-c,Sertanense v Fazendense,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-d,1º Dezembro v Lagoa,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-d,Amora v Aljustrelense,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-d,Real SC v Sintrense,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-d,Serpa v Imortal,SKIPPED: no prices posted yet
+portugal/campeonato-de-portugal-group-d,Vitoria Setubal v GD Alcochetense,SKIPPED: no prices posted yet
+portugal/campeonato-nacional-u19,Casa Pia U19 v Oriental U19,SKIPPED: no prices posted yet
+portugal/campeonato-nacional-u19,Famalicao U19 v Academico Viseu U19,SKIPPED: no prices posted yet
+portugal/campeonato-nacional-u19,Gil Vicente U19 v Feirense U19,SKIPPED: no prices posted yet
+portugal/campeonato-nacional-u19,Mafra U19 v SC Farense U19,SKIPPED: no prices posted yet
+portugal/campeonato-nacional-u19,Rio Ave U19 v Moreirense U19,SKIPPED: no prices posted yet
+qatar/qsl,Al Ahli Doha v Al Duhail,bid
+republic-of-the-congo/ligue-1,Etoile du Congo v CARA Brazzaville,SKIPPED: no prices posted yet
+republic-of-the-congo/ligue-1,Nathalys v Pontenegrine,SKIPPED: no prices posted yet
+romania/superliga,Corvinul v Farul Constanta,bid
+romania/superliga,FCSB v Csikszereda M. Ciuc,bid
+russia/premier-league,Baltika v Akhmat Grozny,bid
+saudi-arabia/saudi-professional-league,Al Ahli SC v Al Taawon,bid
+saudi-arabia/division-2,Najran v Al Arabi,SKIPPED: no prices posted yet
+scotland/premiership,Aberdeen v Dundee FC,bid
+scotland/premiership,Dundee Utd v St Johnstone,bid
+scotland/premiership,Rangers v Falkirk,bid
+scotland/premiership,St. Mirren v Kilmarnock,bid
+scotland/premiership,Motherwell v Hibernian,bid
+scotland/highland-league,Buckie Thistle v Turriff Utd,SKIPPED: no prices posted yet
+scotland/highland-league,Deveronvale v Banks O' Dee,SKIPPED: no prices posted yet
+scotland/highland-league,Rothes v Strathspey Thistle,SKIPPED: no prices posted yet
+scotland/lowland-league,Auchinleck Talbot v Pollok,SKIPPED: no prices posted yet
+scotland/lowland-league,Celtic B v Kilwinning Rangers,SKIPPED: no prices posted yet
+scotland/lowland-league,Dalbeattie Star v Albion Rovers,SKIPPED: no prices posted yet
+scotland/lowland-league,Lochee United v Dunipace,SKIPPED: no prices posted yet
+scotland/lowland-league,Tranent v Broxburn Athletic,SKIPPED: no prices posted yet
+scotland/scottish-cup,Annan v Morton,bid
+scotland/scottish-cup,Bo'ness United v Brechin,bid
+scotland/scottish-cup,Clydebank FC v Livingston,bid
+scotland/scottish-cup,Cumnock Juniors v Arbroath,bid
+scotland/scottish-cup,Dumbarton v Johnstone Burgh,bid
+scotland/scottish-cup,East Kilbride v Clyde,bid
+scotland/scottish-cup,Elgin City v Partick Thistle,bid
+scotland/scottish-cup,Inverness v Cove Rangers,bid
+scotland/scottish-cup,Montrose v Hamilton,bid
+scotland/scottish-cup,Musselburgh v Airdrieonians,bid
+scotland/scottish-cup,Peterhead v Edinburgh City,bid
+scotland/scottish-cup,Queen of South v Dunfermline,bid
+scotland/scottish-cup,Queen's Park v Spartans,bid
+scotland/scottish-cup,Renfrew v Cumbernauld Colts,bid
+scotland/scottish-cup,Ross County v Brora Rangers,bid
+scotland/scottish-cup,Stenhousemuir v East Fife,bid
+scotland/scottish-cup,Stranraer v Clachnacuddin,bid
+scotland/scottish-cup,Threave Rovers v Alloa,bid
+scotland/scottish-cup,Troon FC v Raith,bid
+senegal/ligue-1,Generation F. v Guediawaye,SKIPPED: no prices posted yet
+senegal/ligue-1,AJEL v Ouakam,bid
+senegal/ligue-1,ASC HLM v Wally Daan,bid
+senegal/ligue-1,Diambars v Jaraaf,SKIPPED: under 10 past games for a team
+senegal/ligue-1,Essamaye v Linguere,SKIPPED: no prices posted yet
+senegal/ligue-1,Dakar SC v Casa,bid
+senegal/ligue-1,Pikine v Mbour,bid
+senegal/ligue-1,US Goree v Teungueth,bid
+serbia/mozzart-bet-super-liga,Cukaricki v Mladost,bid
+serbia/mozzart-bet-super-liga,Partizan v Radnicki Nis,bid
+sierra-leone/premier-league,Bai Bureh Warriors v Kamboi Eagles,SKIPPED: no prices posted yet
+sierra-leone/premier-league,Bhantal v Kallon,SKIPPED: no prices posted yet
+sierra-leone/premier-league,Bullom Stars v Diamond Stars,SKIPPED: no prices posted yet
+slovakia/nike-liga,Slovan Bratislava v Kosice,bid
+slovenia/prva-liga,Mura v Maribor,bid
+south-africa/betway-premiership,Kruger United v Mamelodi Sundowns,bid
+south-america/copa-libertadores,Palmeiras v Estudiantes L.P.,bid
+spain/laliga2,Albacete v Tenerife,bid
+spain/laliga2,Eldense v Girona,bid
+spain/laliga2,Eibar v Burgos CF,bid
+spain/laliga2,Valladolid v Real Sociedad B,bid
+spain/primera-rfef-group-1,UD Logrones v Barakaldo,SKIPPED: under 10 past games for a team
+spain/primera-rfef-group-1,Unionistas v Dep. Fabril,SKIPPED: under 10 past games for a team
+spain/primera-rfef-group-1,Lugo v UD Ourense,SKIPPED: under 10 past games for a team
+spain/primera-rfef-group-1,R. Union v Arenas Getxo,SKIPPED: under 10 past games for a team
+spain/primera-rfef-group-1,Zamora v Pontevedra,SKIPPED: under 10 past games for a team
+spain/primera-rfef-group-1,CD Extremadura v Cacereno,SKIPPED: under 10 past games for a team
+spain/primera-rfef-group-2,Algeciras v Huesca,SKIPPED: under 10 past games for a team
+spain/primera-rfef-group-2,Jaen v Aguilas FC,SKIPPED: no prices posted yet
+spain/primera-rfef-group-2,UD Ibiza v Atl. Madrid B,SKIPPED: under 10 past games for a team
+spain/primera-rfef-group-2,Alcorcon v Zaragoza,SKIPPED: under 10 past games for a team
+spain/primera-rfef-group-2,Torremolinos v FC Cartagena SAD,SKIPPED: under 10 past games for a team
+spain/primera-rfef-group-2,CE Europa v Villarreal B,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-1,Amorebieta v Llanera,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-1,Eibar B v Marino de Luanco,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-1,Arosa SC v Oviedo B,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-1,Atl. Astorga v Alaves B,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-1,Compostela v Bergantinos,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-1,Coruxo FC v Torrelavega,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-1,Ourense CF v Gernika,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-1,Portugalete v Rayo Cantabria,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-2,Calamocha v Olot,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-2,Ebro v Espanyol B,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-2,Arnedo v Reus FCR,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-2,Barcelona B v Terrassa,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-2,Pena v Osasuna B,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-3,Real Murcia B v Castellon B,SKIPPED: no score grid
+spain/segunda-rfef-group-3,Poblense v Mallorca B,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-3,Yeclano v Cieza,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-3,Baleares v Orihuela,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-3,La Nucia v UCAM Murcia,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-3,Alcoyano v Lorca Deportiva,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-4,CD Badajoz v Mijas Las Lagunas,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-4,Sanluqueno v Antoniano,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-5,Atl. Tordesillas v Getafe B,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-5,Puertollano C.F. v Atl. Madrid C,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-5,RSD Alcala v Real Avila,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-5,San Sebastian Reyes v Navalcarnero,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-5,Real Madrid C v Salamanca,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-5,Gimnastica Segoviana v CF Talavera,SKIPPED: under 10 past games for a team
+spain/segunda-rfef-group-5,Numancia v Albacete B,SKIPPED: under 10 past games for a team
+spain/tercera-rfef-group-1,Pontevedra B v Celtiga,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-1,Somozas v Alondras,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-1,Silva SD v Gran Pena,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-1,Lalin v Boiro,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-2,Praviano v Astur,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-2,L'Entregu v Union Club Ceares,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-2,Langreo v Mosconia,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-3,Naval Reinosa v CD Barquereno,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-3,Atletico Mineros v Laredo,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-3,Atletico Albericia v Guarnizo,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-3,Tropezon v Cayon,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-4,Aurrera de Vitoria v Derio,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-4,Touring KE v R. Union B,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-4,Erandio v UD Aretxabaleta,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-4,Leioa v Santurtzi,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-4,Sodupe v Beasain,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-5,Atletic Lleida v Vilassar de Mar,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-5,CF Vilanova v San Cristobal CP,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-5,Cornella v Montanesa,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-5,San Juan Atletico de Montcada v CF Badalona,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-6,Roda v Acero,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-6,Utiel v Torrellano,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-7,Mexico FC v RC Alcobendas,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-7,Colonia M. v Trival Valderas,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-8,Mansilles v Burgos CF B,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-8,Turegano v Salamanca B,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-8,Bembibre v Santa Marta Tormes,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-8,Arandina v Villaralbo,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-8,Palencia CA v Almazan,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-9,Motril v Melilla,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-9,Atletico de Marbella v CD Alhaurino,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-9,Malaga B v Torredonjimeno,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-11,Cardassar v PE Sant Jordi,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-11,Manacor v Porreres,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-11,Binissalem v Mercadal,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-11,Migjorn v Constancia,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-11,Platges de Calvia v Alcudia,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-11,Sineu v Santanyi,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-12,Laguna v Tenerife C,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-13,Santa Cruz v CD Algar,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-13,Minerva v UCAM Murcia B,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-13,Alcantarilla v Deportivo Maritimo,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-13,Mazarron v San Javier,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-14,Jaraiz v Gevora,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-14,Cabeza del Buey v Quintana,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-14,Azuaga v UP Plasencia,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-14,CD Zafra v Santa Amalia,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-14,Villafranca v Moralo,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-14,Pueblonuevo v Montijo,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-15,Beti Kozkor v Gazte Berriak,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-15,Txantrea v Aoiz,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-15,Beti Onak v CD Cantolagua,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-15,Bidezarra v Valle Egues,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-15,AD San Juan v Ezcabarte,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-16,Agoncillo v CDFC Calzada,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-16,Alfaro v San Marcial,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-16,Calasancio v Pradejon,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-16,Yague v Oyonesa,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-17,Huesca B v Belchite 97,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-18,San Clemente v CD Villa,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-18,La Solana v Villarrubia,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-18,Toledo v Torrijos,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-18,Villacanas v Quintanar del Rey,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-18,Ciudad Real v Tarancon,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-18,Huracan de Balazote v Socuellamos,SKIPPED: no prices posted yet
+suriname/sml,Broki v Notch,SKIPPED: no prices posted yet
+suriname/sml,SV Transvaal v Inter Moengotapoe,SKIPPED: no prices posted yet
+switzerland/super-league,Grasshoppers v Basel,bid
+switzerland/super-league,Vaduz v Zurich,bid
+switzerland/super-league,Servette v Lausanne,bid
+switzerland/challenge-league,Wil v Yverdon,bid
+switzerland/challenge-league,Xamax v Stade Nyonnais,bid
+syria/premier-league,Al Wahda v Al Taliya,SKIPPED: no prices posted yet
+turkey/1-lig,Muglaspor v Mardin 1969,bid
+turkey/3-lig-group-2,Balikesirspor v Soke 1970,SKIPPED: no prices posted yet
+venezuela/liga-futve-2,Lara v Barquisimeto,bid
+wales/cymru-premier,Holywell v Llandudno,bid
+world/world-cup-women,Uzbekistan W v Papua New Guinea W,bid
+world/world-cup-women,Ghana W v Ecuador W,bid
+world/friendly-international-women,Faroe Islands W v Estonia W,SKIPPED: no score grid
+world/friendly-international-women,San Marino W v Liechtenstein W,SKIPPED: no prices posted yet
+world/friendly-international-women,Saudi Arabia U20 W v Lebanon U20 W,SKIPPED: no prices posted yet
+world/friendly-international-women,Spain W v Chile W,SKIPPED: no score grid
