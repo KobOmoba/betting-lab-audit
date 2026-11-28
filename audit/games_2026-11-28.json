@@ -1015,11 +1015,11 @@
 "src": "main"
 },
 "Velez Sarsfield|Independiente": {
-"mid": null,
+"mid": "vDioRGsJ",
 "hfav": true,
 "ko": "2026-11-28T23:00:00+00:00",
-"league": "Argentina Liga Profesional",
-"src": "main"
+"league": "argentina/liga-profesional",
+"src": "both"
 },
 "Bodo/Glimt|KFUM Oslo": {
 "mid": null,
@@ -1092,10 +1092,164 @@
 "src": "main"
 },
 "FC Cincinnati|Nashville SC": {
-"mid": null,
+"mid": "Qe0wTBn2",
+"hfav": false,
+"ko": "2026-11-28T23:30:00+00:00",
+"league": "usa/mls",
+"src": "both"
+},
+"Esperanca|FC Rangers": {
+"mid": "ITJZhMAF",
+"hfav": true,
+"ko": "2026-11-28T19:30:00+00:00",
+"league": "andorra/primera-divisio",
+"src": "world"
+},
+"Los Angeles FC|St. Louis City": {
+"mid": "v5yL2YWN",
+"hfav": true,
+"ko": "2026-11-29T01:30:00+00:00",
+"league": "usa/mls",
+"src": "world"
+},
+"Portland Timbers|FC Dallas": {
+"mid": "CAyc8x3n",
+"hfav": true,
+"ko": "2026-11-29T03:45:00+00:00",
+"league": "usa/mls",
+"src": "world"
+},
+"Atlas|Toluca": {
+"mid": "rP4cBDo4",
+"hfav": false,
+"ko": "2026-11-29T01:00:00+00:00",
+"league": "mexico/liga-mx",
+"src": "world"
+},
+"Club America|Monterrey": {
+"mid": "02joMUaM",
+"hfav": true,
+"ko": "2026-11-29T03:10:00+00:00",
+"league": "mexico/liga-mx",
+"src": "world"
+},
+"Instituto|River Plate": {
+"mid": "6eFeCkf2",
+"hfav": false,
+"ko": "2026-11-29T01:00:00+00:00",
+"league": "argentina/liga-profesional",
+"src": "world"
+},
+"Nacional Potosi|Oriente Petrolero": {
+"mid": "fF4A5mCr",
 "hfav": true,
 "ko": "2026-11-28T23:30:00+00:00",
-"league": "USA MLS",
-"src": "main"
+"league": "bolivia/division-profesional",
+"src": "world"
+},
+"Botafogo RJ|Bahia": {
+"mid": "lfxHxLlJ",
+"hfav": true,
+"ko": "2026-11-29T00:00:00+00:00",
+"league": "brazil/serie-a",
+"src": "cup"
+},
+"Fortaleza|Criciuma": {
+"mid": "xxPrxr2C",
+"hfav": true,
+"ko": "2026-11-28T23:00:00+00:00",
+"league": "brazil/serie-b",
+"src": "world"
+},
+"Colo Colo|La Serena": {
+"mid": "pdQgIaSH",
+"hfav": true,
+"ko": "2026-11-28T23:30:00+00:00",
+"league": "chile/liga-de-primera",
+"src": "world"
+},
+"Santa Fe|Atl. Nacional": {
+"mid": "6a9u487d",
+"hfav": false,
+"ko": "2026-11-29T00:30:00+00:00",
+"league": "colombia/primera-a",
+"src": "world"
+},
+"Cartagines|Zeledon": {
+"mid": "KjeAa8yG",
+"hfav": true,
+"ko": "2026-11-29T01:00:00+00:00",
+"league": "costa-rica/primera-division",
+"src": "world"
+},
+"San Carlos|Alajuelense": {
+"mid": "YZd21U63",
+"hfav": false,
+"ko": "2026-11-29T01:00:00+00:00",
+"league": "costa-rica/primera-division",
+"src": "world"
+},
+"Saprissa|Inter San Carlos": {
+"mid": "OnplhQTk",
+"hfav": true,
+"ko": "2026-11-29T01:00:00+00:00",
+"league": "costa-rica/primera-division",
+"src": "world"
+},
+"Sporting FC|Puntarenas FC": {
+"mid": "WCmdj4b2",
+"hfav": true,
+"ko": "2026-11-29T01:00:00+00:00",
+"league": "costa-rica/primera-division",
+"src": "world"
+},
+"FAS|Platense Municipal": {
+"mid": "0SVheoBd",
+"hfav": true,
+"ko": "2026-11-29T01:30:00+00:00",
+"league": "el-salvador/primera-division",
+"src": "world"
+},
+"Atletico Independiente|Platense": {
+"mid": "MmFZUv3S",
+"hfav": true,
+"ko": "2026-11-29T01:00:00+00:00",
+"league": "honduras/liga-nacional",
+"src": "world"
+},
+"Choloma|Real Espana": {
+"mid": "j355PIQk",
+"hfav": false,
+"ko": "2026-11-29T01:00:00+00:00",
+"league": "honduras/liga-nacional",
+"src": "world"
+},
+"Marathon|Genesis": {
+"mid": "ENBRW0YF",
+"hfav": true,
+"ko": "2026-11-29T01:00:00+00:00",
+"league": "honduras/liga-nacional",
+"src": "world"
+},
+"Olancho|Motagua": {
+"mid": "0Go5TnqL",
+"hfav": true,
+"ko": "2026-11-29T01:00:00+00:00",
+"league": "honduras/liga-nacional",
+"src": "world"
+},
+"Olimpia|Estrella Roja": {
+"mid": "OG3DNde2",
+"hfav": true,
+"ko": "2026-11-29T01:00:00+00:00",
+"league": "honduras/liga-nacional",
+"src": "world"
+},
+"UPNFM|Juticalpa": {
+"mid": "hjrcV8E8",
+"hfav": true,
+"ko": "2026-11-29T01:00:00+00:00",
+"league": "honduras/liga-nacional",
+"src": "world"
 }
 }
