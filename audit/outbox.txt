@@ -52,3 +52,7 @@ How to play: open the match on SportyBet → find the block → tap the pick. If
 🔭 Coverage: 89 games checked worldwide · 49 had a market at 70%+ · 37 skipped (no data) — martinique/trophee-gerard-janvion 4, wales/cymru-north 3, brazil/copinha-women 3, world/friendly-international-women 3, italy/serie-c-group-c 2, belgium/pro-league-u21 2, bermuda/premier-league 2, japan/empress-s-cup-women 2
 
 
+
+--- 2026-11-28 11:09:15Z
+[AUDIT BOT]
+⚠️ DRIFT ALERT (paper betting): drift: last 30 bot picks, model expected 72%, actual 63%. Results are off the model by more than 8 points; check the league mix and recent rule changes.

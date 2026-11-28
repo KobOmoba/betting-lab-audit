@@ -1,9 +1,9 @@
-⚽ GOALS 2026-11-27
-Singles P&L: ₦-57,280 (250W-78L, 32 open, 203 wins odds unknown)
-• Columbus Crew v Inter Miami Over 1.5 97%
+⚽ GOALS 2026-11-28
+Singles P&L: ₦-57,280 (250W-78L, 57 open, 203 wins odds unknown)
+• Nijmegen v Twente Over 1.5 93%
+• Sion v Young Boys Over 1.5 92%
+• PSV Eindhoven v Go Ahead Eagles Over 1.5 90%
+• Brann v Kristiansund Over 1.5 90%
 • Bodo/Glimt v KFUM Oslo Over 1.5 90%
-• Real Salt Lake v Vancouver Whitecaps Over 1.5 90%
-• Rosenborg v Molde Over 1.5 88%
-• Rakow v Piast Gliwice Over 1.5 88%
-• Kyoto v Cerezo Osaka Over 1.5 87%
-Report: betting-lab/reports/2026-11-27-goals.md
+• Silkeborg v Aarhus Over 1.5 90%
+Report: betting-lab/reports/2026-11-28-goals.md

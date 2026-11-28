@@ -2351,3 +2351,837 @@ logged,date,match,market,odds
 2026-11-27,2026-11-28,FC Cincinnati v Nashville SC,Under 2.5,2.62
 2026-11-27,2026-11-28,FC Cincinnati v Nashville SC,Over 3.0,1.74
 2026-11-27,2026-11-28,FC Cincinnati v Nashville SC,Under 3.0,2.15
+2026-11-28,2026-11-28,Velez Sarsfield v Independiente,Over 2.25,2.06
+2026-11-28,2026-11-28,Velez Sarsfield v Independiente,Under 2.25,1.84
+2026-11-28,2026-11-28,Velez Sarsfield v Independiente,Over 2.5,2.32
+2026-11-28,2026-11-28,Velez Sarsfield v Independiente,Under 2.5,1.62
+2026-11-28,2026-11-28,Velez Sarsfield v Independiente,Over 2.0,1.69
+2026-11-28,2026-11-28,Velez Sarsfield v Independiente,Under 2.0,2.12
+2026-11-28,2026-11-29,Instituto v River Plate,Over 2.0,2.0
+2026-11-28,2026-11-29,Instituto v River Plate,Under 2.0,1.88
+2026-11-28,2026-11-29,Instituto v River Plate,Over 1.5,1.57
+2026-11-28,2026-11-29,Instituto v River Plate,Under 1.5,2.55
+2026-11-28,2026-11-29,Instituto v River Plate,Over 2.5,2.62
+2026-11-28,2026-11-29,Instituto v River Plate,Under 2.5,1.47
+2026-11-28,2026-11-29,Rosario Central v Barracas Central,Over 2.25,1.92
+2026-11-28,2026-11-29,Rosario Central v Barracas Central,Under 2.25,1.93
+2026-11-28,2026-11-29,Rosario Central v Barracas Central,Over 2.5,2.18
+2026-11-28,2026-11-29,Rosario Central v Barracas Central,Under 2.5,1.7
+2026-11-28,2026-11-29,Boca Juniors v Gimnasia L.P.,Over 2.5,1.96
+2026-11-28,2026-11-29,Boca Juniors v Gimnasia L.P.,Under 2.5,1.93
+2026-11-28,2026-11-28,Austria Vienna v Wolfsberger AC,Over 2.5,1.88
+2026-11-28,2026-11-28,Austria Vienna v Wolfsberger AC,Under 2.5,2.03
+2026-11-28,2026-11-28,A. Lustenau v SK Rapid,Over 3.25,1.91
+2026-11-28,2026-11-28,A. Lustenau v SK Rapid,Under 3.25,1.98
+2026-11-28,2026-11-28,A. Lustenau v SK Rapid,Over 3.5,2.14
+2026-11-28,2026-11-28,A. Lustenau v SK Rapid,Under 3.5,1.8
+2026-11-28,2026-11-28,A. Lustenau v SK Rapid,Over 2.5,1.41
+2026-11-28,2026-11-28,A. Lustenau v SK Rapid,Under 2.5,3.0
+2026-11-28,2026-11-29,Ried v Hartberg,Over 3.0,1.89
+2026-11-28,2026-11-29,Ried v Hartberg,Under 3.0,1.96
+2026-11-28,2026-11-29,Ried v Hartberg,Over 2.5,1.6
+2026-11-28,2026-11-29,Ried v Hartberg,Under 2.5,2.38
+2026-11-28,2026-11-29,Ried v Hartberg,Over 3.5,2.36
+2026-11-28,2026-11-29,Ried v Hartberg,Under 3.5,1.58
+2026-11-28,2026-11-29,Sturm Graz v Tirol,Over 3.0,1.9
+2026-11-28,2026-11-29,Sturm Graz v Tirol,Under 3.0,1.97
+2026-11-28,2026-11-29,Sturm Graz v Tirol,Over 2.5,1.52
+2026-11-28,2026-11-29,Sturm Graz v Tirol,Under 2.5,2.5
+2026-11-28,2026-11-29,Sturm Graz v Tirol,Over 3.5,2.32
+2026-11-28,2026-11-29,Sturm Graz v Tirol,Under 3.5,1.62
+2026-11-28,2026-11-29,Salzburg v LASK,Over 3.5,2.14
+2026-11-28,2026-11-29,Salzburg v LASK,Under 3.5,1.75
+2026-11-28,2026-11-29,Salzburg v LASK,Over 2.5,1.44
+2026-11-28,2026-11-29,Salzburg v LASK,Under 2.5,3.0
+2026-11-28,2026-11-29,Salzburg v LASK,Over 3.25,1.93
+2026-11-28,2026-11-29,Salzburg v LASK,Under 3.25,1.92
+2026-11-28,2026-11-28,Westerlo v RAAL La Louviere,Over 2.5,1.82
+2026-11-28,2026-11-28,Westerlo v RAAL La Louviere,Under 2.5,2.18
+2026-11-28,2026-11-28,Westerlo v RAAL La Louviere,Over 2.75,1.99
+2026-11-28,2026-11-28,Westerlo v RAAL La Louviere,Under 2.75,1.92
+2026-11-28,2026-11-28,Cercle Brugge v Mechelen,Over 2.5,1.8
+2026-11-28,2026-11-28,Cercle Brugge v Mechelen,Under 2.5,2.18
+2026-11-28,2026-11-28,Cercle Brugge v Mechelen,Over 2.75,1.98
+2026-11-28,2026-11-28,Cercle Brugge v Mechelen,Under 2.75,1.9
+2026-11-28,2026-11-28,Charleroi v Beveren,Over 3.5,2.5
+2026-11-28,2026-11-28,Charleroi v Beveren,Under 3.5,1.5
+2026-11-28,2026-11-28,Charleroi v Beveren,Over 2.5,1.69
+2026-11-28,2026-11-28,Charleroi v Beveren,Under 2.5,2.4
+2026-11-28,2026-11-28,Charleroi v Beveren,Over 3.0,2.01
+2026-11-28,2026-11-28,Charleroi v Beveren,Under 3.0,1.78
+2026-11-28,2026-11-28,Charleroi v Beveren,Over 2.75,1.83
+2026-11-28,2026-11-28,Charleroi v Beveren,Under 2.75,2.07
+2026-11-28,2026-11-28,Lommel SK v Waregem,Over 2.5,1.66
+2026-11-28,2026-11-28,Lommel SK v Waregem,Under 2.5,2.46
+2026-11-28,2026-11-28,Lommel SK v Waregem,Over 3.0,2.02
+2026-11-28,2026-11-28,Lommel SK v Waregem,Under 3.0,1.87
+2026-11-28,2026-11-29,St Truiden v Genk,Over 3.5,2.38
+2026-11-28,2026-11-29,St Truiden v Genk,Under 3.5,1.63
+2026-11-28,2026-11-29,St Truiden v Genk,Over 3.0,1.86
+2026-11-28,2026-11-29,St Truiden v Genk,Under 3.0,2.0
+2026-11-28,2026-11-29,St Truiden v Genk,Over 2.5,1.52
+2026-11-28,2026-11-29,St Truiden v Genk,Under 2.5,2.62
+2026-11-28,2026-11-29,Antwerp v Anderlecht,Over 2.5,1.66
+2026-11-28,2026-11-29,Antwerp v Anderlecht,Under 2.5,2.3
+2026-11-28,2026-11-29,Antwerp v Anderlecht,Over 2.75,1.83
+2026-11-28,2026-11-29,Antwerp v Anderlecht,Under 2.75,2.03
+2026-11-28,2026-11-29,Antwerp v Anderlecht,Over 3.0,2.02
+2026-11-28,2026-11-29,Antwerp v Anderlecht,Under 3.0,1.74
+2026-11-28,2026-11-29,Standard v Club Brugge,Over 3.5,2.1
+2026-11-28,2026-11-29,Standard v Club Brugge,Under 3.5,1.8
+2026-11-28,2026-11-29,Standard v Club Brugge,Over 2.5,1.4
+2026-11-28,2026-11-29,Standard v Club Brugge,Under 2.5,3.0
+2026-11-28,2026-11-29,Standard v Club Brugge,Over 3.25,1.87
+2026-11-28,2026-11-29,Standard v Club Brugge,Under 3.25,1.98
+2026-11-28,2026-11-29,St. Gilloise v Gent,Over 2.5,1.78
+2026-11-28,2026-11-29,St. Gilloise v Gent,Under 2.5,2.15
+2026-11-28,2026-11-29,St. Gilloise v Gent,Over 2.75,1.95
+2026-11-28,2026-11-29,St. Gilloise v Gent,Under 2.75,1.9
+2026-11-28,2026-11-29,Botafogo RJ v Bahia,Over 2.5,1.56
+2026-11-28,2026-11-29,Botafogo RJ v Bahia,Under 2.5,2.5
+2026-11-28,2026-11-29,Botafogo RJ v Bahia,Over 3.0,1.82
+2026-11-28,2026-11-29,Botafogo RJ v Bahia,Under 3.0,1.98
+2026-11-28,2026-11-29,Botafogo RJ v Bahia,Over 3.25,2.02
+2026-11-28,2026-11-29,Botafogo RJ v Bahia,Under 3.25,1.83
+2026-11-28,2026-11-29,Botafogo RJ v Bahia,Over 3.5,2.4
+2026-11-28,2026-11-29,Botafogo RJ v Bahia,Under 3.5,1.69
+2026-11-28,2026-11-29,Coritiba v Flamengo RJ,Over 2.5,1.72
+2026-11-28,2026-11-29,Coritiba v Flamengo RJ,Under 2.5,2.24
+2026-11-28,2026-11-29,Coritiba v Flamengo RJ,Over 2.75,1.88
+2026-11-28,2026-11-29,Coritiba v Flamengo RJ,Under 2.75,1.94
+2026-11-28,2026-11-29,Vitoria v Santos,Over 2.5,1.88
+2026-11-28,2026-11-29,Vitoria v Santos,Under 2.5,2.0
+2026-11-28,2026-11-29,Corinthians v Gremio,Over 2.5,2.0
+2026-11-28,2026-11-29,Corinthians v Gremio,Under 2.5,1.92
+2026-11-28,2026-11-29,Internacional v Bragantino,Over 2.5,1.76
+2026-11-28,2026-11-29,Internacional v Bragantino,Under 2.5,2.12
+2026-11-28,2026-11-29,Internacional v Bragantino,Over 2.75,1.93
+2026-11-28,2026-11-29,Internacional v Bragantino,Under 2.75,1.88
+2026-11-28,2026-11-29,Mirassol v Athletico-PR,Over 2.5,1.88
+2026-11-28,2026-11-29,Mirassol v Athletico-PR,Under 2.5,2.06
+2026-11-28,2026-11-29,Mirassol v Athletico-PR,Over 2.75,1.97
+2026-11-28,2026-11-29,Mirassol v Athletico-PR,Under 2.75,1.85
+2026-11-28,2026-11-29,Atletico-MG v Vasco,Over 2.5,1.83
+2026-11-28,2026-11-29,Atletico-MG v Vasco,Under 2.5,2.08
+2026-11-28,2026-11-29,Atletico-MG v Vasco,Over 2.75,1.94
+2026-11-28,2026-11-29,Atletico-MG v Vasco,Under 2.75,1.87
+2026-11-28,2026-11-29,Lyngby v Viborg,Over 3.5,2.39
+2026-11-28,2026-11-29,Lyngby v Viborg,Under 3.5,1.57
+2026-11-28,2026-11-29,Lyngby v Viborg,Over 2.5,1.58
+2026-11-28,2026-11-29,Lyngby v Viborg,Under 2.5,2.38
+2026-11-28,2026-11-29,Lyngby v Viborg,Over 3.0,1.99
+2026-11-28,2026-11-29,Lyngby v Viborg,Under 3.0,1.86
+2026-11-28,2026-11-29,Randers FC v Horsens,Over 2.5,1.72
+2026-11-28,2026-11-29,Randers FC v Horsens,Under 2.5,2.12
+2026-11-28,2026-11-29,Randers FC v Horsens,Over 2.75,1.95
+2026-11-28,2026-11-29,Randers FC v Horsens,Under 2.75,1.9
+2026-11-28,2026-11-29,FC Copenhagen v Midtjylland,Over 2.5,1.71
+2026-11-28,2026-11-29,FC Copenhagen v Midtjylland,Under 2.5,2.15
+2026-11-28,2026-11-29,FC Copenhagen v Midtjylland,Over 2.75,1.95
+2026-11-28,2026-11-29,FC Copenhagen v Midtjylland,Under 2.75,1.9
+2026-11-28,2026-11-29,Silkeborg v Aarhus,Over 3.5,2.4
+2026-11-28,2026-11-29,Silkeborg v Aarhus,Under 3.5,1.56
+2026-11-28,2026-11-29,Silkeborg v Aarhus,Over 2.5,1.58
+2026-11-28,2026-11-29,Silkeborg v Aarhus,Under 2.5,2.32
+2026-11-28,2026-11-29,Silkeborg v Aarhus,Over 3.0,1.98
+2026-11-28,2026-11-29,Silkeborg v Aarhus,Under 3.0,1.87
+2026-11-28,2026-11-28,Blackburn v Charlton,Over 2.5,1.95
+2026-11-28,2026-11-28,Blackburn v Charlton,Under 2.5,1.97
+2026-11-28,2026-11-28,Lincoln v Wolves,Over 2.5,1.92
+2026-11-28,2026-11-28,Lincoln v Wolves,Under 2.5,2.04
+2026-11-28,2026-11-28,Preston v Norwich,Over 2.5,1.62
+2026-11-28,2026-11-28,Preston v Norwich,Under 2.5,2.35
+2026-11-28,2026-11-28,Preston v Norwich,Over 3.0,2.05
+2026-11-28,2026-11-28,Preston v Norwich,Under 3.0,1.85
+2026-11-28,2026-11-28,Preston v Norwich,Over 3.5,2.45
+2026-11-28,2026-11-28,Preston v Norwich,Under 3.5,1.52
+2026-11-28,2026-11-28,Birmingham v Bolton,Over 2.5,1.63
+2026-11-28,2026-11-28,Birmingham v Bolton,Under 2.5,2.5
+2026-11-28,2026-11-28,Birmingham v Bolton,Over 3.0,1.94
+2026-11-28,2026-11-28,Birmingham v Bolton,Under 3.0,1.94
+2026-11-28,2026-11-28,Birmingham v Bolton,Over 3.5,2.38
+2026-11-28,2026-11-28,Birmingham v Bolton,Under 3.5,1.56
+2026-11-28,2026-11-28,Derby v Watford,Over 2.5,2.06
+2026-11-28,2026-11-28,Derby v Watford,Under 2.5,1.87
+2026-11-28,2026-11-28,Millwall v Burnley,Over 2.5,1.7
+2026-11-28,2026-11-28,Millwall v Burnley,Under 2.5,2.25
+2026-11-28,2026-11-28,Millwall v Burnley,Over 3.0,2.07
+2026-11-28,2026-11-28,Millwall v Burnley,Under 3.0,1.74
+2026-11-28,2026-11-28,Millwall v Burnley,Over 2.75,1.85
+2026-11-28,2026-11-28,Millwall v Burnley,Under 2.75,2.04
+2026-11-28,2026-11-28,West Brom v Bristol City,Over 2.5,1.91
+2026-11-28,2026-11-28,West Brom v Bristol City,Under 2.5,2.0
+2026-11-28,2026-11-28,West Ham v Stoke,Over 2.5,1.87
+2026-11-28,2026-11-28,West Ham v Stoke,Under 2.5,2.06
+2026-11-28,2026-11-28,Wrexham v Portsmouth,Over 2.5,2.48
+2026-11-28,2026-11-28,Wrexham v Portsmouth,Under 2.5,1.66
+2026-11-28,2026-11-28,Wrexham v Portsmouth,Over 2.0,1.77
+2026-11-28,2026-11-28,Wrexham v Portsmouth,Under 2.0,2.1
+2026-11-28,2026-11-28,Wrexham v Portsmouth,Over 2.25,2.1
+2026-11-28,2026-11-28,Wrexham v Portsmouth,Under 2.25,1.81
+2026-11-28,2026-11-29,Swansea v Cardiff,Over 2.5,1.5
+2026-11-28,2026-11-29,Swansea v Cardiff,Under 2.5,2.62
+2026-11-28,2026-11-29,Swansea v Cardiff,Over 3.5,2.25
+2026-11-28,2026-11-29,Swansea v Cardiff,Under 3.5,1.64
+2026-11-28,2026-11-29,Swansea v Cardiff,Over 3.0,1.76
+2026-11-28,2026-11-29,Swansea v Cardiff,Under 3.0,2.06
+2026-11-28,2026-11-29,Swansea v Cardiff,Over 3.25,2.02
+2026-11-28,2026-11-29,Swansea v Cardiff,Under 3.25,1.84
+2026-11-28,2026-11-28,Leeds v Coventry,Over 2.75,1.86
+2026-11-28,2026-11-28,Leeds v Coventry,Under 2.75,2.05
+2026-11-28,2026-11-28,Leeds v Coventry,Over 2.5,1.75
+2026-11-28,2026-11-28,Leeds v Coventry,Under 2.5,2.34
+2026-11-28,2026-11-28,Leeds v Coventry,Over 3.0,2.12
+2026-11-28,2026-11-28,Leeds v Coventry,Under 3.0,1.77
+2026-11-28,2026-11-28,Man United v Brentford,Over 3.0,1.92
+2026-11-28,2026-11-28,Man United v Brentford,Under 3.0,1.99
+2026-11-28,2026-11-28,Man United v Brentford,Over 3.5,2.45
+2026-11-28,2026-11-28,Man United v Brentford,Under 3.5,1.65
+2026-11-28,2026-11-28,Man United v Brentford,Over 2.5,1.61
+2026-11-28,2026-11-28,Man United v Brentford,Under 2.5,2.5
+2026-11-28,2026-11-28,Ipswich v Aston Villa,Over 3.0,2.04
+2026-11-28,2026-11-28,Ipswich v Aston Villa,Under 3.0,1.9
+2026-11-28,2026-11-28,Ipswich v Aston Villa,Over 3.5,2.52
+2026-11-28,2026-11-28,Ipswich v Aston Villa,Under 3.5,1.62
+2026-11-28,2026-11-28,Ipswich v Aston Villa,Over 2.5,1.61
+2026-11-28,2026-11-28,Ipswich v Aston Villa,Under 2.5,2.38
+2026-11-28,2026-11-29,Everton v Liverpool,Over 2.75,1.84
+2026-11-28,2026-11-29,Everton v Liverpool,Under 2.75,2.06
+2026-11-28,2026-11-29,Everton v Liverpool,Over 2.5,1.73
+2026-11-28,2026-11-29,Everton v Liverpool,Under 2.5,2.28
+2026-11-28,2026-11-29,Everton v Liverpool,Over 3.0,2.09
+2026-11-28,2026-11-29,Everton v Liverpool,Under 3.0,1.8
+2026-11-28,2026-11-29,Brighton v Newcastle,Over 3.0,1.87
+2026-11-28,2026-11-29,Brighton v Newcastle,Under 3.0,2.02
+2026-11-28,2026-11-29,Brighton v Newcastle,Over 3.5,2.42
+2026-11-28,2026-11-29,Brighton v Newcastle,Under 3.5,1.67
+2026-11-28,2026-11-29,Brighton v Newcastle,Over 2.5,1.54
+2026-11-28,2026-11-29,Brighton v Newcastle,Under 2.5,2.62
+2026-11-28,2026-11-29,Crystal Palace v Hull,Over 2.75,2.03
+2026-11-28,2026-11-29,Crystal Palace v Hull,Under 2.75,1.86
+2026-11-28,2026-11-29,Crystal Palace v Hull,Over 2.5,1.81
+2026-11-28,2026-11-29,Crystal Palace v Hull,Under 2.5,2.19
+2026-11-28,2026-11-29,Fulham v Bournemouth,Over 2.75,2.07
+2026-11-28,2026-11-29,Fulham v Bournemouth,Under 2.75,1.83
+2026-11-28,2026-11-29,Fulham v Bournemouth,Over 2.5,1.88
+2026-11-28,2026-11-29,Fulham v Bournemouth,Under 2.5,2.12
+2026-11-28,2026-11-29,Sunderland v Tottenham,Over 2.5,2.1
+2026-11-28,2026-11-29,Sunderland v Tottenham,Under 2.5,1.91
+2026-11-28,2026-11-29,Arsenal v Man City,Over 2.75,2.03
+2026-11-28,2026-11-29,Arsenal v Man City,Under 2.75,1.9
+2026-11-28,2026-11-29,Arsenal v Man City,Over 2.5,1.79
+2026-11-28,2026-11-29,Arsenal v Man City,Under 2.5,2.19
+2026-11-28,2026-11-28,Angers v Lens,Over 2.75,1.94
+2026-11-28,2026-11-28,Angers v Lens,Under 2.75,1.96
+2026-11-28,2026-11-28,Angers v Lens,Over 2.5,1.76
+2026-11-28,2026-11-28,Angers v Lens,Under 2.5,2.3
+2026-11-28,2026-11-28,Angers v Lens,Over 3.0,2.2
+2026-11-28,2026-11-28,Angers v Lens,Under 3.0,1.74
+2026-11-28,2026-11-28,Le Havre v Strasbourg,Over 2.75,2.06
+2026-11-28,2026-11-28,Le Havre v Strasbourg,Under 2.75,1.85
+2026-11-28,2026-11-28,Le Havre v Strasbourg,Over 2.5,1.84
+2026-11-28,2026-11-28,Le Havre v Strasbourg,Under 2.5,2.12
+2026-11-28,2026-11-28,Le Mans v Lille,Over 2.25,1.95
+2026-11-28,2026-11-28,Le Mans v Lille,Under 2.25,1.95
+2026-11-28,2026-11-28,Le Mans v Lille,Over 2.5,2.23
+2026-11-28,2026-11-28,Le Mans v Lille,Under 2.5,1.79
+2026-11-28,2026-11-28,Nice v Troyes,Over 2.75,1.96
+2026-11-28,2026-11-28,Nice v Troyes,Under 2.75,1.94
+2026-11-28,2026-11-28,Nice v Troyes,Over 2.5,1.83
+2026-11-28,2026-11-28,Nice v Troyes,Under 2.5,2.15
+2026-11-28,2026-11-29,Auxerre v Marseille,Over 3.0,2.05
+2026-11-28,2026-11-29,Auxerre v Marseille,Under 3.0,1.86
+2026-11-28,2026-11-29,Auxerre v Marseille,Over 2.5,1.68
+2026-11-28,2026-11-29,Auxerre v Marseille,Under 2.5,2.38
+2026-11-28,2026-11-29,Auxerre v Marseille,Over 3.5,2.54
+2026-11-28,2026-11-29,Auxerre v Marseille,Under 3.5,1.53
+2026-11-28,2026-11-29,Toulouse v Rennes,Over 2.75,1.85
+2026-11-28,2026-11-29,Toulouse v Rennes,Under 2.75,2.05
+2026-11-28,2026-11-29,Toulouse v Rennes,Over 2.5,1.7
+2026-11-28,2026-11-29,Toulouse v Rennes,Under 2.5,2.33
+2026-11-28,2026-11-29,Toulouse v Rennes,Over 3.5,2.6
+2026-11-28,2026-11-29,Toulouse v Rennes,Under 3.5,1.51
+2026-11-28,2026-11-29,Toulouse v Rennes,Over 3.0,2.1
+2026-11-28,2026-11-29,Toulouse v Rennes,Under 3.0,1.8
+2026-11-28,2026-11-29,Lyon v Monaco,Over 2.5,2.01
+2026-11-28,2026-11-29,Lyon v Monaco,Under 2.5,1.94
+2026-11-28,2026-11-28,FC Koln v Elversberg,Over 3.0,2.08
+2026-11-28,2026-11-28,FC Koln v Elversberg,Under 3.0,1.89
+2026-11-28,2026-11-28,FC Koln v Elversberg,Over 2.5,1.67
+2026-11-28,2026-11-28,FC Koln v Elversberg,Under 2.5,2.4
+2026-11-28,2026-11-28,FC Koln v Elversberg,Over 3.5,2.49
+2026-11-28,2026-11-28,FC Koln v Elversberg,Under 3.5,1.56
+2026-11-28,2026-11-28,Hamburg v Bayern Munich,Over 3.5,2.03
+2026-11-28,2026-11-28,Hamburg v Bayern Munich,Under 3.5,1.97
+2026-11-28,2026-11-28,Hamburg v Bayern Munich,Over 2.5,1.38
+2026-11-28,2026-11-28,Hamburg v Bayern Munich,Under 2.5,3.25
+2026-11-28,2026-11-28,Mainz v Union Berlin,Over 3.0,1.86
+2026-11-28,2026-11-28,Mainz v Union Berlin,Under 3.0,2.11
+2026-11-28,2026-11-28,Mainz v Union Berlin,Over 3.5,2.42
+2026-11-28,2026-11-28,Mainz v Union Berlin,Under 3.5,1.71
+2026-11-28,2026-11-28,Mainz v Union Berlin,Over 2.5,1.51
+2026-11-28,2026-11-28,Mainz v Union Berlin,Under 2.5,2.62
+2026-11-28,2026-11-28,Paderborn v Schalke 04,Over 2.75,1.84
+2026-11-28,2026-11-28,Paderborn v Schalke 04,Under 2.75,2.08
+2026-11-28,2026-11-28,Paderborn v Schalke 04,Over 2.5,1.71
+2026-11-28,2026-11-28,Paderborn v Schalke 04,Under 2.5,2.32
+2026-11-28,2026-11-28,Paderborn v Schalke 04,Over 3.0,2.07
+2026-11-28,2026-11-28,Paderborn v Schalke 04,Under 3.0,1.79
+2026-11-28,2026-11-28,Stuttgart v Ein Frankfurt,Over 3.75,1.93
+2026-11-28,2026-11-28,Stuttgart v Ein Frankfurt,Under 3.75,1.98
+2026-11-28,2026-11-28,Stuttgart v Ein Frankfurt,Over 3.5,1.77
+2026-11-28,2026-11-28,Stuttgart v Ein Frankfurt,Under 3.5,2.23
+2026-11-28,2026-11-28,Stuttgart v Ein Frankfurt,Over 2.5,1.28
+2026-11-28,2026-11-28,Stuttgart v Ein Frankfurt,Under 2.5,3.75
+2026-11-28,2026-11-28,Stuttgart v Ein Frankfurt,Over 4.0,2.09
+2026-11-28,2026-11-28,Stuttgart v Ein Frankfurt,Under 4.0,1.78
+2026-11-28,2026-11-29,Freiburg v RB Leipzig,Over 3.25,2.02
+2026-11-28,2026-11-29,Freiburg v RB Leipzig,Under 3.25,1.88
+2026-11-28,2026-11-29,Freiburg v RB Leipzig,Over 3.5,2.27
+2026-11-28,2026-11-29,Freiburg v RB Leipzig,Under 3.5,1.74
+2026-11-28,2026-11-29,Freiburg v RB Leipzig,Over 2.5,1.49
+2026-11-28,2026-11-29,Freiburg v RB Leipzig,Under 2.5,2.75
+2026-11-28,2026-11-29,Freiburg v RB Leipzig,Over 3.0,1.72
+2026-11-28,2026-11-29,Freiburg v RB Leipzig,Under 3.0,2.15
+2026-11-28,2026-11-29,Hoffenheim v Augsburg,Over 3.75,2.04
+2026-11-28,2026-11-29,Hoffenheim v Augsburg,Under 3.75,1.85
+2026-11-28,2026-11-29,Hoffenheim v Augsburg,Over 3.5,1.86
+2026-11-28,2026-11-29,Hoffenheim v Augsburg,Under 3.5,2.12
+2026-11-28,2026-11-29,Hoffenheim v Augsburg,Over 2.5,1.3
+2026-11-28,2026-11-29,Hoffenheim v Augsburg,Under 2.5,3.57
+2026-11-28,2026-11-29,Dortmund v Leverkusen,Over 3.25,1.98
+2026-11-28,2026-11-29,Dortmund v Leverkusen,Under 3.25,1.91
+2026-11-28,2026-11-29,Dortmund v Leverkusen,Over 3.5,2.3
+2026-11-28,2026-11-29,Dortmund v Leverkusen,Under 3.5,1.75
+2026-11-28,2026-11-29,Dortmund v Leverkusen,Over 2.5,1.47
+2026-11-28,2026-11-29,Dortmund v Leverkusen,Under 2.5,2.72
+2026-11-28,2026-11-29,Dortmund v Leverkusen,Over 3.0,1.74
+2026-11-28,2026-11-29,Dortmund v Leverkusen,Under 3.0,2.1
+2026-11-28,2026-11-28,Dresden v St Pauli,Over 2.5,1.67
+2026-11-28,2026-11-28,Dresden v St Pauli,Under 2.5,2.2
+2026-11-28,2026-11-28,Dresden v St Pauli,Over 3.0,2.07
+2026-11-28,2026-11-28,Dresden v St Pauli,Under 3.0,1.73
+2026-11-28,2026-11-28,Dresden v St Pauli,Over 2.75,1.88
+2026-11-28,2026-11-28,Dresden v St Pauli,Under 2.75,2.0
+2026-11-28,2026-11-28,Hertha v Karlsruhe,Over 3.5,2.13
+2026-11-28,2026-11-28,Hertha v Karlsruhe,Under 3.5,1.8
+2026-11-28,2026-11-28,Hertha v Karlsruhe,Over 2.5,1.44
+2026-11-28,2026-11-28,Hertha v Karlsruhe,Under 2.5,2.75
+2026-11-28,2026-11-28,Hertha v Karlsruhe,Over 3.25,1.89
+2026-11-28,2026-11-28,Hertha v Karlsruhe,Under 3.25,1.99
+2026-11-28,2026-11-28,Holstein Kiel v Kaiserslautern,Over 2.5,1.79
+2026-11-28,2026-11-28,Holstein Kiel v Kaiserslautern,Under 2.5,2.2
+2026-11-28,2026-11-28,Holstein Kiel v Kaiserslautern,Over 2.75,1.95
+2026-11-28,2026-11-28,Holstein Kiel v Kaiserslautern,Under 2.75,1.93
+2026-11-28,2026-11-28,Osnabruck v Hannover,Over 3.5,2.65
+2026-11-28,2026-11-28,Osnabruck v Hannover,Under 3.5,1.4
+2026-11-28,2026-11-28,Osnabruck v Hannover,Over 2.5,1.81
+2026-11-28,2026-11-28,Osnabruck v Hannover,Under 2.5,2.12
+2026-11-28,2026-11-28,Osnabruck v Hannover,Over 2.75,1.98
+2026-11-28,2026-11-28,Osnabruck v Hannover,Under 2.75,1.91
+2026-11-28,2026-11-29,Braunschweig v Wolfsburg,Over 3.25,1.88
+2026-11-28,2026-11-29,Braunschweig v Wolfsburg,Under 3.25,1.97
+2026-11-28,2026-11-29,Braunschweig v Wolfsburg,Over 3.5,2.12
+2026-11-28,2026-11-29,Braunschweig v Wolfsburg,Under 3.5,1.77
+2026-11-28,2026-11-29,Braunschweig v Wolfsburg,Over 2.5,1.42
+2026-11-28,2026-11-29,Braunschweig v Wolfsburg,Under 2.5,2.75
+2026-11-28,2026-11-29,Greuther Furth v Bielefeld,Over 2.5,1.77
+2026-11-28,2026-11-29,Greuther Furth v Bielefeld,Under 2.5,2.1
+2026-11-28,2026-11-29,Greuther Furth v Bielefeld,Over 2.75,1.98
+2026-11-28,2026-11-29,Greuther Furth v Bielefeld,Under 2.75,1.88
+2026-11-28,2026-11-29,Magdeburg v Cottbus,Over 3.5,2.0
+2026-11-28,2026-11-29,Magdeburg v Cottbus,Under 3.5,1.91
+2026-11-28,2026-11-29,Magdeburg v Cottbus,Over 2.5,1.36
+2026-11-28,2026-11-29,Magdeburg v Cottbus,Under 2.5,3.0
+2026-11-28,2026-11-28,Iraklis v Panetolikos,Over 2.5,2.15
+2026-11-28,2026-11-28,Iraklis v Panetolikos,Under 2.5,1.75
+2026-11-28,2026-11-28,Iraklis v Panetolikos,Over 2.25,1.93
+2026-11-28,2026-11-28,Iraklis v Panetolikos,Under 2.25,1.94
+2026-11-28,2026-11-28,Volos NFC v Asteras Tripolis,Over 2.5,2.5
+2026-11-28,2026-11-28,Volos NFC v Asteras Tripolis,Under 2.5,1.56
+2026-11-28,2026-11-28,Volos NFC v Asteras Tripolis,Over 2.0,1.92
+2026-11-28,2026-11-28,Volos NFC v Asteras Tripolis,Under 2.0,1.96
+2026-11-28,2026-11-28,Kifisia v Kalamata,Over 2.5,2.1
+2026-11-28,2026-11-28,Kifisia v Kalamata,Under 2.5,1.8
+2026-11-28,2026-11-28,Kifisia v Kalamata,Over 2.25,1.84
+2026-11-28,2026-11-28,Kifisia v Kalamata,Under 2.25,2.04
+2026-11-28,2026-11-29,Atromitos v Panathinaikos,Over 2.5,1.83
+2026-11-28,2026-11-29,Atromitos v Panathinaikos,Under 2.5,2.02
+2026-11-28,2026-11-29,OFI Crete v Levadeiakos,Over 2.5,2.18
+2026-11-28,2026-11-29,OFI Crete v Levadeiakos,Under 2.5,1.71
+2026-11-28,2026-11-29,OFI Crete v Levadeiakos,Over 2.25,1.93
+2026-11-28,2026-11-29,OFI Crete v Levadeiakos,Under 2.25,1.91
+2026-11-28,2026-11-29,Aris v Olympiakos,Over 2.5,2.1
+2026-11-28,2026-11-29,Aris v Olympiakos,Under 2.5,1.8
+2026-11-28,2026-11-29,Aris v Olympiakos,Over 2.25,1.85
+2026-11-28,2026-11-29,Aris v Olympiakos,Under 2.25,1.99
+2026-11-28,2026-11-29,AEK v PAOK,Over 2.5,1.73
+2026-11-28,2026-11-29,AEK v PAOK,Under 2.5,2.12
+2026-11-28,2026-11-29,AEK v PAOK,Over 2.75,1.9
+2026-11-28,2026-11-29,AEK v PAOK,Under 2.75,1.93
+2026-11-28,2026-11-28,Frosinone v Parma,Over 3.5,2.04
+2026-11-28,2026-11-28,Frosinone v Parma,Under 3.5,1.97
+2026-11-28,2026-11-28,Frosinone v Parma,Over 2.5,1.35
+2026-11-28,2026-11-28,Frosinone v Parma,Under 2.5,3.4
+2026-11-28,2026-11-28,Torino v Lazio,Over 2.5,1.96
+2026-11-28,2026-11-28,Torino v Lazio,Under 2.5,2.02
+2026-11-28,2026-11-29,Udinese v Fiorentina,Over 2.75,1.94
+2026-11-28,2026-11-29,Udinese v Fiorentina,Under 2.75,1.94
+2026-11-28,2026-11-29,Udinese v Fiorentina,Over 2.5,1.79
+2026-11-28,2026-11-29,Udinese v Fiorentina,Under 2.5,2.2
+2026-11-28,2026-11-29,Sassuolo v Napoli,Over 3.0,1.96
+2026-11-28,2026-11-29,Sassuolo v Napoli,Under 3.0,1.93
+2026-11-28,2026-11-29,Sassuolo v Napoli,Over 2.5,1.58
+2026-11-28,2026-11-29,Sassuolo v Napoli,Under 2.5,2.5
+2026-11-28,2026-11-29,Sassuolo v Napoli,Over 3.5,2.43
+2026-11-28,2026-11-29,Sassuolo v Napoli,Under 3.5,1.66
+2026-11-28,2026-11-29,Roma v Monza,Over 3.5,1.97
+2026-11-28,2026-11-29,Roma v Monza,Under 3.5,2.04
+2026-11-28,2026-11-29,Roma v Monza,Over 2.5,1.32
+2026-11-28,2026-11-29,Roma v Monza,Under 2.5,3.5
+2026-11-28,2026-11-29,Como v Juventus,Over 2.5,1.88
+2026-11-28,2026-11-29,Como v Juventus,Under 2.5,2.07
+2026-11-28,2026-11-28,Ascoli v Virtus Entella,Over 2.5,2.02
+2026-11-28,2026-11-28,Ascoli v Virtus Entella,Under 2.5,1.87
+2026-11-28,2026-11-28,Carrarese v Juve Stabia,Over 2.5,2.02
+2026-11-28,2026-11-28,Carrarese v Juve Stabia,Under 2.5,1.96
+2026-11-28,2026-11-28,Empoli v Verona,Over 2.5,1.85
+2026-11-28,2026-11-28,Empoli v Verona,Under 2.5,2.05
+2026-11-28,2026-11-28,Empoli v Verona,Over 2.75,1.9
+2026-11-28,2026-11-28,Empoli v Verona,Under 2.75,1.8
+2026-11-28,2026-11-28,Vicenza v Cesena,Over 2.5,2.08
+2026-11-28,2026-11-28,Vicenza v Cesena,Under 2.5,1.89
+2026-11-28,2026-11-28,Palermo v Benevento,Over 2.5,1.65
+2026-11-28,2026-11-28,Palermo v Benevento,Under 2.5,2.2
+2026-11-28,2026-11-28,Palermo v Benevento,Over 3.0,2.1
+2026-11-28,2026-11-28,Palermo v Benevento,Under 3.0,1.71
+2026-11-28,2026-11-28,Palermo v Benevento,Over 2.75,1.93
+2026-11-28,2026-11-28,Palermo v Benevento,Under 2.75,1.95
+2026-11-28,2026-11-29,Modena v Padova,Over 2.5,1.71
+2026-11-28,2026-11-29,Modena v Padova,Under 2.5,2.2
+2026-11-28,2026-11-29,Modena v Padova,Over 3.0,2.12
+2026-11-28,2026-11-29,Modena v Padova,Under 3.0,1.7
+2026-11-28,2026-11-29,Modena v Padova,Over 2.75,1.89
+2026-11-28,2026-11-29,Modena v Padova,Under 2.75,1.95
+2026-11-28,2026-11-29,Sudtirol v Mantova,Over 2.5,1.88
+2026-11-28,2026-11-29,Sudtirol v Mantova,Under 2.5,2.01
+2026-11-28,2026-11-29,Sampdoria v Cremonese,Over 2.5,2.18
+2026-11-28,2026-11-29,Sampdoria v Cremonese,Under 2.5,1.73
+2026-11-28,2026-11-29,Sampdoria v Cremonese,Over 2.25,1.91
+2026-11-28,2026-11-29,Sampdoria v Cremonese,Under 2.25,1.94
+2026-11-28,2026-11-29,Arezzo v Pisa,Over 2.5,1.95
+2026-11-28,2026-11-29,Arezzo v Pisa,Under 2.5,1.91
+2026-11-28,2026-11-29,Mito v V-Varen Nagasaki,Over 2.5,2.1
+2026-11-28,2026-11-29,Mito v V-Varen Nagasaki,Under 2.5,1.8
+2026-11-28,2026-11-29,Mito v V-Varen Nagasaki,Over 2.25,1.85
+2026-11-28,2026-11-29,Mito v V-Varen Nagasaki,Under 2.25,2.03
+2026-11-28,2026-11-29,Yokohama F. Marinos v FC Tokyo,Over 2.5,1.81
+2026-11-28,2026-11-29,Yokohama F. Marinos v FC Tokyo,Under 2.5,2.14
+2026-11-28,2026-11-29,Yokohama F. Marinos v FC Tokyo,Over 2.75,2.03
+2026-11-28,2026-11-29,Yokohama F. Marinos v FC Tokyo,Under 2.75,1.85
+2026-11-28,2026-11-29,Kawasaki Frontale v Gamba Osaka,Over 3.5,2.26
+2026-11-28,2026-11-29,Kawasaki Frontale v Gamba Osaka,Under 3.5,1.67
+2026-11-28,2026-11-29,Kawasaki Frontale v Gamba Osaka,Over 3.25,2.04
+2026-11-28,2026-11-29,Kawasaki Frontale v Gamba Osaka,Under 3.25,1.84
+2026-11-28,2026-11-29,Kawasaki Frontale v Gamba Osaka,Over 2.5,1.5
+2026-11-28,2026-11-29,Kawasaki Frontale v Gamba Osaka,Under 2.5,2.5
+2026-11-28,2026-11-29,Kawasaki Frontale v Gamba Osaka,Over 3.0,1.75
+2026-11-28,2026-11-29,Kawasaki Frontale v Gamba Osaka,Under 3.0,2.1
+2026-11-28,2026-11-29,Nagoya Grampus v Avispa Fukuoka,Over 2.5,2.08
+2026-11-28,2026-11-29,Nagoya Grampus v Avispa Fukuoka,Under 2.5,1.83
+2026-11-28,2026-11-29,Nagoya Grampus v Avispa Fukuoka,Over 2.25,1.82
+2026-11-28,2026-11-29,Nagoya Grampus v Avispa Fukuoka,Under 2.25,2.07
+2026-11-28,2026-11-29,Machida v Verdy,Over 2.5,2.2
+2026-11-28,2026-11-29,Machida v Verdy,Under 2.5,1.72
+2026-11-28,2026-11-29,Machida v Verdy,Over 2.25,1.92
+2026-11-28,2026-11-29,Machida v Verdy,Under 2.25,1.95
+2026-11-28,2026-11-29,Atlas v Toluca,Over 3.5,2.34
+2026-11-28,2026-11-29,Atlas v Toluca,Under 3.5,1.72
+2026-11-28,2026-11-29,Atlas v Toluca,Over 2.5,1.46
+2026-11-28,2026-11-29,Atlas v Toluca,Under 2.5,2.75
+2026-11-28,2026-11-29,Atlas v Toluca,Over 3.0,1.81
+2026-11-28,2026-11-29,Atlas v Toluca,Under 3.0,2.08
+2026-11-28,2026-11-29,Atlas v Toluca,Over 3.25,2.02
+2026-11-28,2026-11-29,Atlas v Toluca,Under 3.25,1.85
+2026-11-28,2026-11-29,Club America v Monterrey,Over 2.75,2.03
+2026-11-28,2026-11-29,Club America v Monterrey,Under 2.75,1.85
+2026-11-28,2026-11-29,Club America v Monterrey,Over 2.5,1.87
+2026-11-28,2026-11-29,Club America v Monterrey,Under 2.5,2.08
+2026-11-28,2026-11-28,Excelsior v Telstar,Over 2.5,1.79
+2026-11-28,2026-11-28,Excelsior v Telstar,Under 2.5,2.22
+2026-11-28,2026-11-28,Excelsior v Telstar,Over 2.75,2.0
+2026-11-28,2026-11-28,Excelsior v Telstar,Under 2.75,1.88
+2026-11-28,2026-11-28,PSV Eindhoven v Go Ahead Eagles,Over 3.5,1.69
+2026-11-28,2026-11-28,PSV Eindhoven v Go Ahead Eagles,Under 3.5,2.4
+2026-11-28,2026-11-28,PSV Eindhoven v Go Ahead Eagles,Over 4.5,2.33
+2026-11-28,2026-11-28,PSV Eindhoven v Go Ahead Eagles,Under 4.5,1.56
+2026-11-28,2026-11-28,PSV Eindhoven v Go Ahead Eagles,Over 2.5,1.21
+2026-11-28,2026-11-28,PSV Eindhoven v Go Ahead Eagles,Under 2.5,4.33
+2026-11-28,2026-11-28,PSV Eindhoven v Go Ahead Eagles,Over 4.0,1.96
+2026-11-28,2026-11-28,PSV Eindhoven v Go Ahead Eagles,Under 4.0,1.91
+2026-11-28,2026-11-28,Cambuur v Sparta Rotterdam,Over 2.5,1.34
+2026-11-28,2026-11-28,Cambuur v Sparta Rotterdam,Under 2.5,3.25
+2026-11-28,2026-11-28,Cambuur v Sparta Rotterdam,Over 3.5,2.0
+2026-11-28,2026-11-28,Cambuur v Sparta Rotterdam,Under 3.5,1.98
+2026-11-28,2026-11-29,Den Haag v Utrecht,Over 2.5,1.64
+2026-11-28,2026-11-29,Den Haag v Utrecht,Under 2.5,2.35
+2026-11-28,2026-11-29,Den Haag v Utrecht,Over 3.0,1.96
+2026-11-28,2026-11-29,Den Haag v Utrecht,Under 3.0,1.88
+2026-11-28,2026-11-29,Den Haag v Utrecht,Over 3.5,2.3
+2026-11-28,2026-11-29,Den Haag v Utrecht,Under 3.5,1.55
+2026-11-28,2026-11-29,Feyenoord v Ajax,Over 3.5,2.0
+2026-11-28,2026-11-29,Feyenoord v Ajax,Under 3.5,1.86
+2026-11-28,2026-11-29,Feyenoord v Ajax,Over 2.5,1.38
+2026-11-28,2026-11-29,Feyenoord v Ajax,Under 2.5,3.25
+2026-11-28,2026-11-29,For Sittard v Heerenveen,Over 3.5,2.5
+2026-11-28,2026-11-29,For Sittard v Heerenveen,Under 3.5,1.62
+2026-11-28,2026-11-29,For Sittard v Heerenveen,Over 2.5,1.54
+2026-11-28,2026-11-29,For Sittard v Heerenveen,Under 2.5,2.42
+2026-11-28,2026-11-29,For Sittard v Heerenveen,Over 3.0,1.88
+2026-11-28,2026-11-29,For Sittard v Heerenveen,Under 3.0,1.98
+2026-11-28,2026-11-29,Zwolle v AZ Alkmaar,Over 3.5,2.17
+2026-11-28,2026-11-29,Zwolle v AZ Alkmaar,Under 3.5,1.72
+2026-11-28,2026-11-29,Zwolle v AZ Alkmaar,Over 2.5,1.45
+2026-11-28,2026-11-29,Zwolle v AZ Alkmaar,Under 2.5,2.75
+2026-11-28,2026-11-29,Zwolle v AZ Alkmaar,Over 3.25,1.95
+2026-11-28,2026-11-29,Zwolle v AZ Alkmaar,Under 3.25,1.9
+2026-11-28,2026-11-29,Zwolle v AZ Alkmaar,Over 3.0,1.69
+2026-11-28,2026-11-29,Zwolle v AZ Alkmaar,Under 3.0,2.15
+2026-11-28,2026-11-29,Nijmegen v Twente,Over 3.5,2.05
+2026-11-28,2026-11-29,Nijmegen v Twente,Under 3.5,1.9
+2026-11-28,2026-11-29,Nijmegen v Twente,Over 2.5,1.38
+2026-11-28,2026-11-29,Nijmegen v Twente,Under 2.5,3.0
+2026-11-28,2026-11-28,Bodo/Glimt v KFUM Oslo,Over 4.5,2.18
+2026-11-28,2026-11-28,Bodo/Glimt v KFUM Oslo,Under 4.5,1.83
+2026-11-28,2026-11-28,Bodo/Glimt v KFUM Oslo,Over 4.25,1.91
+2026-11-28,2026-11-28,Bodo/Glimt v KFUM Oslo,Under 4.25,1.92
+2026-11-28,2026-11-28,Bodo/Glimt v KFUM Oslo,Over 2.5,1.18
+2026-11-28,2026-11-28,Bodo/Glimt v KFUM Oslo,Under 2.5,4.95
+2026-11-28,2026-11-28,Rosenborg v Molde,Over 3.5,1.84
+2026-11-28,2026-11-28,Rosenborg v Molde,Under 3.5,2.16
+2026-11-28,2026-11-28,Rosenborg v Molde,Over 3.75,1.93
+2026-11-28,2026-11-28,Rosenborg v Molde,Under 3.75,1.96
+2026-11-28,2026-11-28,Rosenborg v Molde,Over 2.5,1.29
+2026-11-28,2026-11-28,Rosenborg v Molde,Under 2.5,3.75
+2026-11-28,2026-11-29,Fredrikstad v Aalesund,Over 3.5,2.26
+2026-11-28,2026-11-29,Fredrikstad v Aalesund,Under 3.5,1.66
+2026-11-28,2026-11-29,Fredrikstad v Aalesund,Over 3.0,1.82
+2026-11-28,2026-11-29,Fredrikstad v Aalesund,Under 3.0,2.08
+2026-11-28,2026-11-29,Fredrikstad v Aalesund,Over 2.5,1.52
+2026-11-28,2026-11-29,Fredrikstad v Aalesund,Under 2.5,2.62
+2026-11-28,2026-11-29,Fredrikstad v Aalesund,Over 3.25,1.99
+2026-11-28,2026-11-29,Fredrikstad v Aalesund,Under 3.25,1.78
+2026-11-28,2026-11-29,Brann v Kristiansund,Over 3.5,1.92
+2026-11-28,2026-11-29,Brann v Kristiansund,Under 3.5,1.99
+2026-11-28,2026-11-29,Brann v Kristiansund,Over 2.5,1.32
+2026-11-28,2026-11-29,Brann v Kristiansund,Under 2.5,3.4
+2026-11-28,2026-11-29,Sandefjord v Tromso,Over 2.5,1.63
+2026-11-28,2026-11-29,Sandefjord v Tromso,Under 2.5,2.38
+2026-11-28,2026-11-29,Sandefjord v Tromso,Over 3.0,1.98
+2026-11-28,2026-11-29,Sandefjord v Tromso,Under 3.0,1.95
+2026-11-28,2026-11-29,Sandefjord v Tromso,Over 3.5,2.2
+2026-11-28,2026-11-29,Sandefjord v Tromso,Under 3.5,1.55
+2026-11-28,2026-11-29,Start v Sarpsborg 08,Over 3.5,2.35
+2026-11-28,2026-11-29,Start v Sarpsborg 08,Under 3.5,1.67
+2026-11-28,2026-11-29,Start v Sarpsborg 08,Over 3.25,2.04
+2026-11-28,2026-11-29,Start v Sarpsborg 08,Under 3.25,1.83
+2026-11-28,2026-11-29,Start v Sarpsborg 08,Over 2.5,1.5
+2026-11-28,2026-11-29,Start v Sarpsborg 08,Under 2.5,2.62
+2026-11-28,2026-11-29,Start v Sarpsborg 08,Over 3.0,1.79
+2026-11-28,2026-11-29,Start v Sarpsborg 08,Under 3.0,2.08
+2026-11-28,2026-11-29,Viking v Valerenga,Over 3.5,1.63
+2026-11-28,2026-11-29,Viking v Valerenga,Under 3.5,2.3
+2026-11-28,2026-11-29,Viking v Valerenga,Over 4.0,1.94
+2026-11-28,2026-11-29,Viking v Valerenga,Under 4.0,1.9
+2026-11-28,2026-11-29,Viking v Valerenga,Over 2.5,1.23
+2026-11-28,2026-11-29,Viking v Valerenga,Under 2.5,4.15
+2026-11-28,2026-11-29,Viking v Valerenga,Over 4.5,2.2
+2026-11-28,2026-11-29,Viking v Valerenga,Under 4.5,1.55
+2026-11-28,2026-11-28,Widzew Lodz v Zaglebie,Over 2.5,1.93
+2026-11-28,2026-11-28,Widzew Lodz v Zaglebie,Under 2.5,1.93
+2026-11-28,2026-11-28,Slask Wroclaw v GKS Katowice,Over 2.5,1.67
+2026-11-28,2026-11-28,Slask Wroclaw v GKS Katowice,Under 2.5,2.36
+2026-11-28,2026-11-28,Slask Wroclaw v GKS Katowice,Over 3.5,2.27
+2026-11-28,2026-11-28,Slask Wroclaw v GKS Katowice,Under 3.5,1.55
+2026-11-28,2026-11-28,Slask Wroclaw v GKS Katowice,Over 3.0,2.0
+2026-11-28,2026-11-28,Slask Wroclaw v GKS Katowice,Under 3.0,1.87
+2026-11-28,2026-11-29,Lech Poznan v Pogon Szczecin,Over 3.5,2.14
+2026-11-28,2026-11-29,Lech Poznan v Pogon Szczecin,Under 3.5,1.67
+2026-11-28,2026-11-29,Lech Poznan v Pogon Szczecin,Over 2.5,1.46
+2026-11-28,2026-11-29,Lech Poznan v Pogon Szczecin,Under 2.5,2.58
+2026-11-28,2026-11-29,Lech Poznan v Pogon Szczecin,Over 3.0,1.7
+2026-11-28,2026-11-29,Lech Poznan v Pogon Szczecin,Under 3.0,2.12
+2026-11-28,2026-11-29,Lech Poznan v Pogon Szczecin,Over 3.25,1.97
+2026-11-28,2026-11-29,Lech Poznan v Pogon Szczecin,Under 3.25,1.86
+2026-11-28,2026-11-29,Legia v Wieczysta Krakow,Over 2.5,1.49
+2026-11-28,2026-11-29,Legia v Wieczysta Krakow,Under 2.5,2.52
+2026-11-28,2026-11-29,Legia v Wieczysta Krakow,Over 3.5,2.17
+2026-11-28,2026-11-29,Legia v Wieczysta Krakow,Under 3.5,1.65
+2026-11-28,2026-11-29,Legia v Wieczysta Krakow,Over 3.0,1.76
+2026-11-28,2026-11-29,Legia v Wieczysta Krakow,Under 3.0,2.03
+2026-11-28,2026-11-29,Legia v Wieczysta Krakow,Over 3.25,2.03
+2026-11-28,2026-11-29,Legia v Wieczysta Krakow,Under 3.25,1.82
+2026-11-28,2026-11-29,Jagiellonia v Radomiak Radom,Over 3.5,2.2
+2026-11-28,2026-11-29,Jagiellonia v Radomiak Radom,Under 3.5,1.74
+2026-11-28,2026-11-29,Jagiellonia v Radomiak Radom,Over 2.5,1.46
+2026-11-28,2026-11-29,Jagiellonia v Radomiak Radom,Under 2.5,2.52
+2026-11-28,2026-11-29,Jagiellonia v Radomiak Radom,Over 3.25,1.97
+2026-11-28,2026-11-29,Jagiellonia v Radomiak Radom,Under 3.25,1.86
+2026-11-28,2026-11-28,Arouca v Rio Ave,Over 2.5,1.96
+2026-11-28,2026-11-28,Arouca v Rio Ave,Under 2.5,2.02
+2026-11-28,2026-11-28,Moreirense v Santa Clara,Over 2.25,2.11
+2026-11-28,2026-11-28,Moreirense v Santa Clara,Under 2.25,1.8
+2026-11-28,2026-11-28,Moreirense v Santa Clara,Over 2.5,2.5
+2026-11-28,2026-11-28,Moreirense v Santa Clara,Under 2.5,1.65
+2026-11-28,2026-11-28,Moreirense v Santa Clara,Over 2.0,1.76
+2026-11-28,2026-11-28,Moreirense v Santa Clara,Under 2.0,2.03
+2026-11-28,2026-11-28,Academico Viseu v Alverca,Over 2.5,2.1
+2026-11-28,2026-11-28,Academico Viseu v Alverca,Under 2.5,1.89
+2026-11-28,2026-11-29,Gil Vicente v Estoril,Over 2.5,1.96
+2026-11-28,2026-11-29,Gil Vicente v Estoril,Under 2.5,1.91
+2026-11-28,2026-11-29,Porto v Sp Lisbon,Over 2.5,1.9
+2026-11-28,2026-11-29,Porto v Sp Lisbon,Under 2.5,1.95
+2026-11-28,2026-11-28,Aberdeen v Dundee,Over 2.5,1.71
+2026-11-28,2026-11-28,Aberdeen v Dundee,Under 2.5,2.36
+2026-11-28,2026-11-28,Aberdeen v Dundee,Over 3.0,2.07
+2026-11-28,2026-11-28,Aberdeen v Dundee,Under 3.0,1.83
+2026-11-28,2026-11-28,Aberdeen v Dundee,Over 2.75,1.78
+2026-11-28,2026-11-28,Aberdeen v Dundee,Under 2.75,2.0
+2026-11-28,2026-11-28,Dundee United v St Johnstone,Over 2.5,1.53
+2026-11-28,2026-11-28,Dundee United v St Johnstone,Under 2.5,2.62
+2026-11-28,2026-11-28,Dundee United v St Johnstone,Over 3.5,2.42
+2026-11-28,2026-11-28,Dundee United v St Johnstone,Under 3.5,1.68
+2026-11-28,2026-11-28,Dundee United v St Johnstone,Over 3.0,1.85
+2026-11-28,2026-11-28,Dundee United v St Johnstone,Under 3.0,2.05
+2026-11-28,2026-11-28,Rangers v Falkirk,Over 2.5,1.35
+2026-11-28,2026-11-28,Rangers v Falkirk,Under 2.5,3.25
+2026-11-28,2026-11-28,Rangers v Falkirk,Over 3.5,2.04
+2026-11-28,2026-11-28,Rangers v Falkirk,Under 3.5,1.93
+2026-11-28,2026-11-28,St Mirren v Kilmarnock,Over 2.5,1.66
+2026-11-28,2026-11-28,St Mirren v Kilmarnock,Under 2.5,2.46
+2026-11-28,2026-11-28,St Mirren v Kilmarnock,Over 3.0,2.01
+2026-11-28,2026-11-28,St Mirren v Kilmarnock,Under 3.0,1.88
+2026-11-28,2026-11-28,St Mirren v Kilmarnock,Over 3.5,2.25
+2026-11-28,2026-11-28,St Mirren v Kilmarnock,Under 3.5,1.55
+2026-11-28,2026-11-28,Motherwell v Hibernian,Over 2.5,1.77
+2026-11-28,2026-11-28,Motherwell v Hibernian,Under 2.5,2.24
+2026-11-28,2026-11-28,Motherwell v Hibernian,Over 3.0,2.1
+2026-11-28,2026-11-28,Motherwell v Hibernian,Under 3.0,1.71
+2026-11-28,2026-11-28,Motherwell v Hibernian,Over 2.75,1.88
+2026-11-28,2026-11-28,Motherwell v Hibernian,Under 2.75,2.01
+2026-11-28,2026-11-29,Hearts v Celtic,Over 3.25,2.02
+2026-11-28,2026-11-29,Hearts v Celtic,Under 3.25,1.84
+2026-11-28,2026-11-29,Hearts v Celtic,Over 3.5,2.28
+2026-11-28,2026-11-29,Hearts v Celtic,Under 3.5,1.67
+2026-11-28,2026-11-29,Hearts v Celtic,Over 2.5,1.49
+2026-11-28,2026-11-29,Hearts v Celtic,Under 2.5,2.62
+2026-11-28,2026-11-29,Hearts v Celtic,Over 3.0,1.74
+2026-11-28,2026-11-29,Hearts v Celtic,Under 3.0,2.06
+2026-11-28,2026-11-28,Betis v Vallecano,Over 3.0,1.99
+2026-11-28,2026-11-28,Betis v Vallecano,Under 3.0,1.92
+2026-11-28,2026-11-28,Betis v Vallecano,Over 2.5,1.64
+2026-11-28,2026-11-28,Betis v Vallecano,Under 2.5,2.52
+2026-11-28,2026-11-28,Betis v Vallecano,Over 3.5,2.42
+2026-11-28,2026-11-28,Betis v Vallecano,Under 3.5,1.66
+2026-11-28,2026-11-28,Malaga v Ath Bilbao,Over 2.5,1.92
+2026-11-28,2026-11-28,Malaga v Ath Bilbao,Under 2.5,2.08
+2026-11-28,2026-11-28,Elche v Ath Madrid,Over 2.75,1.91
+2026-11-28,2026-11-28,Elche v Ath Madrid,Under 2.75,2.0
+2026-11-28,2026-11-28,Elche v Ath Madrid,Over 2.5,1.76
+2026-11-28,2026-11-28,Elche v Ath Madrid,Under 2.5,2.38
+2026-11-28,2026-11-28,Elche v Ath Madrid,Over 3.0,2.12
+2026-11-28,2026-11-28,Elche v Ath Madrid,Under 3.0,1.79
+2026-11-28,2026-11-28,Real Madrid v Alaves,Over 3.5,1.88
+2026-11-28,2026-11-28,Real Madrid v Alaves,Under 3.5,2.1
+2026-11-28,2026-11-28,Real Madrid v Alaves,Over 2.5,1.32
+2026-11-28,2026-11-28,Real Madrid v Alaves,Under 2.5,3.75
+2026-11-28,2026-11-29,Valencia v Osasuna,Over 2.25,2.04
+2026-11-28,2026-11-29,Valencia v Osasuna,Under 2.25,1.85
+2026-11-28,2026-11-29,Valencia v Osasuna,Over 2.5,2.4
+2026-11-28,2026-11-29,Valencia v Osasuna,Under 2.5,1.7
+2026-11-28,2026-11-29,Valencia v Osasuna,Over 2.0,1.73
+2026-11-28,2026-11-29,Valencia v Osasuna,Under 2.0,2.21
+2026-11-28,2026-11-29,La Coruna v Barcelona,Over 3.75,1.76
+2026-11-28,2026-11-29,La Coruna v Barcelona,Under 3.75,2.04
+2026-11-28,2026-11-29,La Coruna v Barcelona,Over 2.5,1.24
+2026-11-28,2026-11-29,La Coruna v Barcelona,Under 2.5,4.33
+2026-11-28,2026-11-29,La Coruna v Barcelona,Over 3.5,1.74
+2026-11-28,2026-11-29,La Coruna v Barcelona,Under 3.5,2.42
+2026-11-28,2026-11-29,La Coruna v Barcelona,Over 4.5,2.3
+2026-11-28,2026-11-29,La Coruna v Barcelona,Under 4.5,1.55
+2026-11-28,2026-11-29,La Coruna v Barcelona,Over 4.0,1.96
+2026-11-28,2026-11-29,La Coruna v Barcelona,Under 4.0,1.93
+2026-11-28,2026-11-29,Celta v Villarreal,Over 2.5,1.84
+2026-11-28,2026-11-29,Celta v Villarreal,Under 2.5,2.2
+2026-11-28,2026-11-29,Sociedad v Sevilla,Over 2.5,1.86
+2026-11-28,2026-11-29,Sociedad v Sevilla,Under 2.5,2.12
+2026-11-28,2026-11-28,Las Palmas v Andorra,Over 2.5,1.7
+2026-11-28,2026-11-28,Las Palmas v Andorra,Under 2.5,2.21
+2026-11-28,2026-11-28,Las Palmas v Andorra,Over 2.75,1.95
+2026-11-28,2026-11-28,Las Palmas v Andorra,Under 2.75,1.93
+2026-11-28,2026-11-28,Las Palmas v Andorra,Over 3.0,2.15
+2026-11-28,2026-11-28,Las Palmas v Andorra,Under 3.0,1.68
+2026-11-28,2026-11-28,Albacete v Tenerife,Over 2.5,2.24
+2026-11-28,2026-11-28,Albacete v Tenerife,Under 2.5,1.84
+2026-11-28,2026-11-28,Albacete v Tenerife,Over 2.25,1.94
+2026-11-28,2026-11-28,Albacete v Tenerife,Under 2.25,1.94
+2026-11-28,2026-11-28,Eldense v Girona,Over 2.5,2.14
+2026-11-28,2026-11-28,Eldense v Girona,Under 2.5,1.86
+2026-11-28,2026-11-28,Eldense v Girona,Over 2.25,1.85
+2026-11-28,2026-11-28,Eldense v Girona,Under 2.25,2.05
+2026-11-28,2026-11-28,Eibar v Burgos,Over 2.5,2.1
+2026-11-28,2026-11-28,Eibar v Burgos,Under 2.5,1.81
+2026-11-28,2026-11-28,Eibar v Burgos,Over 2.25,1.86
+2026-11-28,2026-11-28,Eibar v Burgos,Under 2.25,2.03
+2026-11-28,2026-11-28,Valladolid v Sociedad B,Over 2.5,1.71
+2026-11-28,2026-11-28,Valladolid v Sociedad B,Under 2.5,2.21
+2026-11-28,2026-11-28,Valladolid v Sociedad B,Over 2.75,2.01
+2026-11-28,2026-11-28,Valladolid v Sociedad B,Under 2.75,1.88
+2026-11-28,2026-11-29,Granada v Ceuta,Over 2.5,1.71
+2026-11-28,2026-11-29,Granada v Ceuta,Under 2.5,2.29
+2026-11-28,2026-11-29,Granada v Ceuta,Over 2.75,1.92
+2026-11-28,2026-11-29,Granada v Ceuta,Under 2.75,1.93
+2026-11-28,2026-11-29,Mallorca v Castellon,Over 2.5,1.88
+2026-11-28,2026-11-29,Mallorca v Castellon,Under 2.5,2.06
+2026-11-28,2026-11-29,Cadiz v Cordoba,Over 2.5,1.57
+2026-11-28,2026-11-29,Cadiz v Cordoba,Under 2.5,2.5
+2026-11-28,2026-11-29,Cadiz v Cordoba,Over 3.5,2.3
+2026-11-28,2026-11-29,Cadiz v Cordoba,Under 3.5,1.69
+2026-11-28,2026-11-29,Cadiz v Cordoba,Over 3.0,1.85
+2026-11-28,2026-11-29,Cadiz v Cordoba,Under 3.0,2.01
+2026-11-28,2026-11-29,Almeria v Sp Gijon,Over 2.5,1.75
+2026-11-28,2026-11-29,Almeria v Sp Gijon,Under 2.5,2.14
+2026-11-28,2026-11-29,Almeria v Sp Gijon,Over 2.75,1.93
+2026-11-28,2026-11-29,Almeria v Sp Gijon,Under 2.75,1.92
+2026-11-28,2026-11-29,Degerfors v Orgryte,Over 2.5,1.76
+2026-11-28,2026-11-29,Degerfors v Orgryte,Under 2.5,2.26
+2026-11-28,2026-11-29,Degerfors v Orgryte,Over 2.75,1.8
+2026-11-28,2026-11-29,Degerfors v Orgryte,Under 2.75,2.04
+2026-11-28,2026-11-29,Degerfors v Orgryte,Over 3.0,2.14
+2026-11-28,2026-11-29,Degerfors v Orgryte,Under 3.0,1.72
+2026-11-28,2026-11-29,Djurgarden v Hacken,Over 3.5,2.34
+2026-11-28,2026-11-29,Djurgarden v Hacken,Under 3.5,1.61
+2026-11-28,2026-11-29,Djurgarden v Hacken,Over 2.5,1.52
+2026-11-28,2026-11-29,Djurgarden v Hacken,Under 2.5,2.5
+2026-11-28,2026-11-29,Djurgarden v Hacken,Over 3.0,1.86
+2026-11-28,2026-11-29,Djurgarden v Hacken,Under 3.0,1.98
+2026-11-28,2026-11-29,Elfsborg v GAIS,Over 2.5,1.59
+2026-11-28,2026-11-29,Elfsborg v GAIS,Under 2.5,2.38
+2026-11-28,2026-11-29,Elfsborg v GAIS,Over 3.0,1.96
+2026-11-28,2026-11-29,Elfsborg v GAIS,Under 3.0,1.94
+2026-11-28,2026-11-29,Elfsborg v GAIS,Over 3.5,2.35
+2026-11-28,2026-11-29,Elfsborg v GAIS,Under 3.5,1.5
+2026-11-28,2026-11-29,Goteborg v Sirius,Over 3.5,2.38
+2026-11-28,2026-11-29,Goteborg v Sirius,Under 3.5,1.57
+2026-11-28,2026-11-29,Goteborg v Sirius,Over 2.5,1.57
+2026-11-28,2026-11-29,Goteborg v Sirius,Under 2.5,2.38
+2026-11-28,2026-11-29,Goteborg v Sirius,Over 3.0,1.93
+2026-11-28,2026-11-29,Goteborg v Sirius,Under 3.0,1.95
+2026-11-28,2026-11-29,Halmstad v Mjallby,Over 2.5,1.75
+2026-11-28,2026-11-29,Halmstad v Mjallby,Under 2.5,2.12
+2026-11-28,2026-11-29,Halmstad v Mjallby,Over 2.75,1.98
+2026-11-28,2026-11-29,Halmstad v Mjallby,Under 2.75,1.84
+2026-11-28,2026-11-29,Kalmar v AIK,Over 2.5,1.61
+2026-11-28,2026-11-29,Kalmar v AIK,Under 2.5,2.38
+2026-11-28,2026-11-29,Kalmar v AIK,Over 3.0,1.96
+2026-11-28,2026-11-29,Kalmar v AIK,Under 3.0,1.86
+2026-11-28,2026-11-29,Kalmar v AIK,Over 3.5,2.25
+2026-11-28,2026-11-29,Kalmar v AIK,Under 3.5,1.55
+2026-11-28,2026-11-29,Malmo FF v Brommapojkarna,Over 3.5,2.28
+2026-11-28,2026-11-29,Malmo FF v Brommapojkarna,Under 3.5,1.65
+2026-11-28,2026-11-29,Malmo FF v Brommapojkarna,Over 2.5,1.49
+2026-11-28,2026-11-29,Malmo FF v Brommapojkarna,Under 2.5,2.62
+2026-11-28,2026-11-29,Malmo FF v Brommapojkarna,Over 3.25,2.01
+2026-11-28,2026-11-29,Malmo FF v Brommapojkarna,Under 3.25,1.81
+2026-11-28,2026-11-29,Malmo FF v Brommapojkarna,Over 3.0,1.8
+2026-11-28,2026-11-29,Malmo FF v Brommapojkarna,Under 3.0,2.02
+2026-11-28,2026-11-29,Vasteras SK v Hammarby,Over 3.5,2.24
+2026-11-28,2026-11-29,Vasteras SK v Hammarby,Under 3.5,1.74
+2026-11-28,2026-11-29,Vasteras SK v Hammarby,Over 2.5,1.47
+2026-11-28,2026-11-29,Vasteras SK v Hammarby,Under 2.5,2.62
+2026-11-28,2026-11-29,Vasteras SK v Hammarby,Over 3.25,1.96
+2026-11-28,2026-11-29,Vasteras SK v Hammarby,Under 3.25,1.86
+2026-11-28,2026-11-29,Vasteras SK v Hammarby,Over 3.0,1.77
+2026-11-28,2026-11-29,Vasteras SK v Hammarby,Under 3.0,2.06
+2026-11-28,2026-11-28,Grasshoppers v Basel,Over 3.5,2.5
+2026-11-28,2026-11-28,Grasshoppers v Basel,Under 3.5,1.66
+2026-11-28,2026-11-28,Grasshoppers v Basel,Over 2.5,1.53
+2026-11-28,2026-11-28,Grasshoppers v Basel,Under 2.5,2.38
+2026-11-28,2026-11-28,Grasshoppers v Basel,Over 3.0,1.94
+2026-11-28,2026-11-28,Grasshoppers v Basel,Under 3.0,1.95
+2026-11-28,2026-11-28,Vaduz v Zurich,Over 3.5,2.1
+2026-11-28,2026-11-28,Vaduz v Zurich,Under 3.5,1.87
+2026-11-28,2026-11-28,Vaduz v Zurich,Over 3.25,1.78
+2026-11-28,2026-11-28,Vaduz v Zurich,Under 3.25,2.0
+2026-11-28,2026-11-28,Servette v Lausanne,Over 2.5,1.88
+2026-11-28,2026-11-28,Servette v Lausanne,Under 2.5,2.06
+2026-11-28,2026-11-29,Luzern v Lugano,Over 3.25,1.88
+2026-11-28,2026-11-29,Luzern v Lugano,Under 3.25,1.98
+2026-11-28,2026-11-29,Luzern v Lugano,Over 2.5,1.42
+2026-11-28,2026-11-29,Luzern v Lugano,Under 2.5,2.75
+2026-11-28,2026-11-29,Luzern v Lugano,Over 3.5,2.08
+2026-11-28,2026-11-29,Luzern v Lugano,Under 3.5,1.76
+2026-11-28,2026-11-29,Sion v Young Boys,Over 3.5,1.88
+2026-11-28,2026-11-29,Sion v Young Boys,Under 3.5,2.08
+2026-11-28,2026-11-29,Sion v Young Boys,Over 2.5,1.33
+2026-11-28,2026-11-29,Sion v Young Boys,Under 2.5,3.25
+2026-11-28,2026-11-29,Thun v St. Gallen,Over 3.5,2.02
+2026-11-28,2026-11-29,Thun v St. Gallen,Under 3.5,1.85
+2026-11-28,2026-11-29,Thun v St. Gallen,Over 2.5,1.37
+2026-11-28,2026-11-29,Thun v St. Gallen,Under 2.5,3.0
+2026-11-28,2026-11-29,Thun v St. Gallen,Over 3.25,1.78
+2026-11-28,2026-11-29,Thun v St. Gallen,Under 3.25,1.99
+2026-11-28,2026-11-28,Samsunspor v Genclerbirligi,Over 2.5,1.85
+2026-11-28,2026-11-28,Samsunspor v Genclerbirligi,Under 2.5,2.14
+2026-11-28,2026-11-28,Samsunspor v Genclerbirligi,Over 2.75,2.04
+2026-11-28,2026-11-28,Samsunspor v Genclerbirligi,Under 2.75,1.86
+2026-11-28,2026-11-28,Gaziantep v Amedspor,Over 2.5,2.04
+2026-11-28,2026-11-28,Gaziantep v Amedspor,Under 2.5,1.95
+2026-11-28,2026-11-29,Corum v Kocaelispor,Over 2.5,1.98
+2026-11-28,2026-11-29,Corum v Kocaelispor,Under 2.5,1.91
+2026-11-28,2026-11-29,Eyupspor v Buyuksehyr,Over 2.5,1.61
+2026-11-28,2026-11-29,Eyupspor v Buyuksehyr,Under 2.5,2.44
+2026-11-28,2026-11-29,Eyupspor v Buyuksehyr,Over 3.0,1.93
+2026-11-28,2026-11-29,Eyupspor v Buyuksehyr,Under 3.0,1.93
+2026-11-28,2026-11-29,Eyupspor v Buyuksehyr,Over 3.5,2.3
+2026-11-28,2026-11-29,Eyupspor v Buyuksehyr,Under 3.5,1.55
+2026-11-28,2026-11-29,Fenerbahce v Erzurumspor,Over 2.5,1.53
+2026-11-28,2026-11-29,Fenerbahce v Erzurumspor,Under 2.5,2.65
+2026-11-28,2026-11-29,Fenerbahce v Erzurumspor,Over 3.5,2.4
+2026-11-28,2026-11-29,Fenerbahce v Erzurumspor,Under 3.5,1.63
+2026-11-28,2026-11-29,Fenerbahce v Erzurumspor,Over 3.0,1.87
+2026-11-28,2026-11-29,Fenerbahce v Erzurumspor,Under 3.0,1.98
+2026-11-28,2026-11-28,Charlotte v Chicago Fire,Over 3.5,2.08
+2026-11-28,2026-11-28,Charlotte v Chicago Fire,Under 3.5,1.96
+2026-11-28,2026-11-28,Charlotte v Chicago Fire,Over 2.5,1.39
+2026-11-28,2026-11-28,Charlotte v Chicago Fire,Under 2.5,3.0
+2026-11-28,2026-11-28,Houston Dynamo v San Jose Earthquakes,Over 2.5,1.9
+2026-11-28,2026-11-28,Houston Dynamo v San Jose Earthquakes,Under 2.5,2.13
+2026-11-28,2026-11-28,Philadelphia Union v New England Revolution,Over 3.5,2.34
+2026-11-28,2026-11-28,Philadelphia Union v New England Revolution,Under 3.5,1.76
+2026-11-28,2026-11-28,Philadelphia Union v New England Revolution,Over 3.0,1.71
+2026-11-28,2026-11-28,Philadelphia Union v New England Revolution,Under 3.0,2.1
+2026-11-28,2026-11-28,Philadelphia Union v New England Revolution,Over 3.25,2.05
+2026-11-28,2026-11-28,Philadelphia Union v New England Revolution,Under 3.25,1.85
+2026-11-28,2026-11-28,Philadelphia Union v New England Revolution,Over 2.5,1.49
+2026-11-28,2026-11-28,Philadelphia Union v New England Revolution,Under 2.5,2.62
+2026-11-28,2026-11-28,FC Cincinnati v Nashville SC,Over 3.5,2.36
+2026-11-28,2026-11-28,FC Cincinnati v Nashville SC,Under 3.5,1.76
+2026-11-28,2026-11-28,FC Cincinnati v Nashville SC,Over 3.0,1.85
+2026-11-28,2026-11-28,FC Cincinnati v Nashville SC,Under 3.0,2.15
+2026-11-28,2026-11-28,FC Cincinnati v Nashville SC,Over 2.5,1.5
+2026-11-28,2026-11-28,FC Cincinnati v Nashville SC,Under 2.5,2.52
+2026-11-28,2026-11-29,Los Angeles FC v St. Louis City,Over 3.5,2.32
+2026-11-28,2026-11-29,Los Angeles FC v St. Louis City,Under 3.5,1.69
+2026-11-28,2026-11-29,Los Angeles FC v St. Louis City,Over 2.5,1.63
+2026-11-28,2026-11-29,Los Angeles FC v St. Louis City,Under 2.5,2.5
+2026-11-28,2026-11-29,Los Angeles FC v St. Louis City,Over 3.0,1.96
+2026-11-28,2026-11-29,Los Angeles FC v St. Louis City,Under 3.0,1.92
+2026-11-28,2026-11-29,Portland Timbers v FC Dallas,Over 3.5,2.34
+2026-11-28,2026-11-29,Portland Timbers v FC Dallas,Under 3.5,1.82
+2026-11-28,2026-11-29,Portland Timbers v FC Dallas,Over 3.0,1.78
+2026-11-28,2026-11-29,Portland Timbers v FC Dallas,Under 3.0,2.12
+2026-11-28,2026-11-29,Portland Timbers v FC Dallas,Over 3.25,2.06
+2026-11-28,2026-11-29,Portland Timbers v FC Dallas,Under 3.25,1.83
+2026-11-28,2026-11-29,Portland Timbers v FC Dallas,Over 2.5,1.49
+2026-11-28,2026-11-29,Portland Timbers v FC Dallas,Under 2.5,2.62
