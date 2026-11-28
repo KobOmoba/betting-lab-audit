@@ -1,16 +1,16 @@
 # CLV report (SportyBet flag price v SportyBet price ~20 min before kick-off)
 
-_Updated 2026-11-28 16:18 UTC. CLV = flag price ÷ closing price − 1. Positive = the price shortened after we flagged it._
+_Updated 2026-11-28 17:16 UTC. CLV = flag price ÷ closing price − 1. Positive = the price shortened after we flagged it._
 
-- **🟢 chosen picks:** 26 markets · average CLV -0.23% (95% range -1.1% to +0.4%) · price shortened 8 · unchanged 11 · drifted 7
-- **all markets that passed the bar:** 28 markets · average CLV -0.21% (95% range -1.0% to +0.3%) · price shortened 8 · unchanged 13 · drifted 7
-- **shadow (near-misses, failed the bar):** 18 markets · average CLV -0.17% (95% range -0.6% to +0.3%) · price shortened 5 · unchanged 6 · drifted 7
+- **🟢 chosen picks:** 32 markets · average CLV -0.24% (95% range -0.9% to +0.2%) · price shortened 8 · unchanged 15 · drifted 9
+- **all markets that passed the bar:** 36 markets · average CLV -0.24% (95% range -0.9% to +0.2%) · price shortened 8 · unchanged 18 · drifted 10
+- **shadow (near-misses, failed the bar):** 27 markets · average CLV -0.28% (95% range -0.6% to +0.1%) · price shortened 6 · unchanged 10 · drifted 11
 
 _Only closing prices that GitHub holds from BEFORE kick-off count above (outside witness). Closing prices saved to GitHub after kick-off (e.g. the 24 Nov usage-limit day) are read on our own clock only and kept apart:_
 - **closing price saved after kick-off (own clock only, excluded above):** 16 markets · average CLV -0.39% (95% range -1.6% to +0.5%) · price shortened 5 · unchanged 6 · drifted 5
 
 ## Chosen picks by market
-- **hcp:** 22 markets · average CLV -0.27% (95% range -1.2% to +0.4%) · price shortened 7 · unchanged 9 · drifted 6
+- **hcp:** 28 markets · average CLV -0.27% (95% range -1.0% to +0.3%) · price shortened 7 · unchanged 13 · drifted 8
 - **hsc:** 2 markets · average CLV -0.46% (95% range -0.9% to +0.0%) · price shortened 0 · unchanged 1 · drifted 1
 - **o15:** 2 markets · average CLV +0.45% (95% range +0.0% to +0.9%) · price shortened 1 · unchanged 1 · drifted 0
 
@@ -43,5 +43,11 @@ _Only closing prices that GitHub holds from BEFORE kick-off count above (outside
 | 2026-11-27 | Hapoel Kfar Shalem v Hapoel Kfar Saba | At least 2 goals in the match (Over 1.5) | 1.12 | 1.12 | +0.0% |
 | 2026-11-27 | Independiente v Real Oruro | At least 2 goals in the match (Over 1.5) | 1.11 | 1.10 | +0.9% |
 | 2026-11-27 | Dep. Cali v Bucaramanga | Bucaramanga handicap +3 | 1.05 | 1.05 | +0.0% |
+| 2026-11-28 | Charlotte v Chicago Fire | Charlotte handicap +3 | 1.06 | 1.07 | -0.9% |
+| 2026-11-28 | Ipswich v Aston Villa | Ipswich handicap +3 | 1.10 | 1.10 | +0.0% |
+| 2026-11-28 | Torino v Lazio | Torino handicap +3 | 1.08 | 1.08 | +0.0% |
+| 2026-11-28 | Cercle Brugge KSV v KV Mechelen | KV Mechelen handicap +3 | 1.06 | 1.06 | +0.0% |
+| 2026-11-28 | Osijek v Rijeka | Osijek handicap +3 | 1.06 | 1.06 | +0.0% |
+| 2026-11-28 | Hradec Kralove v Bohemians | Bohemians handicap +3 | 1.07 | 1.08 | -0.9% |
 
 _Honest limits: SportyBet only (1xBet blocks automated reading). Small samples mean nothing; the auditor wants hundreds of legs._
