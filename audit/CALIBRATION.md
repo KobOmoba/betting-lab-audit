@@ -1,6 +1,6 @@
 # Calibration report (auditor step 3)
 
-_Updated 2026-11-27 20:30 UTC. "Calibrated" = picks we rate at X% win about X% of the time. Brier: lower is better; "baseline" = always saying the overall hit rate._
+_Updated 2026-11-28 16:19 UTC. "Calibrated" = picks we rate at X% win about X% of the time. Brier: lower is better; "baseline" = always saying the overall hit rate._
 
 ## A) Live 🟢 picks the original bot sent (bot % and model % printed before kick-off)
 
@@ -31,23 +31,23 @@ _Updated 2026-11-27 20:30 UTC. "Calibrated" = picks we rate at X% win about X% o
 
 ## B) Frozen ledger (every judged market, chosen and shadow, settled from FotMob)
 
-- **all frozen markets, model:** 570 picks · said 62% · won 61% (Wilson 95% 57%–65%; day-block 60%–61%) · gap -0.8% · Brier 0.194 v 0.238 baseline
-- **all frozen markets, bot:** 570 picks · said 58% · won 61% (Wilson 95% 57%–65%; day-block 60%–61%) · gap +2.6% · Brier 0.207 v 0.238 baseline
-- **chosen 🟢:** 50 picks · said 90% · won 94% (Wilson 95% 84%–98%; day-block 92%–100%) · gap +3.6% · Brier 0.058 v 0.056 baseline
-- **near-misses (both 80%+, failed a rule):** 57 picks · said 84% · won 77% (Wilson 95% 65%–86%; day-block 68%–86%) · gap -7.0% · Brier 0.173 v 0.176 baseline
+- **all frozen markets, model:** 932 picks · said 61% · won 60% (Wilson 95% 57%–63%; day-block 56%–61%) · gap -1.5% · Brier 0.199 v 0.240 baseline
+- **all frozen markets, bot:** 932 picks · said 60% · won 60% (Wilson 95% 57%–63%; day-block 56%–61%) · gap +0.3% · Brier 0.209 v 0.240 baseline
+- **chosen 🟢:** 82 picks · said 90% · won 94% (Wilson 95% 87%–97%; day-block 92%–100%) · gap +3.4% · Brier 0.059 v 0.057 baseline
+- **near-misses (both 80%+, failed a rule):** 83 picks · said 84% · won 76% (Wilson 95% 66%–84%; day-block 68%–82%) · gap -8.1% · Brier 0.182 v 0.183 baseline
 
 **Bands (model, all frozen markets):**
 
 | Said | Picks | Avg said | Won | Wilson 95% | Gap |
 |---|---|---|---|---|---|
-| 0%–50% | 181 | 35% | 35% | 28%–42% | +0% |
-| 50%–60% | 58 | 55% | 55% | 42%–67% | +0% |
-| 60%–70% | 88 | 65% | 60% | 50%–70% | -5% |
-| 70%–80% | 103 | 75% | 82% | 73%–88% | +6% |
-| 80%–85% | 57 | 82% | 74% | 61%–83% | -9% |
-| 85%–90% | 28 | 88% | 82% | 64%–92% | -6% |
-| 90%–95% | 29 | 92% | 90% | 74%–96% | -2% |
-| 95%–100% | 26 | 98% | 96% | 81%–99% | -2% |
+| 0%–50% | 299 | 34% | 36% | 31%–41% | +1% |
+| 50%–60% | 105 | 55% | 51% | 42%–61% | -4% |
+| 60%–70% | 139 | 65% | 61% | 53%–69% | -4% |
+| 70%–80% | 172 | 75% | 78% | 71%–83% | +3% |
+| 80%–85% | 84 | 82% | 71% | 61%–80% | -11% |
+| 85%–90% | 46 | 88% | 83% | 69%–91% | -5% |
+| 90%–95% | 52 | 92% | 90% | 79%–96% | -2% |
+| 95%–100% | 35 | 98% | 97% | 85%–99% | -1% |
 
 ## Honest limits
 - Sample A is the original bot's own record (sent before kick-off, but kept by the same system). Sample B is frozen and hash-chained, so it is the cleaner test, but it only started on 24 Nov.

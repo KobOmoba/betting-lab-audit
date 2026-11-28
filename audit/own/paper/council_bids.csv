@@ -5116,3 +5116,881 @@ date,match,market,chance,sportybet,value
 2026-11-28,Lara v Barquisimeto,Away Under 2.5,0.883,,
 2026-11-28,Lara v Barquisimeto,Home or Under 2.5,0.717,,
 2026-11-28,Lara v Barquisimeto,Home or GG,0.81,,
+2026-11-28,Al Nasr v Al Msnaa,Home win,0.668,,
+2026-11-28,Al Nasr v Al Msnaa,Home or Draw,0.881,,
+2026-11-28,Al Nasr v Al Msnaa,Under 3.5,0.763,,
+2026-11-28,Al Nasr v Al Msnaa,Away Under 1.5,0.87,,
+2026-11-28,Al Nasr v Al Msnaa,Home Under 2.5,0.717,,
+2026-11-28,Al Nasr v Al Msnaa,Home or Over 2.5,0.749,,
+2026-11-28,Al Nasr v Al Msnaa,Home or Under 2.5,0.918,,
+2026-11-28,Al Nasr v Al Msnaa,Home or GG,0.843,,
+2026-11-28,Cherno More v Botev Plovdiv,Over 1.5,0.78,,
+2026-11-28,Cherno More v Botev Plovdiv,Home Under 2.5,0.851,,
+2026-11-28,Cherno More v Botev Plovdiv,Away Under 2.5,0.733,,
+2026-11-28,Cherno More v Botev Plovdiv,Away or Under 2.5,0.721,,
+2026-11-28,MTK Budapest v Ujpest,Home or Draw,0.73,,
+2026-11-28,MTK Budapest v Ujpest,Over 1.5,0.795,,
+2026-11-28,MTK Budapest v Ujpest,Over 2.5,0.592,,
+2026-11-28,MTK Budapest v Ujpest,Home Under 2.5,0.756,,
+2026-11-28,MTK Budapest v Ujpest,Away Under 2.5,0.747,,
+2026-11-28,MTK Budapest v Ujpest,GG,0.57,,
+2026-11-28,MTK Budapest v Ujpest,Home or Over 2.5,0.765,,
+2026-11-28,MTK Budapest v Ujpest,Away or Over 2.5,0.7,,
+2026-11-28,MTK Budapest v Ujpest,Home or GG,0.818,,
+2026-11-28,MTK Budapest v Ujpest,Away or GG,0.75,,
+2026-11-28,Gaziantep v Amedspor,Away win,0.566,,
+2026-11-28,Gaziantep v Amedspor,Draw or Away,0.748,,
+2026-11-28,Gaziantep v Amedspor,Over 1.5,0.783,,
+2026-11-28,Gaziantep v Amedspor,Over 2.5,0.553,,
+2026-11-28,Gaziantep v Amedspor,Away Over 0.5,0.8,,
+2026-11-28,Gaziantep v Amedspor,Home Under 2.5,0.866,,
+2026-11-28,Gaziantep v Amedspor,Away or Over 2.5,0.717,,
+2026-11-28,Gaziantep v Amedspor,Away or Under 2.5,0.768,,
+2026-11-28,Gaziantep v Amedspor,Away or GG,0.867,,
+2026-11-28,Biesheim v Besancon,Under 3.5,0.829,1.25,0.036
+2026-11-28,Biesheim v Besancon,Away Under 1.5,0.736,1.38,0.015
+2026-11-28,Biesheim v Besancon,Home Under 2.5,0.89,1.12,-0.003
+2026-11-28,Biesheim v Besancon,Away Under 2.5,0.92,1.08,-0.007
+2026-11-28,Biesheim v Besancon,Home or Under 2.5,0.816,1.24,0.012
+2026-11-28,Biesheim v Besancon,Away or Under 2.5,0.776,1.31,0.017
+2026-11-28,Feurs v Annecy,Away win,0.58,1.59,-0.078
+2026-11-28,Feurs v Annecy,Draw or Away,0.809,1.16,-0.061
+2026-11-28,Feurs v Annecy,Over 1.5,0.716,1.22,-0.127
+2026-11-28,Feurs v Annecy,Under 3.5,0.709,1.45,0.027
+2026-11-28,Feurs v Annecy,Home Under 1.5,0.763,1.27,-0.031
+2026-11-28,Feurs v Annecy,Home Under 2.5,0.933,1.05,-0.02
+2026-11-28,Feurs v Annecy,Away Under 2.5,0.731,1.39,0.016
+2026-11-28,Feurs v Annecy,Away or Over 2.5,0.737,1.25,-0.079
+2026-11-28,Feurs v Annecy,Away or Under 2.5,0.843,1.15,-0.03
+2026-11-28,Feurs v Annecy,Away or GG,0.835,1.12,-0.065
+2026-11-28,La Roche v Chateaubriant,Home win,0.653,1.54,0.005
+2026-11-28,La Roche v Chateaubriant,Home or Draw,0.865,1.14,-0.014
+2026-11-28,La Roche v Chateaubriant,Under 3.5,0.731,1.41,0.03
+2026-11-28,La Roche v Chateaubriant,Away Under 1.5,0.835,1.22,0.019
+2026-11-28,La Roche v Chateaubriant,Home Under 2.5,0.704,,
+2026-11-28,La Roche v Chateaubriant,Away Under 2.5,0.963,1.03,-0.008
+2026-11-28,La Roche v Chateaubriant,Home or Over 2.5,0.756,1.25,-0.055
+2026-11-28,La Roche v Chateaubriant,Home or Under 2.5,0.896,1.12,0.004
+2026-11-28,La Roche v Chateaubriant,Home or GG,0.85,1.12,-0.048
+2026-11-28,Esperance Tunis v Wiliete,Home win,0.735,1.34,-0.015
+2026-11-28,Esperance Tunis v Wiliete,Home or Draw,0.957,1.07,0.024
+2026-11-28,Esperance Tunis v Wiliete,Under 3.5,0.891,1.3,0.159
+2026-11-28,Esperance Tunis v Wiliete,Home Under 2.5,0.783,1.4,0.097
+2026-11-28,Esperance Tunis v Wiliete,Home or Over 2.5,0.745,1.22,-0.091
+2026-11-28,Esperance Tunis v Wiliete,Away or Under 2.5,0.737,1.64,0.208
+2026-11-28,Esperance Tunis v Wiliete,Home or GG,0.798,1.11,-0.114
+2026-11-28,Zamalek v Club Africain,Home win,0.51,1.9,-0.031
+2026-11-28,Zamalek v Club Africain,Home or Draw,0.846,1.2,0.016
+2026-11-28,Zamalek v Club Africain,Under 3.5,0.931,1.15,0.071
+2026-11-28,Zamalek v Club Africain,Home Under 1.5,0.708,1.53,0.084
+2026-11-28,Zamalek v Club Africain,Away Under 1.5,0.925,1.16,0.072
+2026-11-28,Zamalek v Club Africain,Home Under 2.5,0.905,1.13,0.023
+2026-11-28,Zamalek v Club Africain,Home or Under 2.5,0.953,1.09,0.039
+2026-11-28,Zamalek v Club Africain,Away or Under 2.5,0.836,1.29,0.079
+2026-11-28,Noah v BKMA,Home win,0.799,1.1,-0.121
+2026-11-28,Noah v BKMA,Home or Draw,0.89,1.02,-0.092
+2026-11-28,Noah v BKMA,Over 1.5,0.803,1.1,-0.174
+2026-11-28,Noah v BKMA,Over 2.5,0.629,1.34,-0.322
+2026-11-28,Noah v BKMA,Home Over 0.5,0.909,,
+2026-11-28,Noah v BKMA,Away Under 1.5,0.75,,
+2026-11-28,Noah v BKMA,Home or Over 2.5,0.8,1.05,-0.16
+2026-11-28,Noah v BKMA,Home or Under 2.5,0.833,1.02,-0.15
+2026-11-28,Noah v BKMA,Home or GG,0.9,1.02,-0.082
+2026-11-28,Austria Vienna v Wolfsberger AC,Over 1.5,0.746,1.25,-0.096
+2026-11-28,Austria Vienna v Wolfsberger AC,Under 3.5,0.717,1.39,-0.004
+2026-11-28,Austria Vienna v Wolfsberger AC,Home Under 2.5,0.771,1.32,-0.009
+2026-11-28,Austria Vienna v Wolfsberger AC,Away Under 2.5,0.833,1.05,-0.125
+2026-11-28,Austria Vienna v Wolfsberger AC,Home or Under 2.5,0.717,1.15,-0.176
+2026-11-28,Austria Vienna v Wolfsberger AC,Home or GG,0.783,1.14,-0.107
+2026-11-28,Anorthosis v Karmiotissa,Home or Draw,0.736,1.12,-0.176
+2026-11-28,Anorthosis v Karmiotissa,Over 1.5,0.758,1.28,-0.088
+2026-11-28,Anorthosis v Karmiotissa,Under 3.5,0.742,1.35,0.001
+2026-11-28,Anorthosis v Karmiotissa,Home Under 2.5,0.753,1.36,-0.015
+2026-11-28,Anorthosis v Karmiotissa,Away Under 2.5,0.85,1.02,-0.133
+2026-11-28,Anorthosis v Karmiotissa,Home or Under 2.5,0.75,1.09,-0.182
+2026-11-28,APOEL v Krasava,Home or Draw,0.769,1.04,-0.2
+2026-11-28,APOEL v Krasava,Over 1.5,0.833,1.18,-0.064
+2026-11-28,APOEL v Krasava,Over 2.5,0.637,1.58,-0.107
+2026-11-28,APOEL v Krasava,Away Under 2.5,0.85,,
+2026-11-28,APOEL v Krasava,GG,0.563,2.25,-0.252
+2026-11-28,APOEL v Krasava,Home or Under 2.5,0.75,1.03,-0.228
+2026-11-28,APOEL v Krasava,Home or GG,0.717,1.05,-0.248
+2026-11-28,Gyirmot v Videoton,Home or Draw,0.815,,
+2026-11-28,Gyirmot v Videoton,Over 1.5,0.777,,
+2026-11-28,Gyirmot v Videoton,Over 2.5,0.561,,
+2026-11-28,Gyirmot v Videoton,Home Under 2.5,0.811,,
+2026-11-28,Gyirmot v Videoton,Away Under 2.5,0.81,,
+2026-11-28,Gyirmot v Videoton,GG,0.552,,
+2026-11-28,Gyirmot v Videoton,Home or Under 2.5,0.724,,
+2026-11-28,Gyirmot v Videoton,Home or GG,0.775,,
+2026-11-28,Gyirmot v Videoton,Away or GG,0.723,,
+2026-11-28,Hapoel Haifa v Ironi Tiberias,Over 1.5,0.746,,
+2026-11-28,Hapoel Haifa v Ironi Tiberias,Home Under 2.5,0.841,,
+2026-11-28,Hapoel Haifa v Ironi Tiberias,Away Under 2.5,0.829,,
+2026-11-28,Hapoel Haifa v Ironi Tiberias,Away or Under 2.5,0.708,,
+2026-11-28,Hapoel Haifa v Ironi Tiberias,Away or GG,0.733,,
+2026-11-28,Bougouba v Derby Academie,Draw or Away,0.74,1.4,
+2026-11-28,Bougouba v Derby Academie,Under 3.5,0.82,,
+2026-11-28,Bougouba v Derby Academie,Home Under 1.5,0.728,,
+2026-11-28,Bougouba v Derby Academie,Home Under 2.5,0.922,,
+2026-11-28,Bougouba v Derby Academie,Away Under 2.5,0.871,,
+2026-11-28,Bougouba v Derby Academie,Home or Under 2.5,0.759,,
+2026-11-28,Bougouba v Derby Academie,Away or Under 2.5,0.82,,
+2026-11-28,COD Meknes v Renaissance Zemamra,Home or Draw,0.808,1.22,
+2026-11-28,COD Meknes v Renaissance Zemamra,Under 3.5,0.823,1.13,
+2026-11-28,COD Meknes v Renaissance Zemamra,Away Under 1.5,0.7,1.16,
+2026-11-28,COD Meknes v Renaissance Zemamra,Home Under 2.5,0.867,1.11,-0.038
+2026-11-28,COD Meknes v Renaissance Zemamra,Away Under 2.5,0.933,1.02,-0.048
+2026-11-28,COD Meknes v Renaissance Zemamra,Home or Under 2.5,0.817,1.09,
+2026-11-28,COD Meknes v Renaissance Zemamra,Away or Under 2.5,0.733,1.25,
+2026-11-28,COD Meknes v Renaissance Zemamra,Home or GG,0.7,1.32,
+2026-11-28,Arka Gdynia v Ruch Chorzow,Home or Draw,0.706,1.54,-0.109
+2026-11-28,Arka Gdynia v Ruch Chorzow,Over 1.5,0.773,1.34,-0.103
+2026-11-28,Arka Gdynia v Ruch Chorzow,Under 3.5,0.7,1.27,-0.111
+2026-11-28,Arka Gdynia v Ruch Chorzow,Home Under 2.5,0.822,1.08,-0.112
+2026-11-28,Arka Gdynia v Ruch Chorzow,Away Under 2.5,0.817,1.14,-0.069
+2026-11-28,Baltika v Akhmat Grozny,Home or Draw,0.722,1.2,
+2026-11-28,Baltika v Akhmat Grozny,Under 3.5,0.783,1.22,
+2026-11-28,Baltika v Akhmat Grozny,Away Under 1.5,0.7,1.2,
+2026-11-28,Baltika v Akhmat Grozny,Home Under 2.5,0.851,1.19,0.013
+2026-11-28,Baltika v Akhmat Grozny,Away Under 2.5,0.917,1.03,-0.056
+2026-11-28,Baltika v Akhmat Grozny,Home or Under 2.5,0.733,1.11,
+2026-11-28,Baltika v Akhmat Grozny,Away or Under 2.5,0.732,1.4,
+2026-11-28,Baltika v Akhmat Grozny,Home or GG,0.733,1.23,
+2026-11-28,Kruger United v Mamelodi Sundowns,Draw or Away,0.796,1.08,-0.14
+2026-11-28,Kruger United v Mamelodi Sundowns,Over 1.5,0.714,1.25,-0.108
+2026-11-28,Kruger United v Mamelodi Sundowns,Home Under 2.5,0.85,1.01,-0.141
+2026-11-28,Kruger United v Mamelodi Sundowns,Away or Under 2.5,0.75,1.05,-0.212
+2026-11-28,Kruger United v Mamelodi Sundowns,Away or GG,0.783,1.09,-0.146
+2026-11-28,Muglaspor v Mardin 1969,Over 1.5,0.765,1.34,-0.103
+2026-11-28,Muglaspor v Mardin 1969,Under 3.5,0.71,1.28,-0.091
+2026-11-28,Muglaspor v Mardin 1969,Home Under 2.5,0.886,1.08,-0.043
+2026-11-28,Muglaspor v Mardin 1969,Away Under 2.5,0.797,1.14,-0.092
+2026-11-28,Muglaspor v Mardin 1969,Away or Under 2.5,0.767,1.23,-0.057
+2026-11-28,Muglaspor v Mardin 1969,Away or GG,0.733,1.27,-0.076
+2026-11-28,Angers v Lens,Draw or Away,0.731,1.19,-0.13
+2026-11-28,Angers v Lens,Over 1.5,0.755,1.24,-0.068
+2026-11-28,Angers v Lens,Home Under 2.5,0.867,1.06,-0.081
+2026-11-28,Angers v Lens,Away Under 2.5,0.703,1.35,-0.051
+2026-11-28,Angers v Lens,Away or Over 2.5,0.7,1.29,-0.097
+2026-11-28,Angers v Lens,Away or Under 2.5,0.783,1.16,-0.091
+2026-11-28,Angers v Lens,Away or GG,0.767,1.14,-0.126
+2026-11-28,L.R. Vicenza v Cesena,Draw or Away,0.747,1.43,-0.075
+2026-11-28,L.R. Vicenza v Cesena,Over 1.5,0.749,1.35,-0.089
+2026-11-28,L.R. Vicenza v Cesena,Home Under 2.5,0.814,1.11,-0.097
+2026-11-28,L.R. Vicenza v Cesena,Away Under 2.5,0.788,1.11,-0.126
+2026-11-28,L.R. Vicenza v Cesena,Home or Over 2.5,0.705,1.54,-0.095
+2026-11-28,L.R. Vicenza v Cesena,Away or Over 2.5,0.706,1.53,-0.093
+2026-11-28,L.R. Vicenza v Cesena,Home or GG,0.773,1.33,-0.091
+2026-11-28,L.R. Vicenza v Cesena,Away or GG,0.795,1.32,-0.088
+2026-11-28,BW Linz v Sturm Graz II,Home win,0.848,1.35,-0.056
+2026-11-28,BW Linz v Sturm Graz II,Home or Draw,0.895,1.09,-0.024
+2026-11-28,BW Linz v Sturm Graz II,Over 1.5,0.873,1.2,-0.218
+2026-11-28,BW Linz v Sturm Graz II,Over 2.5,0.68,1.62,-0.378
+2026-11-28,BW Linz v Sturm Graz II,Away Under 1.5,0.717,1.18,-0.154
+2026-11-28,BW Linz v Sturm Graz II,Home or Over 2.5,0.75,1.17,-0.127
+2026-11-28,BW Linz v Sturm Graz II,Away or Over 2.5,0.7,1.46,-0.352
+2026-11-28,BW Linz v Sturm Graz II,Home or Under 2.5,0.783,1.08,-0.154
+2026-11-28,U. Catolica v Ind. del Valle,Over 1.5,0.796,1.26,-0.109
+2026-11-28,U. Catolica v Ind. del Valle,Over 2.5,0.573,1.84,-0.172
+2026-11-28,U. Catolica v Ind. del Valle,Away Over 0.5,0.778,1.27,-0.094
+2026-11-28,U. Catolica v Ind. del Valle,Home Under 2.5,0.832,1.13,-0.06
+2026-11-28,U. Catolica v Ind. del Valle,GG,0.556,1.64,-0.174
+2026-11-28,U. Catolica v Ind. del Valle,Home or GG,0.733,1.28,-0.096
+2026-11-28,U. Catolica v Ind. del Valle,Away or GG,0.777,1.26,-0.101
+2026-11-28,Newroz v Al Kahraba,Home or Draw,0.848,1.18,-0.055
+2026-11-28,Newroz v Al Kahraba,Over 1.5,0.702,1.34,-0.059
+2026-11-28,Newroz v Al Kahraba,Under 3.5,0.806,1.24,-0.047
+2026-11-28,Newroz v Al Kahraba,Away Under 1.5,0.717,,
+2026-11-28,Newroz v Al Kahraba,Home Under 2.5,0.796,,
+2026-11-28,Newroz v Al Kahraba,Away Under 2.5,0.95,,
+2026-11-28,Newroz v Al Kahraba,Home or Under 2.5,0.767,,
+2026-11-28,Newroz v Al Kahraba,Home or GG,0.788,,
+2026-11-28,Al Ramtha v Al Hussein,Over 1.5,0.721,1.28,-0.077
+2026-11-28,Al Ramtha v Al Hussein,Home Under 2.5,0.833,1.02,-0.15
+2026-11-28,Al Ramtha v Al Hussein,Away Under 2.5,0.737,1.36,-0.052
+2026-11-28,Al Ramtha v Al Hussein,Away or Under 2.5,0.717,1.08,-0.226
+2026-11-28,Al Ramtha v Al Hussein,Away or GG,0.717,1.12,-0.197
+2026-11-28,Zabbar v Balzan,Home or Draw,0.776,1.44,-0.074
+2026-11-28,Zabbar v Balzan,Over 1.5,0.777,1.25,-0.275
+2026-11-28,Zabbar v Balzan,Home Under 2.5,0.803,,
+2026-11-28,Zabbar v Balzan,Away Under 2.5,0.75,,
+2026-11-28,Zabbar v Balzan,GG,0.551,1.61,-0.376
+2026-11-28,Zabbar v Balzan,Home or GG,0.733,,
+2026-11-28,Zabbar v Balzan,Away or GG,0.728,,
+2026-11-28,Slask Wroclaw v GKS Katowice,Over 1.5,0.755,1.19,-0.102
+2026-11-28,Slask Wroclaw v GKS Katowice,Home Under 2.5,0.832,1.14,-0.052
+2026-11-28,Slask Wroclaw v GKS Katowice,Away Under 2.5,0.75,1.27,-0.047
+2026-11-28,Slask Wroclaw v GKS Katowice,GG,0.556,1.53,-0.161
+2026-11-28,Slask Wroclaw v GKS Katowice,Home or GG,0.755,1.28,-0.115
+2026-11-28,Slask Wroclaw v GKS Katowice,Away or GG,0.717,1.16,-0.169
+2026-11-28,AJEL v Ouakam,Home or Draw,0.848,1.19,
+2026-11-28,AJEL v Ouakam,Under 3.5,0.952,,
+2026-11-28,AJEL v Ouakam,Home Under 1.5,0.75,,
+2026-11-28,AJEL v Ouakam,Away Under 1.5,0.883,,
+2026-11-28,AJEL v Ouakam,Home Under 2.5,0.927,,
+2026-11-28,AJEL v Ouakam,Away or Under 2.5,0.872,,
+2026-11-28,ASC HLM v Wally Daan,Home or Draw,0.777,,
+2026-11-28,ASC HLM v Wally Daan,Under 3.5,0.903,,
+2026-11-28,ASC HLM v Wally Daan,Home Under 1.5,0.755,,
+2026-11-28,ASC HLM v Wally Daan,Away Under 1.5,0.816,,
+2026-11-28,ASC HLM v Wally Daan,Home Under 2.5,0.929,,
+2026-11-28,ASC HLM v Wally Daan,Away Under 2.5,0.956,,
+2026-11-28,ASC HLM v Wally Daan,Home or Under 2.5,0.844,,
+2026-11-28,ASC HLM v Wally Daan,Away or Under 2.5,0.843,,
+2026-11-28,Mura v Maribor,Over 1.5,0.733,1.29,-0.101
+2026-11-28,Mura v Maribor,Under 3.5,0.708,1.33,-0.058
+2026-11-28,Mura v Maribor,Home Under 2.5,0.9,1.04,-0.064
+2026-11-28,Mura v Maribor,Away Under 2.5,0.733,1.26,-0.076
+2026-11-28,Mura v Maribor,Away or Under 2.5,0.767,1.15,-0.118
+2026-11-28,Mura v Maribor,Away or GG,0.75,1.17,-0.123
+2026-11-28,Uzbekistan W v Papua New Guinea W,Home win,0.944,1.02,-0.037
+2026-11-28,Uzbekistan W v Papua New Guinea W,Over 1.5,0.819,,
+2026-11-28,Uzbekistan W v Papua New Guinea W,Over 2.5,0.67,1.24,-0.17
+2026-11-28,Uzbekistan W v Papua New Guinea W,Home Over 1.5,0.841,,
+2026-11-28,Uzbekistan W v Papua New Guinea W,Home or Over 2.5,0.947,,
+2026-11-28,Uzbekistan W v Papua New Guinea W,Home or GG,0.963,,
+2026-11-28,Uzbekistan W v Papua New Guinea W,1X & Over 1.5,0.857,,
+2026-11-28,Torino v Lazio,Draw or Away,0.733,1.32,-0.056
+2026-11-28,Torino v Lazio,Over 1.5,0.786,1.28,-0.088
+2026-11-28,Torino v Lazio,Over 2.5,0.56,1.9,-0.133
+2026-11-28,Torino v Lazio,Home Under 2.5,0.9,1.1,-0.01
+2026-11-28,Torino v Lazio,Away Under 2.5,0.756,1.21,-0.086
+2026-11-28,Torino v Lazio,GG,0.569,1.75,-0.125
+2026-11-28,Torino v Lazio,Away or Over 2.5,0.724,1.41,-0.074
+2026-11-28,Torino v Lazio,Away or Under 2.5,0.75,1.24,-0.07
+2026-11-28,Torino v Lazio,Away or GG,0.783,1.22,-0.073
+2026-11-28,Bourg en Bresse v Thionville,Over 1.5,0.702,1.23,-0.136
+2026-11-28,Bourg en Bresse v Thionville,Under 3.5,0.725,1.43,0.037
+2026-11-28,Bourg en Bresse v Thionville,Home Under 2.5,0.851,1.17,-0.004
+2026-11-28,Bourg en Bresse v Thionville,Away Under 2.5,0.851,1.16,-0.012
+2026-11-28,Bourg en Bresse v Thionville,Home or Under 2.5,0.72,1.39,0.001
+2026-11-28,Bourg en Bresse v Thionville,Away or Under 2.5,0.72,1.39,0.001
+2026-11-28,Bourg en Bresse v Thionville,Home or GG,0.734,1.25,-0.082
+2026-11-28,Bourg en Bresse v Thionville,Away or GG,0.734,1.26,-0.075
+2026-11-28,Chambly v Avranches,Under 3.5,0.814,1.26,0.026
+2026-11-28,Chambly v Avranches,Away Under 1.5,0.736,1.37,0.008
+2026-11-28,Chambly v Avranches,Home Under 2.5,0.874,1.14,-0.004
+2026-11-28,Chambly v Avranches,Away Under 2.5,0.92,1.08,-0.007
+2026-11-28,Chambly v Avranches,Home or Under 2.5,0.815,1.23,0.003
+2026-11-28,Chambly v Avranches,Away or Under 2.5,0.754,1.34,0.011
+2026-11-28,Chambly v Avranches,Home or GG,0.706,1.29,-0.089
+2026-11-28,Nimes v Grenoble,Draw or Away,0.719,1.41,0.013
+2026-11-28,Nimes v Grenoble,Under 3.5,0.819,1.26,0.032
+2026-11-28,Nimes v Grenoble,Home Under 1.5,0.754,1.42,0.071
+2026-11-28,Nimes v Grenoble,Home Under 2.5,0.929,1.09,0.012
+2026-11-28,Nimes v Grenoble,Away Under 2.5,0.868,1.11,-0.036
+2026-11-28,Nimes v Grenoble,Home or Under 2.5,0.749,1.29,-0.034
+2026-11-28,Nimes v Grenoble,Away or Under 2.5,0.829,1.26,0.045
+2026-11-28,Nimes v Grenoble,Away or GG,0.713,1.33,-0.051
+2026-11-28,Saint-Pryve v Selongey,Home win,0.551,1.78,-0.019
+2026-11-28,Saint-Pryve v Selongey,Home or Draw,0.81,1.18,-0.044
+2026-11-28,Saint-Pryve v Selongey,Under 3.5,0.799,1.31,0.047
+2026-11-28,Saint-Pryve v Selongey,Away Under 1.5,0.818,,
+2026-11-28,Saint-Pryve v Selongey,Home Under 2.5,0.803,1.26,0.011
+2026-11-28,Saint-Pryve v Selongey,Away Under 2.5,0.956,,
+2026-11-28,Saint-Pryve v Selongey,Home or Under 2.5,0.878,1.14,0.001
+2026-11-28,Saint-Pryve v Selongey,Home or GG,0.782,1.18,-0.077
+2026-11-28,Osijek v Rijeka,Over 1.5,0.71,1.29,-0.108
+2026-11-28,Osijek v Rijeka,Under 3.5,0.75,1.34,0.005
+2026-11-28,Osijek v Rijeka,Home Under 1.5,0.711,1.37,-0.026
+2026-11-28,Osijek v Rijeka,Home Under 2.5,0.883,1.07,-0.055
+2026-11-28,Osijek v Rijeka,Away Under 2.5,0.817,1.2,-0.02
+2026-11-28,Osijek v Rijeka,Home or Under 2.5,0.741,1.44,0.002
+2026-11-28,Osijek v Rijeka,Away or Under 2.5,0.796,1.21,-0.037
+2026-11-28,Hradec Kralove v Bohemians,Over 1.5,0.76,1.25,-0.09
+2026-11-28,Hradec Kralove v Bohemians,Under 3.5,0.75,1.4,0.038
+2026-11-28,Hradec Kralove v Bohemians,Home Under 2.5,0.857,1.25,-0.005
+2026-11-28,Hradec Kralove v Bohemians,Away Under 2.5,0.833,1.08,-0.1
+2026-11-28,Hradec Kralove v Bohemians,Home or Under 2.5,0.7,1.22,-0.146
+2026-11-28,Hradec Kralove v Bohemians,Away or Under 2.5,0.7,1.51,-0.007
+2026-11-28,Maccabi Tel Aviv v Hapoel Petah Tikva,Home win,0.791,,
+2026-11-28,Maccabi Tel Aviv v Hapoel Petah Tikva,Home or Draw,0.908,,
+2026-11-28,Maccabi Tel Aviv v Hapoel Petah Tikva,Over 1.5,0.796,,
+2026-11-28,Maccabi Tel Aviv v Hapoel Petah Tikva,Over 2.5,0.606,,
+2026-11-28,Maccabi Tel Aviv v Hapoel Petah Tikva,Home Over 0.5,0.905,,
+2026-11-28,Maccabi Tel Aviv v Hapoel Petah Tikva,Away Under 1.5,0.717,,
+2026-11-28,Maccabi Tel Aviv v Hapoel Petah Tikva,Away Under 2.5,0.9,,
+2026-11-28,Maccabi Tel Aviv v Hapoel Petah Tikva,Home or Over 2.5,0.817,,
+2026-11-28,Maccabi Tel Aviv v Hapoel Petah Tikva,Away or Over 2.5,0.7,,
+2026-11-28,Maccabi Tel Aviv v Hapoel Petah Tikva,Home or Under 2.5,0.8,,
+2026-11-28,Maccabi Tel Aviv v Hapoel Petah Tikva,Home or GG,0.85,,
+2026-11-28,Rosenborg v Molde,Home or Draw,0.723,1.3,-0.061
+2026-11-28,Rosenborg v Molde,Over 1.5,0.897,1.1,-0.036
+2026-11-28,Rosenborg v Molde,Over 2.5,0.768,1.34,-0.06
+2026-11-28,Rosenborg v Molde,Home Over 0.5,0.926,1.1,-0.025
+2026-11-28,Rosenborg v Molde,Away Over 0.5,0.825,1.23,-0.059
+2026-11-28,Rosenborg v Molde,Away Under 2.5,0.733,1.23,-0.098
+2026-11-28,Rosenborg v Molde,GG,0.597,1.37,-0.182
+2026-11-28,Rosenborg v Molde,Home or Over 2.5,0.767,1.16,-0.111
+2026-11-28,Rosenborg v Molde,Away or Over 2.5,0.833,1.22,-0.063
+2026-11-28,Rosenborg v Molde,Home or GG,0.783,1.09,-0.146
+2026-11-28,Rosenborg v Molde,Away or GG,0.75,1.21,-0.093
+2026-11-28,Dakar SC v Casa,Home or Draw,0.773,1.34,
+2026-11-28,Dakar SC v Casa,Draw or Away,0.753,1.39,
+2026-11-28,Dakar SC v Casa,Under 3.5,0.862,,
+2026-11-28,Dakar SC v Casa,Home Under 1.5,0.774,,
+2026-11-28,Dakar SC v Casa,Away Under 1.5,0.788,,
+2026-11-28,Dakar SC v Casa,Home Under 2.5,0.938,,
+2026-11-28,Dakar SC v Casa,Away Under 2.5,0.91,,
+2026-11-28,Dakar SC v Casa,Home or Under 2.5,0.829,,
+2026-11-28,Dakar SC v Casa,Away or Under 2.5,0.853,,
+2026-11-28,Pikine v Mbour,Home or Draw,0.805,,
+2026-11-28,Pikine v Mbour,Under 3.5,0.953,,
+2026-11-28,Pikine v Mbour,Home Under 1.5,0.799,,
+2026-11-28,Pikine v Mbour,Away Under 1.5,0.876,,
+2026-11-28,Pikine v Mbour,Home Under 2.5,0.934,,
+2026-11-28,Pikine v Mbour,Home or Under 2.5,0.942,,
+2026-11-28,Pikine v Mbour,Away or Under 2.5,0.887,,
+2026-11-28,US Goree v Teungueth,Home or Draw,0.815,1.35,
+2026-11-28,US Goree v Teungueth,Home Under 1.5,0.833,,
+2026-11-28,US Goree v Teungueth,Away or Under 2.5,0.867,,
+2026-11-28,Slovan Bratislava v Kosice,Home or Draw,0.788,1.15,-0.094
+2026-11-28,Slovan Bratislava v Kosice,Over 1.5,0.857,,
+2026-11-28,Slovan Bratislava v Kosice,Over 2.5,0.66,1.38,-0.318
+2026-11-28,Slovan Bratislava v Kosice,Away Over 0.5,0.782,1.37,-0.261
+2026-11-28,Slovan Bratislava v Kosice,Away Under 2.5,0.767,1.09,-0.164
+2026-11-28,Slovan Bratislava v Kosice,GG,0.565,1.48,-0.324
+2026-11-28,Slovan Bratislava v Kosice,Home or Over 2.5,0.767,1.14,-0.144
+2026-11-28,Slovan Bratislava v Kosice,Away or Over 2.5,0.767,1.27,-0.276
+2026-11-28,Slovan Bratislava v Kosice,Home or GG,0.8,1.06,-0.152
+2026-11-28,Slovan Bratislava v Kosice,Away or GG,0.747,1.36,-0.267
+2026-11-28,Grasshoppers v Basel,Over 1.5,0.812,1.18,-0.064
+2026-11-28,Grasshoppers v Basel,Over 2.5,0.615,1.58,-0.106
+2026-11-28,Grasshoppers v Basel,Home Under 2.5,0.767,1.16,-0.111
+2026-11-28,Grasshoppers v Basel,Away Under 2.5,0.75,1.27,-0.047
+2026-11-28,Grasshoppers v Basel,GG,0.571,1.5,-0.143
+2026-11-28,Grasshoppers v Basel,Away or Over 2.5,0.715,1.28,-0.084
+2026-11-28,Grasshoppers v Basel,Home or GG,0.751,1.25,-0.074
+2026-11-28,Grasshoppers v Basel,Away or GG,0.733,1.16,-0.149
+2026-11-28,Vaduz v Zurich,Over 1.5,0.861,1.11,-0.05
+2026-11-28,Vaduz v Zurich,Over 2.5,0.711,1.39,-0.076
+2026-11-28,Vaduz v Zurich,Home Over 0.5,0.908,1.14,-0.044
+2026-11-28,Vaduz v Zurich,Away Under 2.5,0.712,1.27,-0.095
+2026-11-28,Vaduz v Zurich,GG,0.598,1.35,-0.193
+2026-11-28,Vaduz v Zurich,Home or Over 2.5,0.839,1.21,-0.058
+2026-11-28,Vaduz v Zurich,Away or Over 2.5,0.824,1.22,-0.074
+2026-11-28,Vaduz v Zurich,Home or GG,0.883,1.13,-0.052
+2026-11-28,Vaduz v Zurich,Away or GG,0.8,1.16,-0.074
+2026-11-28,Wil v Yverdon,Over 1.5,0.804,1.18,-0.073
+2026-11-28,Wil v Yverdon,Over 2.5,0.562,1.6,-0.114
+2026-11-28,Wil v Yverdon,Away Over 0.5,0.803,1.18,-0.064
+2026-11-28,Wil v Yverdon,Home Under 2.5,0.867,1.16,-0.012
+2026-11-28,Wil v Yverdon,Away Under 2.5,0.71,1.25,-0.113
+2026-11-28,Wil v Yverdon,Away or Over 2.5,0.733,1.3,-0.078
+2026-11-28,Wil v Yverdon,Away or Under 2.5,0.717,1.36,-0.025
+2026-11-28,Wil v Yverdon,Away or GG,0.783,1.17,-0.084
+2026-11-28,Xamax v Stade Nyonnais,Home win,0.691,1.43,-0.029
+2026-11-28,Xamax v Stade Nyonnais,Home or Draw,0.822,1.13,-0.071
+2026-11-28,Xamax v Stade Nyonnais,Over 1.5,0.803,1.15,-0.077
+2026-11-28,Xamax v Stade Nyonnais,Over 2.5,0.629,1.48,-0.098
+2026-11-28,Xamax v Stade Nyonnais,Away Under 1.5,0.7,1.29,-0.097
+2026-11-28,Xamax v Stade Nyonnais,Away Under 2.5,0.883,1.05,-0.073
+2026-11-28,Xamax v Stade Nyonnais,GG,0.553,1.62,-0.14
+2026-11-28,Xamax v Stade Nyonnais,Home or Over 2.5,0.757,1.16,-0.122
+2026-11-28,Xamax v Stade Nyonnais,Home or Under 2.5,0.75,1.13,-0.153
+2026-11-28,Xamax v Stade Nyonnais,Home or GG,0.817,1.07,-0.126
+2026-11-28,Cercle Brugge KSV v KV Mechelen,Home or Draw,0.763,1.32,-0.036
+2026-11-28,Cercle Brugge KSV v KV Mechelen,Over 1.5,0.775,1.28,-0.05
+2026-11-28,Cercle Brugge KSV v KV Mechelen,Over 2.5,0.577,1.86,-0.081
+2026-11-28,Cercle Brugge KSV v KV Mechelen,Home Under 2.5,0.704,1.21,-0.148
+2026-11-28,Cercle Brugge KSV v KV Mechelen,Away Under 2.5,0.8,1.09,-0.128
+2026-11-28,Cercle Brugge KSV v KV Mechelen,Home or Over 2.5,0.776,1.39,-0.043
+2026-11-28,Cercle Brugge KSV v KV Mechelen,Away or Over 2.5,0.716,1.51,-0.072
+2026-11-28,Cercle Brugge KSV v KV Mechelen,Home or GG,0.817,1.22,-0.039
+2026-11-28,Cercle Brugge KSV v KV Mechelen,Away or GG,0.733,1.37,-0.086
+2026-11-28,Holywell v Llandudno,Away win,0.552,1.59,-0.122
+2026-11-28,Holywell v Llandudno,Over 1.5,0.818,1.16,-0.067
+2026-11-28,Holywell v Llandudno,Over 2.5,0.601,1.54,-0.103
+2026-11-28,Holywell v Llandudno,Home Under 2.5,0.853,1.07,-0.088
+2026-11-28,Holywell v Llandudno,GG,0.573,1.57,-0.139
+2026-11-28,Holywell v Llandudno,Home or Over 2.5,0.771,1.37,-0.102
+2026-11-28,Holywell v Llandudno,Away or Over 2.5,0.775,1.2,-0.071
+2026-11-28,Holywell v Llandudno,Away or Under 2.5,0.764,1.18,-0.098
+2026-11-28,Holywell v Llandudno,Home or GG,0.733,1.4,-0.115
+2026-11-28,Holywell v Llandudno,Away or GG,0.861,1.09,-0.061
+2026-11-28,Charlotte v Chicago Fire,Home or Draw,0.752,1.53,-0.093
+2026-11-28,Charlotte v Chicago Fire,Over 1.5,0.849,1.11,-0.059
+2026-11-28,Charlotte v Chicago Fire,Over 2.5,0.675,1.4,-0.089
+2026-11-28,Charlotte v Chicago Fire,Home Over 0.5,0.899,1.17,-0.06
+2026-11-28,Charlotte v Chicago Fire,Away Over 0.5,0.761,1.15,-0.125
+2026-11-28,Charlotte v Chicago Fire,Away Under 2.5,0.75,1.32,-0.01
+2026-11-28,Charlotte v Chicago Fire,GG,0.595,1.37,-0.184
+2026-11-28,Charlotte v Chicago Fire,Home or Over 2.5,0.833,1.24,-0.065
+2026-11-28,Charlotte v Chicago Fire,Away or Over 2.5,0.786,1.23,-0.061
+2026-11-28,Charlotte v Chicago Fire,Home or GG,0.85,1.17,-0.06
+2026-11-28,Charlotte v Chicago Fire,Away or GG,0.781,1.15,-0.102
+2026-11-28,Ipswich v Aston Villa,Draw or Away,0.735,1.33,-0.045
+2026-11-28,Ipswich v Aston Villa,Over 1.5,0.776,1.17,-0.091
+2026-11-28,Ipswich v Aston Villa,Home Over 0.5,0.746,1.3,-0.072
+2026-11-28,Ipswich v Aston Villa,Home Under 2.5,0.805,1.16,-0.066
+2026-11-28,Ipswich v Aston Villa,Away Under 2.5,0.717,1.33,-0.047
+2026-11-28,Ipswich v Aston Villa,GG,0.56,1.52,-0.149
+2026-11-28,Ipswich v Aston Villa,Home or Over 2.5,0.736,1.36,-0.086
+2026-11-28,Ipswich v Aston Villa,Away or Over 2.5,0.717,1.28,-0.083
+2026-11-28,Ipswich v Aston Villa,Home or GG,0.78,1.28,-0.087
+2026-11-28,Ipswich v Aston Villa,Away or GG,0.75,1.15,-0.138
+2026-11-28,Elche v Atl. Madrid,Draw or Away,0.758,1.14,-0.136
+2026-11-28,Elche v Atl. Madrid,Over 1.5,0.759,1.23,-0.067
+2026-11-28,Elche v Atl. Madrid,Home Under 2.5,0.893,1.04,-0.071
+2026-11-28,Elche v Atl. Madrid,Away Under 2.5,0.763,1.44,-0.016
+2026-11-28,Elche v Atl. Madrid,Away or Over 2.5,0.714,1.23,-0.122
+2026-11-28,Elche v Atl. Madrid,Away or Under 2.5,0.767,1.11,-0.149
+2026-11-28,Elche v Atl. Madrid,Away or GG,0.813,1.11,-0.098
+2026-11-28,Stuttgart v Eintracht Frankfurt,Home or Draw,0.74,1.28,-0.053
+2026-11-28,Stuttgart v Eintracht Frankfurt,Over 1.5,0.799,1.08,-0.137
+2026-11-28,Stuttgart v Eintracht Frankfurt,Over 2.5,0.613,1.29,-0.209
+2026-11-28,Stuttgart v Eintracht Frankfurt,Away Under 2.5,0.833,1.24,0.003
+2026-11-28,Stuttgart v Eintracht Frankfurt,GG,0.561,1.34,-0.249
+2026-11-28,Stuttgart v Eintracht Frankfurt,Home or Over 2.5,0.717,1.14,-0.183
+2026-11-28,Stuttgart v Eintracht Frankfurt,Away or Over 2.5,0.788,1.2,-0.055
+2026-11-28,Stuttgart v Eintracht Frankfurt,Home or GG,0.767,1.08,-0.172
+2026-11-28,Stuttgart v Eintracht Frankfurt,Away or GG,0.74,1.21,-0.104
+2026-11-28,US Castanet v Pau FC,Away win,0.644,1.52,-0.021
+2026-11-28,US Castanet v Pau FC,Draw or Away,0.854,1.15,-0.018
+2026-11-28,US Castanet v Pau FC,Over 1.5,0.72,1.22,-0.121
+2026-11-28,US Castanet v Pau FC,Under 3.5,0.703,1.45,0.019
+2026-11-28,US Castanet v Pau FC,Home Under 1.5,0.809,1.25,0.011
+2026-11-28,US Castanet v Pau FC,Home Under 2.5,0.953,1.04,-0.009
+2026-11-28,US Castanet v Pau FC,Away or Over 2.5,0.765,1.23,-0.059
+2026-11-28,US Castanet v Pau FC,Away or Under 2.5,0.879,1.13,-0.006
+2026-11-28,US Castanet v Pau FC,Away or GG,0.858,1.11,-0.048
+2026-11-28,Siroki Brijeg v Zrinjski,Away win,0.602,,
+2026-11-28,Siroki Brijeg v Zrinjski,Draw or Away,0.769,,
+2026-11-28,Siroki Brijeg v Zrinjski,Over 1.5,0.765,,
+2026-11-28,Siroki Brijeg v Zrinjski,Under 3.5,0.787,,
+2026-11-28,Siroki Brijeg v Zrinjski,Home Under 1.5,0.783,,
+2026-11-28,Siroki Brijeg v Zrinjski,Home Under 2.5,0.959,,
+2026-11-28,Siroki Brijeg v Zrinjski,Away Under 2.5,0.783,,
+2026-11-28,Siroki Brijeg v Zrinjski,Away or Under 2.5,0.817,,
+2026-11-28,Siroki Brijeg v Zrinjski,Away or GG,0.783,,
+2026-11-28,Al Ahli SC v Al Taawon,Home win,0.799,1.38,-0.147
+2026-11-28,Al Ahli SC v Al Taawon,Home or Draw,0.879,1.1,-0.072
+2026-11-28,Al Ahli SC v Al Taawon,Over 1.5,0.851,1.19,-0.134
+2026-11-28,Al Ahli SC v Al Taawon,Over 2.5,0.659,1.61,-0.235
+2026-11-28,Al Ahli SC v Al Taawon,Home Over 0.5,0.925,1.08,-0.099
+2026-11-28,Al Ahli SC v Al Taawon,Away Under 1.5,0.7,1.19,-0.167
+2026-11-28,Al Ahli SC v Al Taawon,Away Under 2.5,0.85,1.03,-0.124
+2026-11-28,Al Ahli SC v Al Taawon,Home or Over 2.5,0.75,1.18,-0.132
+2026-11-28,Al Ahli SC v Al Taawon,Home or Under 2.5,0.783,1.09,-0.146
+2026-11-28,Al Ahli SC v Al Taawon,Home or GG,0.867,1.08,-0.099
+2026-11-28,Partizan v Radnicki Nis,Home or Draw,0.73,1.09,-0.204
+2026-11-28,Partizan v Radnicki Nis,Over 1.5,0.744,1.15,-0.144
+2026-11-28,Partizan v Radnicki Nis,Away Under 2.5,0.867,1.03,-0.107
+2026-11-28,Partizan v Radnicki Nis,Home or Over 2.5,0.717,1.14,-0.183
+2026-11-28,Partizan v Radnicki Nis,Home or Under 2.5,0.717,1.1,-0.212
+2026-11-28,Partizan v Radnicki Nis,Home or GG,0.75,1.06,-0.205
+2026-11-28,Eibar v Burgos CF,Over 1.5,0.735,1.38,-0.093
+2026-11-28,Eibar v Burgos CF,Under 3.5,0.733,1.25,-0.083
+2026-11-28,Eibar v Burgos CF,Away Under 1.5,0.7,1.23,-0.139
+2026-11-28,Eibar v Burgos CF,Home Under 2.5,0.833,1.2,-0.014
+2026-11-28,Eibar v Burgos CF,Away Under 2.5,0.867,1.03,-0.107
+2026-11-28,Eibar v Burgos CF,Home or Under 2.5,0.767,1.13,-0.134
+2026-11-28,Eibar v Burgos CF,Away or Under 2.5,0.767,1.41,-0.015
+2026-11-28,PSV v G.A. Eagles,Home win,0.809,1.23,-0.01
+2026-11-28,PSV v G.A. Eagles,Home or Draw,0.845,1.07,-0.096
+2026-11-28,PSV v G.A. Eagles,Over 1.5,0.884,1.07,-0.054
+2026-11-28,PSV v G.A. Eagles,Over 2.5,0.744,1.25,-0.07
+2026-11-28,PSV v G.A. Eagles,Home Over 0.5,0.949,,
+2026-11-28,PSV v G.A. Eagles,Away Under 2.5,0.8,1.06,-0.152
+2026-11-28,PSV v G.A. Eagles,GG,0.592,1.61,-0.071
+2026-11-28,PSV v G.A. Eagles,Home or Over 2.5,0.8,1.07,-0.144
+2026-11-28,PSV v G.A. Eagles,Away or Over 2.5,0.75,1.2,-0.1
+2026-11-28,PSV v G.A. Eagles,Home or GG,0.85,1.02,-0.133
+2026-11-28,PSV v G.A. Eagles,Away or GG,0.72,1.52,-0.083
+2026-11-28,Motherwell v Hibernian,Over 1.5,0.734,1.22,-0.104
+2026-11-28,Motherwell v Hibernian,Under 3.5,0.7,1.47,0.029
+2026-11-28,Motherwell v Hibernian,Home Under 2.5,0.837,1.18,-0.013
+2026-11-28,Motherwell v Hibernian,Away Under 2.5,0.8,1.18,-0.056
+2026-11-28,Motherwell v Hibernian,Away or Under 2.5,0.701,1.41,-0.011
+2026-11-28,Motherwell v Hibernian,Home or GG,0.75,1.24,-0.081
+2026-11-28,Academico Viseu v Alverca,Home or Draw,0.798,1.45,-0.062
+2026-11-28,Academico Viseu v Alverca,Over 1.5,0.73,1.33,-0.102
+2026-11-28,Academico Viseu v Alverca,Under 3.5,0.733,1.32,-0.032
+2026-11-28,Academico Viseu v Alverca,Away Under 1.5,0.731,,
+2026-11-28,Academico Viseu v Alverca,Home Under 2.5,0.813,1.13,-0.082
+2026-11-28,Academico Viseu v Alverca,Away Under 2.5,0.9,,
+2026-11-28,Academico Viseu v Alverca,Home or Under 2.5,0.75,1.31,-0.017
+2026-11-28,Academico Viseu v Alverca,Home or GG,0.773,1.32,-0.088
+2026-11-28,St Etienne v Villefranche,Home win,0.742,1.31,-0.028
+2026-11-28,St Etienne v Villefranche,Home or Draw,0.91,1.08,-0.017
+2026-11-28,St Etienne v Villefranche,Over 1.5,0.749,1.17,-0.123
+2026-11-28,St Etienne v Villefranche,Over 2.5,0.56,1.55,-0.132
+2026-11-28,St Etienne v Villefranche,Away Under 1.5,0.861,,
+2026-11-28,St Etienne v Villefranche,Home or Over 2.5,0.821,1.15,-0.056
+2026-11-28,St Etienne v Villefranche,Home or Under 2.5,0.922,1.07,-0.014
+2026-11-28,St Etienne v Villefranche,Home or GG,0.897,1.07,-0.04
+2026-11-28,St Etienne v Villefranche,1X & Over 1.5,0.734,1.24,-0.09
+2026-11-28,Kifisia v Kalamata,Home or Draw,0.773,1.27,-0.018
+2026-11-28,Kifisia v Kalamata,Over 1.5,0.733,1.33,-0.118
+2026-11-28,Kifisia v Kalamata,Home Under 2.5,0.728,1.19,-0.134
+2026-11-28,Kifisia v Kalamata,Away Under 2.5,0.75,1.06,-0.205
+2026-11-28,Kifisia v Kalamata,Away or GG,0.733,1.48,-0.169
+2026-11-28,Wiltz v Hostert,Over 1.5,0.818,1.12,-0.196
+2026-11-28,Wiltz v Hostert,Over 2.5,0.581,1.43,-0.339
+2026-11-28,Wiltz v Hostert,GG,0.571,1.37,-0.297
+2026-11-28,Wiltz v Hostert,Home or Over 2.5,0.75,1.25,-0.23
+2026-11-28,Wiltz v Hostert,Away or Over 2.5,0.75,1.23,-0.214
+2026-11-28,Wiltz v Hostert,Home or GG,0.767,1.17,-0.182
+2026-11-28,Wiltz v Hostert,Away or GG,0.8,1.14,-0.163
+2026-11-28,Canada W v Panama W,Home win,0.934,1.04,-0.029
+2026-11-28,Canada W v Panama W,Over 1.5,0.745,1.08,-0.195
+2026-11-28,Canada W v Panama W,Over 2.5,0.554,1.3,-0.28
+2026-11-28,Canada W v Panama W,Home Over 1.5,0.777,,
+2026-11-28,Canada W v Panama W,Home or Over 2.5,0.934,1.02,-0.047
+2026-11-28,Canada W v Panama W,Home or GG,0.942,,
+2026-11-28,Canada W v Panama W,1X & Over 1.5,0.785,1.07,-0.16
+2026-11-28,Ballymena v Cliftonville,Over 1.5,0.752,1.19,-0.105
+2026-11-28,Ballymena v Cliftonville,Home Under 2.5,0.846,1.15,-0.027
+2026-11-28,Ballymena v Cliftonville,Away Under 2.5,0.744,1.23,-0.085
+2026-11-28,Ballymena v Cliftonville,Home or Over 2.5,0.702,1.35,-0.092
+2026-11-28,Ballymena v Cliftonville,Away or Over 2.5,0.733,1.31,-0.078
+2026-11-28,Ballymena v Cliftonville,Away or Under 2.5,0.724,1.35,-0.024
+2026-11-28,Ballymena v Cliftonville,Home or GG,0.74,1.25,-0.082
+2026-11-28,Ballymena v Cliftonville,Away or GG,0.75,1.18,-0.115
+2026-11-28,Lusitania FC v Vizela,Home or Draw,0.762,1.33,-0.063
+2026-11-28,Lusitania FC v Vizela,Over 1.5,0.706,1.33,-0.088
+2026-11-28,Lusitania FC v Vizela,Under 3.5,0.719,1.29,-0.072
+2026-11-28,Lusitania FC v Vizela,Home Under 2.5,0.817,1.15,-0.06
+2026-11-28,Lusitania FC v Vizela,Away Under 2.5,0.867,1.08,-0.064
+2026-11-28,Lusitania FC v Vizela,Home or GG,0.733,1.26,-0.076
+2026-11-28,Sporting CP B v Amarante,Home or Draw,0.791,,
+2026-11-28,Sporting CP B v Amarante,Under 3.5,0.823,,
+2026-11-28,Sporting CP B v Amarante,Away Under 1.5,0.759,,
+2026-11-28,Sporting CP B v Amarante,Home Under 2.5,0.838,,
+2026-11-28,Sporting CP B v Amarante,Away Under 2.5,0.953,,
+2026-11-28,Sporting CP B v Amarante,Home or Under 2.5,0.792,,
+2026-11-28,Sporting CP B v Amarante,Home or GG,0.742,,
+2026-11-28,FCSB v Csikszereda M. Ciuc,Home or Draw,0.841,1.05,-0.117
+2026-11-28,FCSB v Csikszereda M. Ciuc,Over 1.5,0.748,1.12,-0.162
+2026-11-28,FCSB v Csikszereda M. Ciuc,Away Under 2.5,0.867,1.02,-0.116
+2026-11-28,FCSB v Csikszereda M. Ciuc,Home or Under 2.5,0.8,1.05,-0.16
+2026-11-28,FCSB v Csikszereda M. Ciuc,Home or GG,0.717,1.03,-0.262
+2026-11-28,Kisvarda v Nyiregyhaza,Home or Draw,0.707,1.49,-0.08
+2026-11-28,Kisvarda v Nyiregyhaza,Over 1.5,0.753,1.27,-0.101
+2026-11-28,Kisvarda v Nyiregyhaza,Under 3.5,0.766,1.37,0.045
+2026-11-28,Kisvarda v Nyiregyhaza,Home Under 2.5,0.844,1.13,-0.046
+2026-11-28,Kisvarda v Nyiregyhaza,Away Under 2.5,0.899,1.15,-0.008
+2026-11-28,Kisvarda v Nyiregyhaza,GG,0.566,1.65,-0.169
+2026-11-28,Kisvarda v Nyiregyhaza,Home or Under 2.5,0.7,1.36,-0.048
+2026-11-28,Kisvarda v Nyiregyhaza,Away or Under 2.5,0.713,1.31,-0.066
+2026-11-28,Kisvarda v Nyiregyhaza,Home or GG,0.742,1.29,-0.099
+2026-11-28,Beitar Jerusalem v Hapoel Jerusalem,Home win,0.57,1.42,-0.19
+2026-11-28,Beitar Jerusalem v Hapoel Jerusalem,Home or Draw,0.839,1.12,-0.06
+2026-11-28,Beitar Jerusalem v Hapoel Jerusalem,Over 1.5,0.748,1.16,-0.132
+2026-11-28,Beitar Jerusalem v Hapoel Jerusalem,Away Under 1.5,0.733,1.27,-0.069
+2026-11-28,Beitar Jerusalem v Hapoel Jerusalem,Away Under 2.5,0.917,1.05,-0.037
+2026-11-28,Beitar Jerusalem v Hapoel Jerusalem,Home or Under 2.5,0.833,1.12,-0.067
+2026-11-28,Beitar Jerusalem v Hapoel Jerusalem,Home or GG,0.783,1.07,-0.162
+2026-11-28,A. Lustenau v SK Rapid,Draw or Away,0.731,1.09,-0.204
+2026-11-28,A. Lustenau v SK Rapid,Over 1.5,0.783,1.13,-0.116
+2026-11-28,A. Lustenau v SK Rapid,Over 2.5,0.566,1.42,-0.196
+2026-11-28,A. Lustenau v SK Rapid,Home Under 2.5,0.896,1.04,-0.069
+2026-11-28,A. Lustenau v SK Rapid,Home or Over 2.5,0.75,1.32,-0.102
+2026-11-28,A. Lustenau v SK Rapid,Away or Under 2.5,0.8,1.09,-0.128
+2026-11-28,A. Lustenau v SK Rapid,Away or GG,0.75,1.05,-0.212
+2026-11-28,Palermo v Benevento,Home or Draw,0.802,1.27,-0.07
+2026-11-28,Palermo v Benevento,Over 1.5,0.813,1.24,-0.063
+2026-11-28,Palermo v Benevento,Home Over 0.5,0.841,1.18,-0.058
+2026-11-28,Palermo v Benevento,Home Under 2.5,0.703,1.26,-0.114
+2026-11-28,Palermo v Benevento,Away Under 2.5,0.801,1.09,-0.127
+2026-11-28,Palermo v Benevento,GG,0.556,1.64,-0.116
+2026-11-28,Palermo v Benevento,Home or Over 2.5,0.724,1.33,-0.067
+2026-11-28,Palermo v Benevento,Home or Under 2.5,0.729,1.24,-0.095
+2026-11-28,Palermo v Benevento,Home or GG,0.796,1.17,-0.068
+2026-11-28,Vannes v Concarneau,Over 1.5,0.745,1.18,-0.12
+2026-11-28,Vannes v Concarneau,Over 2.5,0.554,1.58,-0.125
+2026-11-28,Vannes v Concarneau,Home Under 2.5,0.863,1.15,-0.008
+2026-11-28,Vannes v Concarneau,Away Under 2.5,0.777,1.29,0.002
+2026-11-28,Vannes v Concarneau,GG,0.579,1.52,-0.12
+2026-11-28,Vannes v Concarneau,Away or Over 2.5,0.716,1.28,-0.083
+2026-11-28,Vannes v Concarneau,Away or Under 2.5,0.74,1.34,-0.009
+2026-11-28,Vannes v Concarneau,Home or GG,0.721,1.28,-0.078
+2026-11-28,Vannes v Concarneau,Away or GG,0.803,1.16,-0.068
+2026-11-28,Berkane v Colombe,Home win,0.856,1.16,-0.007
+2026-11-28,Berkane v Colombe,Under 3.5,0.768,1.26,-0.032
+2026-11-28,Berkane v Colombe,Home or Over 2.5,0.863,1.13,-0.025
+2026-11-28,Berkane v Colombe,Home or GG,0.897,1.08,-0.031
+2026-11-28,FAR Rabat v Durban City,Home win,0.747,1.28,-0.044
+2026-11-28,FAR Rabat v Durban City,Home or Draw,0.922,1.06,-0.023
+2026-11-28,FAR Rabat v Durban City,Over 1.5,0.702,1.27,-0.108
+2026-11-28,FAR Rabat v Durban City,Under 3.5,0.725,1.31,-0.05
+2026-11-28,FAR Rabat v Durban City,Away Under 1.5,0.902,,
+2026-11-28,FAR Rabat v Durban City,Home or Over 2.5,0.804,,
+2026-11-28,FAR Rabat v Durban City,Home or Under 2.5,0.943,,
+2026-11-28,FAR Rabat v Durban City,Home or GG,0.881,,
+2026-11-28,FAR Rabat v Durban City,1X & Over 1.5,0.701,,
+2026-11-28,Raja Casablanca v Kara,Home win,0.857,,
+2026-11-28,Raja Casablanca v Kara,Over 1.5,0.707,,
+2026-11-28,Raja Casablanca v Kara,Under 3.5,0.72,,
+2026-11-28,Raja Casablanca v Kara,Home or Over 2.5,0.87,,
+2026-11-28,Raja Casablanca v Kara,Home or GG,0.912,,
+2026-11-28,Raja Casablanca v Kara,1X & Over 1.5,0.738,,
+2026-11-28,Sporting Lokeren v Beerschot VA,Draw or Away,0.729,1.32,-0.066
+2026-11-28,Sporting Lokeren v Beerschot VA,Over 1.5,0.804,1.18,-0.088
+2026-11-28,Sporting Lokeren v Beerschot VA,Over 2.5,0.594,1.6,-0.142
+2026-11-28,Sporting Lokeren v Beerschot VA,Away Over 0.5,0.814,1.16,-0.074
+2026-11-28,Sporting Lokeren v Beerschot VA,Home Under 2.5,0.85,,
+2026-11-28,Sporting Lokeren v Beerschot VA,GG,0.576,1.5,-0.155
+2026-11-28,Sporting Lokeren v Beerschot VA,Away or Over 2.5,0.717,1.29,-0.088
+2026-11-28,Sporting Lokeren v Beerschot VA,Away or Under 2.5,0.75,1.32,-0.01
+2026-11-28,Sporting Lokeren v Beerschot VA,Home or GG,0.718,1.27,-0.103
+2026-11-28,Sporting Lokeren v Beerschot VA,Away or GG,0.862,1.16,-0.074
+2026-11-28,GV San Jose v Real Potosi,Draw or Away,0.734,1.24,-0.09
+2026-11-28,GV San Jose v Real Potosi,Over 1.5,0.74,1.18,-0.127
+2026-11-28,GV San Jose v Real Potosi,Under 3.5,0.733,1.52,0.035
+2026-11-28,GV San Jose v Real Potosi,Home Under 1.5,0.7,1.43,0.001
+2026-11-28,GV San Jose v Real Potosi,Home Under 2.5,0.9,1.09,-0.019
+2026-11-28,GV San Jose v Real Potosi,Away Under 2.5,0.75,1.34,-0.03
+2026-11-28,GV San Jose v Real Potosi,Away or Under 2.5,0.783,1.23,-0.036
+2026-11-28,GV San Jose v Real Potosi,Away or GG,0.718,1.13,-0.189
+2026-11-28,Macara v LDU Quito,Home or Draw,0.838,,
+2026-11-28,Macara v LDU Quito,Over 1.5,0.744,,
+2026-11-28,Macara v LDU Quito,Under 3.5,0.83,,
+2026-11-28,Macara v LDU Quito,Away Under 1.5,0.7,,
+2026-11-28,Macara v LDU Quito,Home Under 2.5,0.852,,
+2026-11-28,Macara v LDU Quito,Away Under 2.5,0.883,,
+2026-11-28,Macara v LDU Quito,Home or Under 2.5,0.767,,
+2026-11-28,Macara v LDU Quito,Away or Under 2.5,0.734,,
+2026-11-28,Macara v LDU Quito,Home or GG,0.734,,
+2026-11-28,Ghana W v Ecuador W,Home or Draw,0.721,1.32,-0.048
+2026-11-28,Ghana W v Ecuador W,Under 3.5,0.899,1.18,0.061
+2026-11-28,Ghana W v Ecuador W,Home Under 1.5,0.745,1.44,0.073
+2026-11-28,Ghana W v Ecuador W,Away Under 1.5,0.818,,
+2026-11-28,Ghana W v Ecuador W,Home Under 2.5,0.924,,
+2026-11-28,Ghana W v Ecuador W,Away Under 2.5,0.956,,
+2026-11-28,Ghana W v Ecuador W,Home or Under 2.5,0.881,,
+2026-11-28,Ghana W v Ecuador W,Away or Under 2.5,0.836,,
+2026-11-28,Wisla v Motor Lublin,Home or Draw,0.773,1.26,-0.057
+2026-11-28,Wisla v Motor Lublin,Over 1.5,0.794,1.2,-0.072
+2026-11-28,Wisla v Motor Lublin,Over 2.5,0.586,1.63,-0.126
+2026-11-28,Wisla v Motor Lublin,Home Under 2.5,0.71,1.31,-0.07
+2026-11-28,Wisla v Motor Lublin,Away Under 2.5,0.867,1.11,-0.038
+2026-11-28,Wisla v Motor Lublin,GG,0.585,1.57,-0.133
+2026-11-28,Wisla v Motor Lublin,Home or Over 2.5,0.7,1.28,-0.104
+2026-11-28,Wisla v Motor Lublin,Home or Under 2.5,0.733,1.25,-0.083
+2026-11-28,Wisla v Motor Lublin,Home or GG,0.833,1.14,-0.068
+2026-11-28,Houston Dynamo v San Jose Earthquakes,Home or Draw,0.737,1.34,-0.044
+2026-11-28,Houston Dynamo v San Jose Earthquakes,Over 1.5,0.745,1.25,-0.096
+2026-11-28,Houston Dynamo v San Jose Earthquakes,Home Under 2.5,0.81,1.21,-0.02
+2026-11-28,Houston Dynamo v San Jose Earthquakes,Away Under 2.5,0.8,1.11,-0.112
+2026-11-28,Houston Dynamo v San Jose Earthquakes,Home or GG,0.776,1.22,-0.066
+2026-11-28,Houston Dynamo v San Jose Earthquakes,Away or GG,0.716,1.33,-0.113
+2026-11-28,Esperanca v FC Rangers,Over 1.5,0.757,1.21,
+2026-11-28,Esperanca v FC Rangers,Under 3.5,0.714,1.4,
+2026-11-28,Esperanca v FC Rangers,Home Under 2.5,0.861,,
+2026-11-28,Esperanca v FC Rangers,Away Under 2.5,0.767,,
+2026-11-28,Esperanca v FC Rangers,Away or Under 2.5,0.733,,
+2026-11-28,Esperanca v FC Rangers,Away or GG,0.75,,
+2026-11-28,VfL Osnabruck v Hannover,Over 1.5,0.763,1.23,-0.081
+2026-11-28,VfL Osnabruck v Hannover,Under 3.5,0.708,1.44,0.02
+2026-11-28,VfL Osnabruck v Hannover,Home Under 2.5,0.792,1.14,-0.098
+2026-11-28,VfL Osnabruck v Hannover,Away Under 2.5,0.792,1.21,-0.042
+2026-11-28,VfL Osnabruck v Hannover,GG,0.56,1.6,-0.135
+2026-11-28,VfL Osnabruck v Hannover,Away or Under 2.5,0.707,1.34,-0.052
+2026-11-28,VfL Osnabruck v Hannover,Home or GG,0.746,1.29,-0.089
+2026-11-28,Servette v Lausanne,Home win,0.641,2.0,0.281
+2026-11-28,Servette v Lausanne,Home or Draw,0.844,1.29,
+2026-11-28,Servette v Lausanne,Over 1.5,0.739,1.27,
+2026-11-28,Servette v Lausanne,Home Under 2.5,0.717,1.23,
+2026-11-28,Servette v Lausanne,Away Under 2.5,0.833,1.09,
+2026-11-28,Servette v Lausanne,Home or Over 2.5,0.733,1.35,
+2026-11-28,Servette v Lausanne,Home or Under 2.5,0.767,1.22,
+2026-11-28,Servette v Lausanne,Home or GG,0.838,1.19,
+2026-11-28,Inter v Genoa,Home win,0.67,1.33,-0.109
+2026-11-28,Inter v Genoa,Home or Draw,0.855,1.09,-0.068
+2026-11-28,Inter v Genoa,Over 1.5,0.812,1.15,-0.066
+2026-11-28,Inter v Genoa,Over 2.5,0.601,1.49,-0.105
+2026-11-28,Inter v Genoa,Home Over 0.5,0.887,1.07,-0.051
+2026-11-28,Inter v Genoa,Away Under 2.5,0.867,1.03,-0.107
+2026-11-28,Inter v Genoa,Home or Over 2.5,0.783,1.14,-0.107
+2026-11-28,Inter v Genoa,Home or Under 2.5,0.75,1.08,-0.19
+2026-11-28,Inter v Genoa,Home or GG,0.833,1.06,-0.117
+2026-11-28,Le Havre v Strasbourg,Over 1.5,0.8,1.24,-0.086
+2026-11-28,Le Havre v Strasbourg,Over 2.5,0.559,1.77,-0.137
+2026-11-28,Le Havre v Strasbourg,Home Under 2.5,0.839,1.12,-0.061
+2026-11-28,Le Havre v Strasbourg,Away Under 2.5,0.711,1.23,-0.125
+2026-11-28,Le Havre v Strasbourg,GG,0.581,1.66,-0.125
+2026-11-28,Le Havre v Strasbourg,Away or Over 2.5,0.7,1.38,-0.071
+2026-11-28,Le Havre v Strasbourg,Away or Under 2.5,0.72,1.29,-0.071
+2026-11-28,Le Havre v Strasbourg,Home or GG,0.748,1.33,-0.091
+2026-11-28,Le Havre v Strasbourg,Away or GG,0.817,1.21,-0.067
+2026-11-28,Le Mans v Lille,Draw or Away,0.749,1.26,-0.056
+2026-11-28,Le Mans v Lille,Over 1.5,0.757,1.31,-0.094
+2026-11-28,Le Mans v Lille,Under 3.5,0.756,1.34,0.013
+2026-11-28,Le Mans v Lille,Home Under 2.5,0.867,1.07,-0.073
+2026-11-28,Le Mans v Lille,Away Under 2.5,0.826,1.23,0.003
+2026-11-28,Le Mans v Lille,GG,0.563,1.85,-0.139
+2026-11-28,Le Mans v Lille,Away or Under 2.5,0.767,1.19,-0.088
+2026-11-28,Le Mans v Lille,Away or GG,0.717,1.21,-0.133
+2026-11-28,Nice v Troyes,Home or Draw,0.839,1.21,-0.033
+2026-11-28,Nice v Troyes,Over 1.5,0.727,1.25,-0.091
+2026-11-28,Nice v Troyes,Under 3.5,0.71,1.43,0.016
+2026-11-28,Nice v Troyes,Home Under 2.5,0.761,1.33,0.012
+2026-11-28,Nice v Troyes,Away Under 2.5,0.817,1.06,-0.134
+2026-11-28,PSG v Lorient,Home win,0.573,1.22,-0.301
+2026-11-28,PSG v Lorient,Home or Draw,0.836,1.05,-0.122
+2026-11-28,PSG v Lorient,Over 1.5,0.75,1.15,-0.137
+2026-11-28,PSG v Lorient,Home Over 0.5,0.776,1.05,-0.186
+2026-11-28,PSG v Lorient,Away Under 2.5,0.933,1.01,-0.057
+2026-11-28,PSG v Lorient,Home or Over 2.5,0.75,1.11,-0.167
+2026-11-28,PSG v Lorient,Home or Under 2.5,0.75,1.04,-0.22
+2026-11-28,PSG v Lorient,Home or GG,0.817,1.05,-0.142
+2026-11-28,Charleroi v Beveren,Home win,0.743,1.69,0.048
+2026-11-28,Charleroi v Beveren,Home or Draw,0.853,1.2,0.002
+2026-11-28,Charleroi v Beveren,Over 1.5,0.816,1.23,-0.054
+2026-11-28,Charleroi v Beveren,Over 2.5,0.602,1.71,-0.093
+2026-11-28,Charleroi v Beveren,Away Under 2.5,0.8,,
+2026-11-28,Charleroi v Beveren,Home or Over 2.5,0.75,1.27,-0.047
+2026-11-28,Charleroi v Beveren,Away or Over 2.5,0.72,1.48,-0.102
+2026-11-28,Charleroi v Beveren,Home or GG,0.717,1.14,-0.183
+2026-11-28,Lommel SK v Waregem,Home or Draw,0.738,1.6,-0.093
+2026-11-28,Lommel SK v Waregem,Over 1.5,0.77,1.22,-0.06
+2026-11-28,Lommel SK v Waregem,Over 2.5,0.572,1.69,-0.064
+2026-11-28,Lommel SK v Waregem,Away Under 2.5,0.903,1.22,-0.036
+2026-11-28,Lommel SK v Waregem,Home or Over 2.5,0.733,1.39,-0.061
+2026-11-28,Lommel SK v Waregem,Home or Under 2.5,0.733,1.48,-0.044
+2026-11-28,Lommel SK v Waregem,Home or GG,0.733,1.28,-0.061
+2026-11-28,Real Madrid v Alaves,Home win,0.707,1.17,-0.173
+2026-11-28,Real Madrid v Alaves,Home or Draw,0.845,1.04,-0.121
+2026-11-28,Real Madrid v Alaves,Over 1.5,0.809,1.09,-0.118
+2026-11-28,Real Madrid v Alaves,Over 2.5,0.607,1.32,-0.199
+2026-11-28,Real Madrid v Alaves,Home Over 0.5,0.883,,
+2026-11-28,Real Madrid v Alaves,Away Under 2.5,0.883,1.02,-0.099
+2026-11-28,Real Madrid v Alaves,GG,0.552,1.97,-0.15
+2026-11-28,Real Madrid v Alaves,Home or Over 2.5,0.767,1.07,-0.18
+2026-11-28,Real Madrid v Alaves,Home or Under 2.5,0.783,1.04,-0.185
+2026-11-28,Real Madrid v Alaves,Home or GG,0.867,1.02,-0.116
+2026-11-28,Cambuur v Sparta Rotterdam,Home or Draw,0.777,1.28,-0.057
+2026-11-28,Cambuur v Sparta Rotterdam,Over 1.5,0.846,1.13,-0.044
+2026-11-28,Cambuur v Sparta Rotterdam,Over 2.5,0.673,1.42,-0.069
+2026-11-28,Cambuur v Sparta Rotterdam,Away Under 2.5,0.748,1.18,-0.117
+2026-11-28,Cambuur v Sparta Rotterdam,GG,0.579,1.42,-0.177
+2026-11-28,Cambuur v Sparta Rotterdam,Home or Over 2.5,0.8,1.2,-0.049
+2026-11-28,Cambuur v Sparta Rotterdam,Away or Over 2.5,0.783,1.27,-0.067
+2026-11-28,Cambuur v Sparta Rotterdam,Home or GG,0.883,1.1,-0.049
+2026-11-28,Cambuur v Sparta Rotterdam,Away or GG,0.817,1.25,-0.066
+2026-11-28,Palmeiras v Estudiantes L.P.,Home or Draw,0.768,1.26,-0.032
+2026-11-28,Palmeiras v Estudiantes L.P.,Under 3.5,0.891,1.16,0.034
+2026-11-28,Palmeiras v Estudiantes L.P.,Away Under 1.5,0.844,1.2,0.013
+2026-11-28,Palmeiras v Estudiantes L.P.,Home Under 2.5,0.9,1.11,-0.001
+2026-11-28,Palmeiras v Estudiantes L.P.,Home or Under 2.5,0.898,1.12,0.005
+2026-11-28,Palmeiras v Estudiantes L.P.,Away or Under 2.5,0.806,1.26,0.016
+2026-11-28,Valladolid v Real Sociedad B,Home or Draw,0.731,1.21,-0.115
+2026-11-28,Valladolid v Real Sociedad B,Over 1.5,0.787,1.23,-0.093
+2026-11-28,Valladolid v Real Sociedad B,Home Under 2.5,0.736,1.32,-0.028
+2026-11-28,Valladolid v Real Sociedad B,Away Under 2.5,0.883,1.06,-0.064
+2026-11-28,Valladolid v Real Sociedad B,Home or Under 2.5,0.75,1.18,-0.115
+2026-11-28,Valladolid v Real Sociedad B,Home or GG,0.75,1.14,-0.145
+2026-11-28,Vitoria Guimaraes v Estrela,Home or Draw,0.741,1.25,-0.074
+2026-11-28,Vitoria Guimaraes v Estrela,Over 1.5,0.766,1.22,-0.078
+2026-11-28,Vitoria Guimaraes v Estrela,Home Under 2.5,0.769,1.35,0.004
+2026-11-28,Vitoria Guimaraes v Estrela,Away Under 2.5,0.833,1.1,-0.083
+2026-11-28,Vitoria Guimaraes v Estrela,Home or Over 2.5,0.7,1.28,-0.104
+2026-11-28,Vitoria Guimaraes v Estrela,Home or GG,0.733,1.14,-0.164
+2026-11-28,Coquimbo v Limache,Home or Draw,0.784,1.17,-0.083
+2026-11-28,Coquimbo v Limache,Over 1.5,0.809,1.3,-0.101
+2026-11-28,Coquimbo v Limache,Over 2.5,0.591,1.91,-0.178
+2026-11-28,Coquimbo v Limache,Away Under 2.5,0.8,1.03,-0.176
+2026-11-28,Coquimbo v Limache,GG,0.56,1.88,-0.199
+2026-11-28,Coquimbo v Limache,Home or Over 2.5,0.75,1.3,-0.085
+2026-11-28,Coquimbo v Limache,Home or GG,0.783,1.15,-0.099
+2026-11-28,Magallanes v San Marcos de Arica,Home or Draw,0.717,1.27,-0.09
+2026-11-28,Magallanes v San Marcos de Arica,Over 1.5,0.763,1.28,-0.068
+2026-11-28,Magallanes v San Marcos de Arica,Under 3.5,0.75,1.3,-0.036
+2026-11-28,Magallanes v San Marcos de Arica,Home Under 2.5,0.842,,
+2026-11-28,Magallanes v San Marcos de Arica,Away Under 2.5,0.85,,
+2026-11-28,Magallanes v San Marcos de Arica,Home or Under 2.5,0.733,,
+2026-11-28,Magallanes v San Marcos de Arica,Away or Under 2.5,0.708,,
+2026-11-28,Magallanes v San Marcos de Arica,Home or GG,0.717,,
+2026-11-28,Aguila v Inter Santa Tecla,Over 1.5,0.799,,
+2026-11-28,Aguila v Inter Santa Tecla,Over 2.5,0.561,,
+2026-11-28,Aguila v Inter Santa Tecla,Under 3.5,0.717,,
+2026-11-28,Aguila v Inter Santa Tecla,Home Under 2.5,0.841,,
+2026-11-28,Aguila v Inter Santa Tecla,Away Under 2.5,0.885,,
+2026-11-28,Aguila v Inter Santa Tecla,GG,0.554,,
+2026-11-28,Antigua v Deportivo Mixco,Home or Draw,0.718,1.16,-0.167
+2026-11-28,Antigua v Deportivo Mixco,Over 1.5,0.786,1.25,-0.266
+2026-11-28,Antigua v Deportivo Mixco,Away Under 2.5,0.8,1.04,-0.168
+2026-11-28,Antigua v Deportivo Mixco,Home or Over 2.5,0.767,1.28,-0.161
+2026-11-28,Antigua v Deportivo Mixco,Home or Under 2.5,0.7,1.13,-0.209
+2026-11-28,Antigua v Deportivo Mixco,Home or GG,0.767,1.14,-0.134
+2026-11-28,Aurora F.C. v Coban Imperial,Over 1.5,0.768,1.29,-0.279
+2026-11-28,Aurora F.C. v Coban Imperial,Over 2.5,0.558,1.9,-0.45
+2026-11-28,Aurora F.C. v Coban Imperial,Under 3.5,0.719,1.32,-0.051
+2026-11-28,Aurora F.C. v Coban Imperial,Home Under 2.5,0.764,1.15,-0.121
+2026-11-28,Aurora F.C. v Coban Imperial,Away Under 2.5,0.85,1.11,-0.056
+2026-11-28,Aurora F.C. v Coban Imperial,GG,0.565,1.69,-0.377
+2026-11-28,Aurora F.C. v Coban Imperial,Home or GG,0.75,1.26,-0.204
+2026-11-28,Comunicaciones v Xelaju,Over 1.5,0.773,1.29,-0.307
+2026-11-28,Comunicaciones v Xelaju,Away Over 0.5,0.711,1.44,-0.293
+2026-11-28,Comunicaciones v Xelaju,Home Under 2.5,0.817,1.2,-0.019
+2026-11-28,Comunicaciones v Xelaju,Away Under 2.5,0.75,1.06,-0.205
+2026-11-28,Deportivo San Pedro v Guastatoya,Home or Draw,0.723,,
+2026-11-28,Deportivo San Pedro v Guastatoya,Over 1.5,0.776,,
+2026-11-28,Deportivo San Pedro v Guastatoya,Under 3.5,0.779,,
+2026-11-28,Deportivo San Pedro v Guastatoya,Home Under 2.5,0.792,,
+2026-11-28,Deportivo San Pedro v Guastatoya,Away Under 2.5,0.852,,
+2026-11-28,Deportivo San Pedro v Guastatoya,Home or Under 2.5,0.738,,
+2026-11-28,Deportivo San Pedro v Guastatoya,Home or GG,0.7,,
+2026-11-28,Malacateco v Marquense,Over 1.5,0.705,1.36,-0.311
+2026-11-28,Malacateco v Marquense,Under 3.5,0.833,1.25,0.042
+2026-11-28,Malacateco v Marquense,Home Under 2.5,0.85,1.16,-0.014
+2026-11-28,Malacateco v Marquense,Home or Under 2.5,0.75,1.17,-0.123
+2026-11-28,Malacateco v Marquense,Away or Under 2.5,0.741,1.36,0.008
+2026-11-28,Suchitepequez v Municipal,Draw or Away,0.772,1.19,-0.081
+2026-11-28,Suchitepequez v Municipal,Over 1.5,0.731,1.35,-0.285
+2026-11-28,Suchitepequez v Municipal,Under 3.5,0.725,1.26,-0.086
+2026-11-28,Suchitepequez v Municipal,Home Under 1.5,0.78,1.23,-0.04
+2026-11-28,Suchitepequez v Municipal,Home Under 2.5,0.941,1.03,-0.031
+2026-11-28,Suchitepequez v Municipal,Away Under 2.5,0.708,1.21,-0.143
+2026-11-28,Suchitepequez v Municipal,Away or Under 2.5,0.849,1.13,-0.04
+2026-11-28,Suchitepequez v Municipal,Away or GG,0.76,1.2,-0.144
+2026-11-28,Guabira v Universitario de Vinto,Home win,0.681,1.63,-0.038
+2026-11-28,Guabira v Universitario de Vinto,Home or Draw,0.817,1.2,-0.049
+2026-11-28,Guabira v Universitario de Vinto,Over 1.5,0.84,1.11,-0.067
+2026-11-28,Guabira v Universitario de Vinto,Over 2.5,0.649,1.38,-0.105
+2026-11-28,Guabira v Universitario de Vinto,Away Under 2.5,0.733,1.13,-0.171
+2026-11-28,Guabira v Universitario de Vinto,GG,0.583,1.41,-0.179
+2026-11-28,Guabira v Universitario de Vinto,Home or Over 2.5,0.833,1.16,-0.058
+2026-11-28,Guabira v Universitario de Vinto,Away or Over 2.5,0.733,1.26,-0.085
+2026-11-28,Guabira v Universitario de Vinto,Home or GG,0.85,1.07,-0.09
+2026-11-28,Guabira v Universitario de Vinto,Away or GG,0.707,1.29,-0.089
+2026-11-28,Philadelphia Union v New England Revolution,Over 1.5,0.833,1.15,-0.062
+2026-11-28,Philadelphia Union v New England Revolution,Over 2.5,0.631,1.49,-0.108
+2026-11-28,Philadelphia Union v New England Revolution,Home Over 0.5,0.865,1.09,-0.057
+2026-11-28,Philadelphia Union v New England Revolution,Home Under 2.5,0.716,1.52,-0.013
+2026-11-28,Philadelphia Union v New England Revolution,Away Under 2.5,0.833,1.08,-0.1
+2026-11-28,Philadelphia Union v New England Revolution,GG,0.573,1.58,-0.124
+2026-11-28,Philadelphia Union v New England Revolution,Home or Over 2.5,0.75,1.19,-0.108
+2026-11-28,Philadelphia Union v New England Revolution,Home or GG,0.8,1.09,-0.128
+2026-11-28,Philadelphia Union v New England Revolution,Away or GG,0.702,1.41,-0.109
+2026-11-28,Quindio v Boca Juniors,Home or Draw,0.771,1.14,-0.121
+2026-11-28,Quindio v Boca Juniors,Over 1.5,0.723,1.36,-0.045
+2026-11-28,Quindio v Boca Juniors,Under 3.5,0.789,1.25,-0.04
+2026-11-28,Quindio v Boca Juniors,Home Under 2.5,0.815,1.26,-0.054
+2026-11-28,Quindio v Boca Juniors,Away Under 2.5,0.867,1.02,-0.116
+2026-11-28,Quindio v Boca Juniors,Home or Under 2.5,0.733,1.08,-0.208
+2026-11-28,Quindio v Boca Juniors,Home or GG,0.7,1.17,-0.181
+2026-11-28,Barcelona SC v Aucas,Home or Draw,0.752,,
+2026-11-28,Barcelona SC v Aucas,Over 1.5,0.702,,
+2026-11-28,Barcelona SC v Aucas,Under 3.5,0.818,,
+2026-11-28,Barcelona SC v Aucas,Away Under 1.5,0.767,,
+2026-11-28,Barcelona SC v Aucas,Home Under 2.5,0.846,,
+2026-11-28,Barcelona SC v Aucas,Away Under 2.5,0.933,,
+2026-11-28,Barcelona SC v Aucas,Home or Under 2.5,0.85,,
+2026-11-28,Barcelona SC v Aucas,Away or Under 2.5,0.725,,
+2026-11-28,Mexico W v Haiti W,Home win,0.817,1.21,-0.012
+2026-11-28,Mexico W v Haiti W,Under 3.5,0.784,1.62,0.27
+2026-11-28,Mexico W v Haiti W,Home or Over 2.5,0.831,1.11,-0.077
+2026-11-28,Mexico W v Haiti W,Home or GG,0.881,1.04,-0.084
+2026-11-28,Lara v Barquisimeto,Home win,0.605,1.61,-0.048
+2026-11-28,Lara v Barquisimeto,Home or Draw,0.759,1.16,-0.12
+2026-11-28,Lara v Barquisimeto,Over 1.5,0.828,1.24,-0.052
+2026-11-28,Lara v Barquisimeto,Over 2.5,0.62,1.76,-0.077
+2026-11-28,Lara v Barquisimeto,Under 3.5,0.7,1.35,-0.058
+2026-11-28,Lara v Barquisimeto,Home Over 0.5,0.891,,
+2026-11-28,Lara v Barquisimeto,Home Under 2.5,0.767,,
+2026-11-28,Lara v Barquisimeto,Away Under 2.5,0.883,,
+2026-11-28,Lara v Barquisimeto,Home or Under 2.5,0.717,,
+2026-11-28,Lara v Barquisimeto,Home or GG,0.81,,
