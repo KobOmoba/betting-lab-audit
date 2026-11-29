@@ -1,0 +1,92 @@
+league,match,status
+spain/laliga,Real Sociedad v Sevilla,bid
+germany/bundesliga,Dortmund v Bayer Leverkusen,bid
+italy/serie-a,Como v Juventus,bid
+france/ligue-1,Lyon v Monaco,bid
+netherlands/eredivisie,Nijmegen v Twente,bid
+portugal/liga-portugal,Gil Vicente v Estoril,already sent
+portugal/liga-portugal,FC Porto v Sporting CP,bid
+africa/caf-champions-league,Al Hilal Omdurman v Horoya,bid
+africa/caf-confederation-cup,USM Alger v Real Bamako,already sent
+andorra/primera-divisio,Inter Escaldes v Casa de Portugal,SKIPPED: under 10 past games for a team
+argentina/liga-profesional,Rosario Central v Barracas Central,bid
+argentina/primera-b,Deportivo Armenio v Arsenal Sarandi,SKIPPED: no score grid
+argentina/primera-b,Deportivo Camioneros v Talleres (R.E),SKIPPED: no score grid
+argentina/primera-c,Berazategui v Sportivo Barracas,SKIPPED: no score grid
+argentina/primera-c,Canuelas v Estrella Del Sur,SKIPPED: no score grid
+belgium/jupiler-pro-league,Royale Union SG v Gent,bid
+belgium/challenger-pro-league,Hasselt v RFC Liege,bid
+bolivia/division-profesional,Aurora v The Strongest,bid
+bolivia/division-profesional,Bolivar v Always Ready,bid
+brazil/serie-a,Coritiba v Flamengo RJ,bid
+brazil/serie-a,Vitoria v Santos,bid
+brazil/serie-a,Corinthians v Gremio,bid
+brazil/serie-a,Internacional v Bragantino,bid
+brazil/serie-a,Mirassol v Athletico-PR,bid
+brazil/serie-a,Atletico-MG v Vasco,bid
+brazil/copa-santa-catarina,Joinville v Marcilio Dias,bid
+chile/liga-de-primera,D. Concepcion v U. De Chile,bid
+chile/liga-de-primera,U. Catolica v Huachipato,bid
+costa-rica/liga-de-ascenso,Grecia v AD Sarchi,SKIPPED: under 10 past games for a team
+antigua-barbuda/abfa-premier-league,Pigotts Bullets v Potters,SKIPPED: no prices posted yet
+argentina/torneo-federal,Cipolletti v Sarmiento de La Banda,SKIPPED: no prices posted yet
+bermuda/premier-league,Devonshire Colts v St. Georges Colts,SKIPPED: no prices posted yet
+bermuda/premier-league,Paget v YMSC,SKIPPED: no prices posted yet
+bermuda/premier-league,X-Roads Warriors v Devonshire Cougars,SKIPPED: no prices posted yet
+bolivia/copa-simon-bolivar,Mineros Potosi v San Juan FC,SKIPPED: no prices posted yet
+brazil/carioca-b2,Serra Macaense v Belford Roxo,SKIPPED: no prices posted yet
+brazil/pernambucano,Central SC v Petrolina,SKIPPED: no prices posted yet
+brazil/pernambucano,Ibis Sport Club v America PE,SKIPPED: no prices posted yet
+brazil/sergipano-2,Frei Paulistano v CS Maruinense,SKIPPED: no prices posted yet
+brazil/sergipano-3,AD Boquinhense v Amadense,SKIPPED: no prices posted yet
+brazil/sergipano-3,Riachao v Sete de Junho,SKIPPED: no prices posted yet
+brazil/sergipano-3,Santa Cruz SE v Coritiba SE,SKIPPED: no prices posted yet
+brazil/copa-fares-lopes,Icasa v Ceara B,SKIPPED: no prices posted yet
+brazil/copa-paraiba,Serra Branca v Treze PB,SKIPPED: no prices posted yet
+brazil/rondoniense-women,Genus W v Itapuense W,SKIPPED: no prices posted yet
+brazil/sergipano-women,Marata W v Juventude W,SKIPPED: no prices posted yet
+brazil/copa-paulista-women,Corinthians W v Sao Bento W,SKIPPED: no prices posted yet
+chile/segunda-division,Deportes Rengo v Provincial Ovalle,SKIPPED: no prices posted yet
+chile/segunda-division,Trasandino v Santiago City,SKIPPED: no prices posted yet
+dominican-republic/ldf,Salcedo v Moca,SKIPPED: no prices posted yet
+germany/3-liga,Ingolstadt v Regensburg,SKIPPED: under 10 past games for a team
+gibraltar/national-league,Magpies v Europa FC,SKIPPED: no prices posted yet
+greece/super-league,AEK Athens v PAOK,bid
+italy/serie-b,Arezzo v Pisa,bid
+jamaica/premier-league,Cavalier v Tru-Juice,SKIPPED: no prices posted yet
+jamaica/premier-league,Dunbeholden v Racing United,SKIPPED: no prices posted yet
+jamaica/premier-league,Humble Lions v Montego Bay,SKIPPED: no prices posted yet
+lebanon/premier-league,Jwayya v Safa,bid
+lebanon/premier-league,Al Ansar v Tripoli,SKIPPED: under 10 past games for a team
+malta/challenge-league,St. Andrews v Vittoriosa,bid
+morocco/botola-pro,Union Touarga v Kawkab Marrakech,bid
+morocco/botola-2,Mouloudia Oujda v Olympique de Safi,SKIPPED: no prices posted yet
+norway/eliteserien,Viking v Valerenga,bid
+paraguay/copa-de-primera,Cerro Porteno v Guarani,bid
+peru/liga-1,Sport Huancayo v U. de Deportes,bid
+peru/liga-2,ADA Jaen v U. San Martin,bid
+peru/liga-2,Union Comercio v Carlos Mannucci,bid
+peru/copa-peru,Cajabamba v Viargoca,SKIPPED: no prices posted yet
+poland/ekstraklasa,Jagiellonia v Radomiak Radom,bid
+romania/superliga,FC Rapid Bucuresti v FC Botosani,bid
+spain/laliga2,Almeria v Gijon,bid
+spain/primera-rfef-group-2,Murcia v Sant Andreu,SKIPPED: under 10 past games for a team
+suriname/sml,Flora v Coronie Boys,SKIPPED: no prices posted yet
+suriname/sml,Voorwaarts v Robinhood,SKIPPED: no prices posted yet
+venezuela/liga-futve,Dep. Tachira v Carabobo,bid
+world/friendly-international-women,Malta W v Kosovo W,SKIPPED: under 10 past games for a team
+mexico/liga-mx,Guadalajara Chivas v Pachuca,bid
+mexico/liga-mx,Cruz Azul v Club Leon,bid
+argentina/liga-profesional,Boca Juniors v Gimnasia L.P.,bid
+bolivia/division-profesional,Blooming v SA Bulo Bulo,bid
+chile/liga-de-primera,A. Italiano v Palestino,bid
+chile/liga-de-primera,Everton v O'Higgins,bid
+chile/liga-de-primera,Nublense v Cobresal,bid
+chile/liga-de-primera,Union La Calera v U. De Concepcion,bid
+colombia/primera-a,Ind. Medellin v Once Caldas,bid
+paraguay/copa-de-primera,Libertad Asuncion v 2 de Mayo,bid
+paraguay/copa-de-primera,San Lorenzo v Ameliano,bid
+world/friendly-international-women,Argentina W v Germany W,SKIPPED: under 10 past games for a team
+antigua-barbuda/abfa-premier-league,All Saints Utd. v Green City,SKIPPED: no prices posted yet
+argentina/torneo-federal,Olimpo Bahia Blanca v Douglas Haig,SKIPPED: no prices posted yet
+aruba/division-di-honor,Dakota v Bubali,SKIPPED: no prices posted yet

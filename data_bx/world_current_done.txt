@@ -569,3 +569,4 @@ indonesia,/football/indonesia/liga-1/
 indonesia,/football/indonesia/liga-1-2024-2025/
 paraguay,/football/paraguay/copa-de-primera/
 paraguay,/football/paraguay/copa-de-primera-2025/
+sudan,/football/sudan/premier-league-2026/
