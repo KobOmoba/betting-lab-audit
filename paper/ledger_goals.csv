@@ -439,3 +439,21 @@ date,div,match,home,away,market,line,side,hit_rate,stake,odds,odds_source,ref_od
 2026-11-28,ACCA,ACCA 8 legs,,,Over 0.5,,,0.983,1000,,,,,,2026-11-28-goals-Over0.5
 2026-11-28,ACCA,ACCA 8 legs,,,Over 1.5,,,0.429,1000,,,,,,2026-11-28-goals-Over1.5
 2026-11-28,ACCA,ACCA 9 legs,,,Over 2.5,,,0.061,1000,,,,,,2026-11-28-goals-Over2.5
+2026-11-29,Netherlands 1,Nijmegen v Twente,Nijmegen,Twente,Over 0.5,0.5,match,0.983,1000,,,,,,2026-11-29-goals-Over0.5
+2026-11-29,Switzerland Super League,Luzern v Lugano,Luzern,Lugano,Over 0.5,0.5,match,0.983,1000,,,,,,2026-11-29-goals-Over0.5
+2026-11-29,Germany 1,Dortmund v Leverkusen,Dortmund,Leverkusen,Over 0.5,0.5,match,0.983,1000,,,,,,2026-11-29-goals-Over0.5
+2026-11-29,Spain 1,La Coruna v Barcelona,La Coruna,Barcelona,Over 0.5,0.5,match,0.983,1000,,,,,,2026-11-29-goals-Over0.5
+2026-11-30,Turkey 1,Besiktas v Galatasaray,Besiktas,Galatasaray,Over 0.5,0.5,match,0.983,1000,,,,,,2026-11-29-goals-Over0.5
+2026-11-30,Norway Eliteserien,Lillestrom v HamKam,Lillestrom,HamKam,Over 1.5,1.5,match,0.9,1000,,,,,,2026-11-29-goals-Over1.5
+2026-11-29,Germany 1,Hoffenheim v Augsburg,Hoffenheim,Augsburg,Over 1.5,1.5,match,0.883,1000,,,,,,2026-11-29-goals-Over1.5
+2026-11-29,Netherlands 1,For Sittard v Heerenveen,For Sittard,Heerenveen,Over 1.5,1.5,match,0.883,1000,,,,,,2026-11-29-goals-Over1.5
+2026-11-29,Denmark Superliga,FC Copenhagen v Midtjylland,FC Copenhagen,Midtjylland,Over 1.5,1.5,match,0.883,1000,,,,,,2026-11-29-goals-Over1.5
+2026-11-29,Switzerland Super League,Luzern v Lugano,Luzern,Lugano,Over 2.5,2.5,match,0.717,1000,,,,,,2026-11-29-goals-Over2.5
+2026-11-29,Switzerland Super League,Sion v Young Boys,Sion,Young Boys,Over 2.5,2.5,match,0.683,1000,,,,,,2026-11-29-goals-Over2.5
+2026-11-29,Norway Eliteserien,Viking v Valerenga,Viking,Valerenga,Over 2.5,2.5,match,0.683,1000,,,,,,2026-11-29-goals-Over2.5
+2026-11-29,Netherlands 1,For Sittard v Heerenveen,For Sittard,Heerenveen,Over 2.5,2.5,match,0.683,1000,,,1.52,,,2026-11-29-goals-Over2.5
+2026-11-29,Scotland Prem,Hearts v Celtic,Hearts,Celtic,Over 2.5,2.5,match,0.683,1000,,,1.46,,,2026-11-29-goals-Over2.5
+2026-11-29,Denmark Superliga,FC Copenhagen v Midtjylland,FC Copenhagen,Midtjylland,Over 2.5,2.5,match,0.683,1000,2.0,sportybet,,,,2026-11-29-goals-Over2.5
+2026-11-29,ACCA,ACCA 5 legs,,,Over 0.5,,,0.918,1000,,,,,,2026-11-29-goals-Over0.5
+2026-11-29,ACCA,ACCA 4 legs,,,Over 1.5,,,0.62,1000,,,,,,2026-11-29-goals-Over1.5
+2026-11-29,ACCA,ACCA 6 legs,,,Over 2.5,,,0.107,1000,,,,,,2026-11-29-goals-Over2.5

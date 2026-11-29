@@ -104,3 +104,7 @@ How to play: open the match on SportyBet → find the block → tap the pick. If
 🔭 Coverage: 565 games checked worldwide · 178 had a market at 70%+ · 387 skipped (no data) — france/coupe-de-france 17, england/national-league-south 12, england/national-league-north 12, england/isthmian-league-premier-division 11, england/southern-league-premier-south 10, england/southern-league-premier-central 10, england/league-two 10, nigeria/nnl 10
 
 
+
+--- 2026-11-29 11:08:58Z
+[AUDIT BOT]
+⚠️ DRIFT ALERT (paper betting): drift: last 30 bot picks, model expected 72%, actual 63%. Results are off the model by more than 8 points; check the league mix and recent rule changes.
