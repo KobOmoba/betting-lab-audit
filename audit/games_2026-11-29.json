@@ -672,11 +672,11 @@
 "src": "main"
 },
 "Boca Juniors|Gimnasia L.P.": {
-"mid": null,
+"mid": "OjpF48yB",
 "hfav": true,
 "ko": "2026-11-29T23:30:00+00:00",
-"league": "Argentina Liga Profesional",
-"src": "main"
+"league": "argentina/liga-profesional",
+"src": "both"
 },
 "Fredrikstad|Aalesund": {
 "mid": null,
@@ -824,5 +824,75 @@
 "ko": "2026-11-29T15:30:00+00:00",
 "league": "Switzerland Super League",
 "src": "main"
+},
+"Guadalajara Chivas|Pachuca": {
+"mid": "O26D7VpT",
+"hfav": true,
+"ko": "2026-11-30T01:07:00+00:00",
+"league": "mexico/liga-mx",
+"src": "world"
+},
+"Cruz Azul|Club Leon": {
+"mid": "KOlVPC0c",
+"hfav": true,
+"ko": "2026-11-30T03:00:00+00:00",
+"league": "mexico/liga-mx",
+"src": "world"
+},
+"Blooming|SA Bulo Bulo": {
+"mid": "2abCP83E",
+"hfav": true,
+"ko": "2026-11-29T23:30:00+00:00",
+"league": "bolivia/division-profesional",
+"src": "world"
+},
+"A. Italiano|Palestino": {
+"mid": "nqkyVxCN",
+"hfav": true,
+"ko": "2026-11-29T23:30:00+00:00",
+"league": "chile/liga-de-primera",
+"src": "world"
+},
+"Everton|O'Higgins": {
+"mid": "jHeSWbsB",
+"hfav": true,
+"ko": "2026-11-29T23:30:00+00:00",
+"league": "chile/liga-de-primera",
+"src": "world"
+},
+"Nublense|Cobresal": {
+"mid": "Gbu7PGZp",
+"hfav": true,
+"ko": "2026-11-29T23:30:00+00:00",
+"league": "chile/liga-de-primera",
+"src": "world"
+},
+"Union La Calera|U. De Concepcion": {
+"mid": "I3cKYKCb",
+"hfav": true,
+"ko": "2026-11-29T23:30:00+00:00",
+"league": "chile/liga-de-primera",
+"src": "world"
+},
+"Ind. Medellin|Once Caldas": {
+"mid": "bgdRRBa3",
+"hfav": true,
+"ko": "2026-11-29T23:30:00+00:00",
+"league": "colombia/primera-a",
+"src": "world"
+},
+"Libertad Asuncion|2 de Mayo": {
+"mid": "IBzRornn",
+"hfav": true,
+"ko": "2026-11-29T23:00:00+00:00",
+"league": "paraguay/copa-de-primera",
+"src": "world"
+},
+"San Lorenzo|Ameliano": {
+"mid": "p6zktvGN",
+"hfav": false,
+"ko": "2026-11-29T23:00:00+00:00",
+"league": "paraguay/copa-de-primera",
+"src": "world"
 }
 }
