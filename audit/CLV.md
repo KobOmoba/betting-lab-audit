@@ -1,18 +1,18 @@
 # CLV report (SportyBet flag price v SportyBet price ~20 min before kick-off)
 
-_Updated 2026-11-29 14:08 UTC. CLV = flag price ÷ closing price − 1. Positive = the price shortened after we flagged it._
+_Updated 2026-11-29 17:11 UTC. CLV = flag price ÷ closing price − 1. Positive = the price shortened after we flagged it._
 
-- **🟢 chosen picks:** 37 markets · average CLV -0.16% (95% range -0.8% to +0.3%) · price shortened 10 · unchanged 16 · drifted 11
-- **all markets that passed the bar:** 42 markets · average CLV -0.20% (95% range -0.8% to +0.2%) · price shortened 10 · unchanged 19 · drifted 13
-- **shadow (near-misses, failed the bar):** 36 markets · average CLV -0.37% (95% range -0.7% to -0.0%) · price shortened 8 · unchanged 11 · drifted 17
+- **🟢 chosen picks:** 50 markets · average CLV -0.24% (95% range -0.7% to +0.2%) · price shortened 12 · unchanged 23 · drifted 15
+- **all markets that passed the bar:** 56 markets · average CLV -0.28% (95% range -0.7% to +0.1%) · price shortened 12 · unchanged 26 · drifted 18
+- **shadow (near-misses, failed the bar):** 62 markets · average CLV -0.26% (95% range -0.5% to -0.0%) · price shortened 12 · unchanged 28 · drifted 22
 
 _Only closing prices that GitHub holds from BEFORE kick-off count above (outside witness). Closing prices saved to GitHub after kick-off (e.g. the 24 Nov usage-limit day) are read on our own clock only and kept apart:_
 - **closing price saved after kick-off (own clock only, excluded above):** 16 markets · average CLV -0.39% (95% range -1.6% to +0.5%) · price shortened 5 · unchanged 6 · drifted 5
 
 ## Chosen picks by market
-- **hcp:** 32 markets · average CLV -0.15% (95% range -0.9% to +0.4%) · price shortened 9 · unchanged 14 · drifted 9
-- **hsc:** 2 markets · average CLV -0.46% (95% range -0.9% to +0.0%) · price shortened 0 · unchanged 1 · drifted 1
-- **o15:** 3 markets · average CLV +0.01% (95% range -0.9% to +0.9%) · price shortened 1 · unchanged 1 · drifted 1
+- **hcp:** 40 markets · average CLV -0.21% (95% range -0.8% to +0.2%) · price shortened 10 · unchanged 19 · drifted 11
+- **hsc:** 3 markets · average CLV -0.31% (95% range -0.9% to +0.0%) · price shortened 0 · unchanged 2 · drifted 1
+- **o15:** 7 markets · average CLV -0.38% (95% range -1.1% to +0.4%) · price shortened 2 · unchanged 2 · drifted 3
 
 ## Every chosen pair
 | Day | Match | Market | Flag | Close | CLV |
@@ -54,5 +54,18 @@ _Only closing prices that GitHub holds from BEFORE kick-off count above (outside
 | 2026-11-28 | FC Cincinnati v Nashville SC | FC Cincinnati handicap +3 | 1.08 | 1.09 | -0.9% |
 | 2026-11-28 | Velez Sarsfield v Independiente | Independiente handicap +3 | 1.05 | 1.05 | +0.0% |
 | 2026-11-28 | Fortaleza v Criciuma | Criciuma handicap +3 | 1.04 | 1.03 | +1.0% |
+| 2026-11-29 | Arsenal v Manchester City | Manchester City handicap +3 | 1.10 | 1.09 | +0.9% |
+| 2026-11-29 | Celta Vigo v Villarreal | Celta Vigo handicap +3 | 1.04 | 1.04 | +0.0% |
+| 2026-11-29 | Freiburg v RB Leipzig | Freiburg handicap +3 | 1.05 | 1.05 | +0.0% |
+| 2026-11-29 | Hoffenheim v Augsburg | At least 2 goals in the match (Over 1.5) | 1.07 | 1.07 | +0.0% |
+| 2026-11-29 | Toulouse v Rennes | Rennes handicap +3 | 1.08 | 1.08 | +0.0% |
+| 2026-11-29 | Fenerbahce v Erzurumspor | Fenerbahce score at least 1 goal | 1.07 | 1.07 | +0.0% |
+| 2026-11-29 | Salzburg v LASK | LASK handicap +3 | 1.06 | 1.07 | -0.9% |
+| 2026-11-29 | Antwerp v Anderlecht | Antwerp handicap +3 | 1.11 | 1.15 | -3.5% |
+| 2026-11-29 | FC Copenhagen v Midtjylland | Midtjylland handicap +3 | 1.06 | 1.06 | +0.0% |
+| 2026-11-29 | Silkeborg v Aarhus | Silkeborg handicap +3 | 1.12 | 1.12 | +0.0% |
+| 2026-11-29 | Brann v Kristiansund | At least 2 goals in the match (Over 1.5) | 1.09 | 1.11 | -1.8% |
+| 2026-11-29 | Sion v Young Boys | At least 2 goals in the match (Over 1.5) | 1.11 | 1.13 | -1.8% |
+| 2026-11-29 | Thun v St. Gallen | At least 2 goals in the match (Over 1.5) | 1.15 | 1.14 | +0.9% |
 
 _Honest limits: SportyBet only (1xBet blocks automated reading). Small samples mean nothing; the auditor wants hundreds of legs._
