@@ -1,17 +1,17 @@
 # CLV report (SportyBet flag price v SportyBet price ~20 min before kick-off)
 
-_Updated 2026-11-30 17:58 UTC. CLV = flag price ÷ closing price − 1. Positive = the price shortened after we flagged it._
+_Updated 2026-11-30 19:56 UTC. CLV = flag price ÷ closing price − 1. Positive = the price shortened after we flagged it._
 
-- **🟢 chosen picks:** 67 markets · average CLV -0.11% (95% range -0.5% to +0.2%) · price shortened 18 · unchanged 30 · drifted 19
-- **all markets that passed the bar:** 74 markets · average CLV -0.12% (95% range -0.5% to +0.2%) · price shortened 19 · unchanged 33 · drifted 22
-- **shadow (near-misses, failed the bar):** 78 markets · average CLV -0.19% (95% range -0.4% to +0.0%) · price shortened 19 · unchanged 32 · drifted 27
+- **🟢 chosen picks:** 70 markets · average CLV -0.11% (95% range -0.5% to +0.2%) · price shortened 19 · unchanged 31 · drifted 20
+- **all markets that passed the bar:** 77 markets · average CLV -0.13% (95% range -0.5% to +0.2%) · price shortened 20 · unchanged 34 · drifted 23
+- **shadow (near-misses, failed the bar):** 81 markets · average CLV -0.22% (95% range -0.4% to +0.0%) · price shortened 19 · unchanged 34 · drifted 28
 
 _Only closing prices that GitHub holds from BEFORE kick-off count above (outside witness). Closing prices saved to GitHub after kick-off (e.g. the 24 Nov usage-limit day) are read on our own clock only and kept apart:_
 - **closing price saved after kick-off (own clock only, excluded above):** 16 markets · average CLV -0.39% (95% range -1.6% to +0.5%) · price shortened 5 · unchanged 6 · drifted 5
 
 ## Chosen picks by market
 - **asc:** 2 markets · average CLV -0.45% (95% range -0.9% to +0.0%) · price shortened 0 · unchanged 1 · drifted 1
-- **hcp:** 55 markets · average CLV -0.05% (95% range -0.6% to +0.4%) · price shortened 16 · unchanged 25 · drifted 14
+- **hcp:** 58 markets · average CLV -0.06% (95% range -0.5% to +0.4%) · price shortened 17 · unchanged 26 · drifted 15
 - **hsc:** 3 markets · average CLV -0.31% (95% range -0.9% to +0.0%) · price shortened 0 · unchanged 2 · drifted 1
 - **o15:** 7 markets · average CLV -0.38% (95% range -1.1% to +0.4%) · price shortened 2 · unchanged 2 · drifted 3
 
@@ -79,10 +79,13 @@ _Only closing prices that GitHub holds from BEFORE kick-off count above (outside
 | 2026-11-29 | Everton v O'Higgins | O'Higgins handicap +3 | 1.09 | 1.08 | +0.9% |
 | 2026-11-29 | Union La Calera v U. De Concepcion | U. De Concepcion handicap +3 | 1.09 | 1.09 | +0.0% |
 | 2026-11-29 | Ind. Medellin v Once Caldas | Once Caldas handicap +3 | 1.04 | 1.04 | +0.0% |
+| 2026-11-30 | Espanyol v Getafe | Getafe handicap +3 | 1.06 | 1.06 | +0.0% |
 | 2026-11-30 | Lecce v Atalanta | Lecce handicap +3 | 1.13 | 1.16 | -2.6% |
+| 2026-11-30 | Cagliari v AC Milan | Cagliari handicap +3 | 1.12 | 1.14 | -1.8% |
 | 2026-11-30 | Goztepe v Trabzonspor | Goztepe handicap +3 | 1.10 | 1.08 | +1.9% |
 | 2026-11-30 | Nea Salamis v Omonia | Omonia score at least 1 goal | 1.10 | 1.10 | +0.0% |
 | 2026-11-30 | North East Utd v Punjab | Punjab handicap +3 | 1.06 | 1.07 | -0.9% |
+| 2026-11-30 | IR Tanger v Hassania Agadir | Hassania Agadir handicap +3 | 1.03 | 1.02 | +1.0% |
 | 2026-11-30 | Tekstilshtik v Yenisey | Tekstilshtik handicap +3 | 1.03 | 1.03 | +0.0% |
 | 2026-11-30 | Arsenal Tula v Sochi | Arsenal Tula handicap +3 | 1.05 | 1.05 | +0.0% |
 
