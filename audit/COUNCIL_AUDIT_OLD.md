@@ -1,21 +1,21 @@
 # Council audit (the list Bayo receives) · ROLLBACK VERSION (aios ca47296), run side by side
 
-_Updated 2026-11-29 18:29 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
+_Updated 2026-11-30 12:21 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
 
-- **🟢 chosen legs:** 24 settled of 29 · said 89% · market said – · won 92% (Wilson 95% 74%–98%) · return at SportyBet price +15.5% (95% range -2.7% to +36.1%)
+- **🟢 chosen legs:** 24 settled of 33 · said 89% · market said – · won 92% (Wilson 95% 74%–98%) · return at SportyBet price +15.5% (95% range -2.7% to +36.1%)
 - **   🟢 with a market check:** 0 frozen, none settled yet
-- **   🟢 WITHOUT a market check (our number only):** 24 settled of 29 · said 89% · market said – · won 92% (Wilson 95% 74%–98%) · return at SportyBet price +15.5% (95% range -2.7% to +36.1%)
-- **💎 chosen value legs:** 30 settled of 43 · said 75% · market said – · won 50% (Wilson 95% 33%–67%) · return at SportyBet price -26.8% (95% range -52.5% to +1.2%)
+- **   🟢 WITHOUT a market check (our number only):** 24 settled of 33 · said 89% · market said – · won 92% (Wilson 95% 74%–98%) · return at SportyBet price +15.5% (95% range -2.7% to +36.1%)
+- **💎 chosen value legs:** 30 settled of 50 · said 75% · market said – · won 50% (Wilson 95% 33%–67%) · return at SportyBet price -26.8% (95% range -52.5% to +1.2%)
 - **🏆 chosen WIN VALUE legs:** 0 frozen, none settled yet
-- **   chosen legs in LEAGUE games:** 54 settled of 72 · said 81% · market said – · won 69% (Wilson 95% 55%–79%) · return at SportyBet price -8.0% (95% range -26.2% to +9.8%)
+- **   chosen legs in LEAGUE games:** 54 settled of 83 · said 81% · market said – · won 69% (Wilson 95% 55%–79%) · return at SportyBet price -8.0% (95% range -26.2% to +9.8%)
 - **   chosen legs in CUP games (market only, no independent witness):** 0 frozen, none settled yet
-- **every other bid (shadow):** 796 settled of 1251 · said 78% · market said – · won 83% (Wilson 95% 80%–85%) · return at SportyBet price -0.2% (95% range -3.9% to +3.6%)
+- **every other bid (shadow):** 796 settled of 1508 · said 78% · market said – · won 83% (Wilson 95% 80%–85%) · return at SportyBet price -0.2% (95% range -3.9% to +3.6%)
 
 - **CLV, chosen legs** (SportyBet price when frozen ÷ price ~20 min before kick-off − 1): none yet
 
 ## By council version
 
-- **version b27f2b700a77:** 54 settled of 72 · said 81% · market said – · won 69% (Wilson 95% 55%–79%) · return at SportyBet price -8.0% (95% range -26.2% to +9.8%)
+- **version b27f2b700a77:** 54 settled of 83 · said 81% · market said – · won 69% (Wilson 95% 55%–79%) · return at SportyBet price -8.0% (95% range -26.2% to +9.8%)
 
 ## Per council member (each market bot, every settled bid; rules: COUNCIL_MEMBERS_PREREG.md)
 

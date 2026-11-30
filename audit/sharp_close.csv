@@ -22,3 +22,80 @@ day,match,kind,status,ours,sportybet,sharp_fair,sharp_src,beat_close
 2026-11-25,Cremonese v Avellino,hcp,below_bar,0.8371,1.07,0.8925,market-average close,-0.045
 2026-11-25,Padova v Sampdoria,hcp,above_965,0.928,1.03,0.9313,market-average close,-0.0408
 2026-11-25,Pisa v Modena,hcp,chosen,0.9099,1.05,0.9243,market-average close,-0.0295
+2026-11-27,Levante v Racing Santander,o15,o15_bar,0.8615,1.12,0.8288,market-average close,-0.0717
+2026-11-27,Werder Bremen v B. Monchengladbach,hcp,below_bar,0.8133,1.18,0.8422,market-average close,-0.0062
+2026-11-27,Venezia v Bologna,hcp,chosen,0.8717,1.04,0.9431,market-average close,-0.0192
+2026-11-27,Brest v Paris FC,hcp,chosen,0.928,1.07,0.9175,market-average close,-0.0182
+2026-11-27,Groningen v Willem II,o15,chosen,0.9151,1.14,0.8414,market-average close,-0.0408
+2026-11-27,Groningen v Willem II,hsc,other_market_chosen,0.9,1.06,0.9158,market-average close,-0.0292
+2026-11-27,Maritimo v Nacional,hcp,chosen,0.928,1.05,0.9196,market-average close,-0.0344
+2026-11-27,Alanyaspor v Konyaspor,hcp,above_965,0.95,1.03,0.9487,market-average close,-0.0228
+2026-11-27,Rizespor v Kasimpasa,hcp,chosen,0.903,1.1,0.8823,market-average close,-0.0295
+2026-11-27,Leuven v Kortrijk,hcp,chosen,0.8793,1.08,0.8915,market-average close,-0.0372
+2026-11-27,Southampton v Middlesbrough,hsc,below_bar,0.8177,1.27,0.7534,market-average close,-0.0432
+2026-11-27,Southampton v Middlesbrough,hcp,above_965,0.928,1.08,0.9032,market-average close,-0.0246
+2026-11-27,Bochum v Darmstadt,hcp,chosen,0.868,1.15,0.8404,market-average close,-0.0335
+2026-11-27,Heidenheim v Nurnberg,o15,below_bar,0.8262,1.13,0.8444,market-average close,-0.0458
+2026-11-27,Heidenheim v Nurnberg,hsc,below_bar,0.8175,1.14,0.8305,market-average close,-0.0532
+2026-11-27,Heidenheim v Nurnberg,asc,below_bar,0.8293,1.21,0.7878,market-average close,-0.0468
+2026-11-27,Heidenheim v Nurnberg,hcp,chosen,0.921,1.08,0.8995,market-average close,-0.0285
+2026-11-28,Ipswich v Aston Villa,o15,below_bar,0.8,1.17,0.8082,market-average close,-0.0544
+2026-11-28,Ipswich v Aston Villa,hcp,chosen,0.8917,1.1,0.8965,market-average close,-0.0138
+2026-11-28,Elche v Atl. Madrid,asc,below_bar,0.812,1.12,0.8775,market-average close,-0.0172
+2026-11-28,Real Madrid v Alaves,o15,below_bar,0.8333,1.09,0.9027,market-average close,-0.016
+2026-11-28,Stuttgart v Eintracht Frankfurt,o15,below_bar,0.8,1.08,0.8693,market-average close,-0.0612
+2026-11-28,Stuttgart v Eintracht Frankfurt,hsc,below_bar,0.833,1.08,0.8806,market-average close,-0.049
+2026-11-28,Torino v Lazio,hcp,chosen,0.8751,1.08,0.8989,market-average close,-0.0292
+2026-11-28,Inter v Genoa,o15,below_bar,0.8333,1.15,0.8532,market-average close,-0.0189
+2026-11-28,Inter v Genoa,hsc,chosen,0.902,1.07,0.9276,market-average close,-0.0075
+2026-11-28,Le Havre v Strasbourg,hcp,chosen,0.8736,1.07,0.8985,market-average close,-0.0386
+2026-11-28,Le Mans v Lille,hcp,chosen,0.903,1.09,0.9098,market-average close,-0.0083
+2026-11-28,Nice v Troyes,hcp,chosen,0.868,1.14,0.8538,market-average close,-0.0267
+2026-11-28,PSV v G.A. Eagles,o15,other_market_chosen,0.9,1.07,0.912,market-average close,-0.0242
+2026-11-28,Cambuur v Sparta Rotterdam,o15,chosen,0.8833,1.13,0.856,market-average close,-0.0328
+2026-11-28,Cambuur v Sparta Rotterdam,hsc,team_filter,0.8667,1.11,0.868,market-average close,-0.0365
+2026-11-28,Cambuur v Sparta Rotterdam,asc,below_bar,0.8,1.26,0.7534,market-average close,-0.0507
+2026-11-28,Academico Viseu v Alverca,hcp,chosen,0.9039,1.03,0.94,market-average close,-0.0318
+2026-11-28,Vitoria Guimaraes v Estrela,hcp,chosen,0.868,1.12,0.8899,market-average close,-0.0033
+2026-11-28,Cercle Brugge KSV v KV Mechelen,o15,below_bar,0.8,1.28,0.7773,market-average close,-0.0051
+2026-11-28,Cercle Brugge KSV v KV Mechelen,hsc,below_bar,0.833,1.22,0.7981,market-average close,-0.0263
+2026-11-28,Cercle Brugge KSV v KV Mechelen,hcp,chosen,0.8637,1.06,0.9038,market-average close,-0.042
+2026-11-28,Charleroi v Beveren,hsc,below_bar,0.8333,1.14,0.8388,market-average close,-0.0438
+2026-11-28,Lommel SK v Waregem,hcp,above_965,0.928,1.06,0.9054,market-average close,-0.0403
+2026-11-28,Hartlepool v Southend,asc,below_bar,0.843,1.14,0.8347,market-average close,-0.0484
+2026-11-29,Arsenal v Manchester City,hcp,chosen,0.8911,1.1,0.8931,market-average close,-0.0175
+2026-11-29,Dep. A Coruna v Barcelona,o15,below_bar,0.8179,1.08,0.9008,market-average close,-0.0271
+2026-11-29,Celta Vigo v Villarreal,hcp,chosen,0.9439,1.04,0.9286,market-average close,-0.0343
+2026-11-29,Real Sociedad v Sevilla,hsc,below_bar,0.833,1.2,0.808,market-average close,-0.0305
+2026-11-29,Real Sociedad v Sevilla,hcp,below_bar,0.8422,1.08,0.8985,market-average close,-0.0296
+2026-11-29,Freiburg v RB Leipzig,o15,o15_bar,0.8665,1.15,0.832,market-average close,-0.0432
+2026-11-29,Freiburg v RB Leipzig,hsc,below_bar,0.8,1.2,0.8031,market-average close,-0.0363
+2026-11-29,Freiburg v RB Leipzig,asc,below_bar,0.836,1.21,0.7981,market-average close,-0.0343
+2026-11-29,Freiburg v RB Leipzig,hcp,chosen,0.9139,1.05,0.9209,market-average close,-0.0331
+2026-11-29,Hoffenheim v Augsburg,o15,chosen,0.883,1.07,0.9008,market-average close,-0.0361
+2026-11-29,Hoffenheim v Augsburg,hsc,below_bar,0.8,1.08,0.8972,market-average close,-0.031
+2026-11-29,Hoffenheim v Augsburg,asc,below_bar,0.8,1.2,0.8031,market-average close,-0.0363
+2026-11-29,Hoffenheim v Augsburg,hcp,below_bar,0.8343,1.17,0.8336,market-average close,-0.0247
+2026-11-29,Dortmund v Bayer Leverkusen,o15,below_bar,0.8165,1.14,0.8587,market-average close,-0.021
+2026-11-29,Dortmund v Bayer Leverkusen,hsc,chosen,0.873,1.15,0.8541,market-average close,-0.0178
+2026-11-29,Dortmund v Bayer Leverkusen,hcp,below_bar,0.8232,1.1,0.8774,market-average close,-0.0349
+2026-11-29,AS Roma v Monza,o15,o15_bar,0.8665,1.09,0.8861,market-average close,-0.0342
+2026-11-29,Como v Juventus,hcp,chosen,0.903,1.1,0.8845,market-average close,-0.027
+2026-11-29,Toulouse v Rennes,o15,below_bar,0.8165,1.16,0.8188,market-average close,-0.0502
+2026-11-29,Toulouse v Rennes,hcp,chosen,0.8886,1.08,0.9014,market-average close,-0.0265
+2026-11-29,Lyon v Monaco,hsc,below_bar,0.8,1.23,0.7654,market-average close,-0.0585
+2026-11-29,Lyon v Monaco,hcp,chosen,0.8909,1.06,0.9221,market-average close,-0.0226
+2026-11-29,Zwolle v AZ Alkmaar,o15,below_bar,0.839,1.16,0.8474,market-average close,-0.017
+2026-11-29,Zwolle v AZ Alkmaar,asc,below_bar,0.8,1.09,0.8892,market-average close,-0.0308
+2026-11-29,Nijmegen v Twente,o15,o15_bar,0.855,1.12,0.8767,market-average close,-0.018
+2026-11-29,Nijmegen v Twente,asc,chosen,0.862,1.1,0.8744,market-average close,-0.0381
+2026-11-29,Nijmegen v Twente,hcp,other_market_chosen,0.8577,1.15,0.8575,market-average close,-0.0139
+2026-11-29,Gil Vicente v Estoril,hcp,chosen,0.868,1.13,0.8725,market-average close,-0.0141
+2026-11-29,Fenerbahce v Erzurumspor,o15,below_bar,0.8,1.19,0.8288,market-average close,-0.0137
+2026-11-29,Fenerbahce v Erzurumspor,hsc,chosen,0.9,1.07,0.9158,market-average close,-0.0201
+2026-11-29,Antwerp v Anderlecht,hcp,chosen,0.903,1.11,0.8325,market-average close,-0.0759
+2026-11-29,Standard v Club Brugge,o15,below_bar,0.806,1.13,0.8614,market-average close,-0.0266
+2026-11-29,St. Gilloise v Gent,hsc,below_bar,0.828,1.12,0.868,market-average close,-0.0278
+2026-11-29,AEK v PAOK,hsc,below_bar,0.836,1.14,0.8466,market-average close,-0.0348
+2026-11-29,Cadiz v Cordoba,o15,below_bar,0.81,1.2,0.8046,market-average close,-0.0345
+2026-11-29,Almeria v Sp Gijon,hsc,below_bar,0.833,1.12,0.8504,market-average close,-0.0475
