@@ -1,0 +1,373 @@
+{
+"Espanyol|Getafe": {
+"mid": "WzvW3Kam",
+"hfav": true,
+"ko": "2026-11-30T20:00:00+00:00",
+"league": "spain/laliga",
+"src": "both"
+},
+"Lecce|Atalanta": {
+"mid": "dWhH2cs3",
+"hfav": false,
+"ko": "2026-11-30T17:30:00+00:00",
+"league": "italy/serie-a",
+"src": "both"
+},
+"Cagliari|AC Milan": {
+"mid": "vDDqlbS9",
+"hfav": false,
+"ko": "2026-11-30T19:45:00+00:00",
+"league": "italy/serie-a",
+"src": "both"
+},
+"Benfica|Famalicao": {
+"mid": "IcuD5dfn",
+"hfav": true,
+"ko": "2026-11-30T20:15:00+00:00",
+"league": "portugal/liga-portugal",
+"src": "both"
+},
+"Casa Pia|Braga": {
+"mid": "8WsYhJAt",
+"hfav": false,
+"ko": "2026-11-30T20:15:00+00:00",
+"league": "portugal/liga-portugal",
+"src": "both"
+},
+"Goztepe|Trabzonspor": {
+"mid": "Es68jxid",
+"hfav": false,
+"ko": "2026-11-30T16:00:00+00:00",
+"league": "turkey/super-lig",
+"src": "both"
+},
+"Besiktas|Galatasaray": {
+"mid": "biJZgBcl",
+"hfav": true,
+"ko": "2026-11-30T18:00:00+00:00",
+"league": "turkey/super-lig",
+"src": "both"
+},
+"Biskra|Rouisset": {
+"mid": "z9dwJ1Si",
+"hfav": true,
+"ko": "2026-11-30T13:00:00+00:00",
+"league": "algeria/ligue-1",
+"src": "world"
+},
+"El Biar|ASO Chlef": {
+"mid": "GnbgFJRG",
+"hfav": true,
+"ko": "2026-11-30T13:00:00+00:00",
+"league": "algeria/ligue-1",
+"src": "world"
+},
+"Khenchela|ES Setif": {
+"mid": "8MfoHuc4",
+"hfav": true,
+"ko": "2026-11-30T13:00:00+00:00",
+"league": "algeria/ligue-1",
+"src": "world"
+},
+"FC Gandzasar|Alashkert": {
+"mid": "pS75OBAb",
+"hfav": false,
+"ko": "2026-11-30T15:00:00+00:00",
+"league": "armenia/premier-league",
+"src": "world"
+},
+"Nea Salamis|Omonia": {
+"mid": "IRSjitjL",
+"hfav": false,
+"ko": "2026-11-30T17:00:00+00:00",
+"league": "cyprus/cyprus-league",
+"src": "world"
+},
+"Odense|Nordsjaelland": {
+"mid": "29k2dvS9",
+"hfav": false,
+"ko": "2026-11-30T18:00:00+00:00",
+"league": "denmark/superliga",
+"src": "both"
+},
+"Mushuc Runa|Tecnico U.": {
+"mid": "CAsveqvP",
+"hfav": true,
+"ko": "2026-11-30T20:30:00+00:00",
+"league": "ecuador/liga-pro",
+"src": "world"
+},
+"Welwalo Adigrat|Ethiopia Nigd Bank": {
+"mid": "UJH0cBKi",
+"hfav": false,
+"ko": "2026-11-30T12:00:00+00:00",
+"league": "ethiopia/premier-league",
+"src": "world"
+},
+"Rustavi|Spaeri": {
+"mid": "Sb89nbCU",
+"hfav": true,
+"ko": "2026-11-30T15:00:00+00:00",
+"league": "georgia/crystalbet-erovnuli-liga",
+"src": "world"
+},
+"Torpedo Kutaisi|Gagra": {
+"mid": "O6BhjtD5",
+"hfav": true,
+"ko": "2026-11-30T15:00:00+00:00",
+"league": "georgia/crystalbet-erovnuli-liga",
+"src": "world"
+},
+"Kecskemeti TE|Soroksar": {
+"mid": "CQ1p7xd5",
+"hfav": true,
+"ko": "2026-11-30T19:15:00+00:00",
+"league": "hungary/nb-ii",
+"src": "world"
+},
+"North East Utd|Punjab": {
+"mid": "jwCw0hl3",
+"hfav": true,
+"ko": "2026-11-30T14:00:00+00:00",
+"league": "india/isl",
+"src": "world"
+},
+"Adhyaksa Bekasi|Semen Padang": {
+"mid": "21ujDO8t",
+"hfav": true,
+"ko": "2026-11-30T12:00:00+00:00",
+"league": "indonesia/championship",
+"src": "world"
+},
+"Gol Gohar|Fajr Sepasi": {
+"mid": "Ob8LhyPr",
+"hfav": true,
+"ko": "2026-11-30T12:45:00+00:00",
+"league": "iran/persian-gulf-pro-league",
+"src": "world"
+},
+"Besat Kermanshah|Shenavarsazi Qeshm": {
+"mid": "nLRfN2bc",
+"hfav": false,
+"ko": "2026-11-30T11:30:00+00:00",
+"league": "iran/azadegan-league",
+"src": "world"
+},
+"Naft Bandar Abbas|Mes Kerman": {
+"mid": "hIU2LtT9",
+"hfav": true,
+"ko": "2026-11-30T13:00:00+00:00",
+"league": "iran/azadegan-league",
+"src": "world"
+},
+"Netanya|H. Beer Sheva": {
+"mid": "UNFH1eLM",
+"hfav": false,
+"ko": "2026-11-30T18:00:00+00:00",
+"league": "israel/ligat-ha-al",
+"src": "world"
+},
+"Hapoel Afula|Bnei Yehuda": {
+"mid": "Op5hUTKO",
+"hfav": false,
+"ko": "2026-11-30T17:00:00+00:00",
+"league": "israel/leumit-league",
+"src": "world"
+},
+"H. Ironi Rishon|Ironi Modiin": {
+"mid": "vcu2lX5t",
+"hfav": true,
+"ko": "2026-11-30T17:00:00+00:00",
+"league": "israel/leumit-league",
+"src": "world"
+},
+"H. Raanana|SC Ashdod": {
+"mid": "MyykalKb",
+"hfav": false,
+"ko": "2026-11-30T17:00:00+00:00",
+"league": "israel/leumit-league",
+"src": "world"
+},
+"Catanzaro|Avellino": {
+"mid": "SOU9gjT7",
+"hfav": true,
+"ko": "2026-11-30T19:30:00+00:00",
+"league": "italy/serie-b",
+"src": "both"
+},
+"Mara Sugar|Kakamega Homeboyz": {
+"mid": "hhwBjQAD",
+"hfav": true,
+"ko": "2026-11-30T12:00:00+00:00",
+"league": "kenya/premier-league",
+"src": "world"
+},
+"Mombasa United|APS Bomet": {
+"mid": "0f48LpAm",
+"hfav": false,
+"ko": "2026-11-30T12:00:00+00:00",
+"league": "kenya/premier-league",
+"src": "cup"
+},
+"Mathare Utd.|Gor Mahia": {
+"mid": "OfKz7oef",
+"hfav": false,
+"ko": "2026-11-30T12:30:00+00:00",
+"league": "kenya/premier-league",
+"src": "world"
+},
+"Drenica|Vushtrria": {
+"mid": "x6YdBlXO",
+"hfav": true,
+"ko": "2026-11-30T12:00:00+00:00",
+"league": "kosovo/superliga",
+"src": "world"
+},
+"Kazma SC|Al Fahaheel": {
+"mid": "SrVu5l5D",
+"hfav": true,
+"ko": "2026-11-30T16:35:00+00:00",
+"league": "kuwait/premier-league",
+"src": "world"
+},
+"Bokelj|Jezero": {
+"mid": "GSZylL4t",
+"hfav": true,
+"ko": "2026-11-30T12:00:00+00:00",
+"league": "montenegro/prva-crnogorska-liga",
+"src": "world"
+},
+"IR Tanger|Hassania Agadir": {
+"mid": "hbrGjszh",
+"hfav": true,
+"ko": "2026-11-30T20:00:00+00:00",
+"league": "morocco/botola-pro",
+"src": "world"
+},
+"Lillestrom|HamKam": {
+"mid": "CxLAzN55",
+"hfav": true,
+"ko": "2026-11-30T18:00:00+00:00",
+"league": "norway/eliteserien",
+"src": "both"
+},
+"Korona Kielce|Cracovia": {
+"mid": "UcE4Tf7m",
+"hfav": true,
+"ko": "2026-11-30T18:00:00+00:00",
+"league": "poland/ekstraklasa",
+"src": "both"
+},
+"Legnica|Polonia Bytom": {
+"mid": "AadBNZOq",
+"hfav": true,
+"ko": "2026-11-30T16:15:00+00:00",
+"league": "poland/division-1",
+"src": "world"
+},
+"Academica|Torreense": {
+"mid": "IZ4XIgHd",
+"hfav": true,
+"ko": "2026-11-30T18:00:00+00:00",
+"league": "portugal/liga-portugal-2",
+"src": "world"
+},
+"Univ. Craiova|Dinamo Bucuresti": {
+"mid": "tYg2q6U9",
+"hfav": true,
+"ko": "2026-11-30T18:00:00+00:00",
+"league": "romania/superliga",
+"src": "both"
+},
+"Metaloglobus Bucharest|Cetatea Suceava": {
+"mid": "Sxzx67wc",
+"hfav": false,
+"ko": "2026-11-30T12:30:00+00:00",
+"league": "romania/liga-2",
+"src": "world"
+},
+"Chindia Targoviste|Ramnicu Valcea": {
+"mid": "CQuVfsVe",
+"hfav": true,
+"ko": "2026-11-30T15:00:00+00:00",
+"league": "romania/liga-2",
+"src": "world"
+},
+"Fakel Voronezh|Spartak Moscow": {
+"mid": "zFHLmtnJ",
+"hfav": false,
+"ko": "2026-11-30T16:30:00+00:00",
+"league": "russia/premier-league",
+"src": "world"
+},
+"Ural|Shinnik Yaroslavl": {
+"mid": "Yy6hOvIE",
+"hfav": true,
+"ko": "2026-11-30T14:00:00+00:00",
+"league": "russia/fnl",
+"src": "world"
+},
+"Tekstilshtik|Yenisey": {
+"mid": "AJbXzI1K",
+"hfav": false,
+"ko": "2026-11-30T15:00:00+00:00",
+"league": "russia/fnl",
+"src": "world"
+},
+"Arsenal Tula|Sochi": {
+"mid": "xYfWGdAl",
+"hfav": false,
+"ko": "2026-11-30T15:30:00+00:00",
+"league": "russia/fnl",
+"src": "world"
+},
+"Al Anwar|Al Zulfi": {
+"mid": "4OteYH1b",
+"hfav": false,
+"ko": "2026-11-30T12:05:00+00:00",
+"league": "saudi-arabia/division-1",
+"src": "world"
+},
+"Al Okhdood|Hajer": {
+"mid": "Clp3WeWA",
+"hfav": true,
+"ko": "2026-11-30T12:35:00+00:00",
+"league": "saudi-arabia/division-1",
+"src": "world"
+},
+"Al Wehda|Al Najma": {
+"mid": "GpZtPDOp",
+"hfav": true,
+"ko": "2026-11-30T15:15:00+00:00",
+"league": "saudi-arabia/division-1",
+"src": "world"
+},
+"Zemun|Radnicki 1923": {
+"mid": "GSmCavw8",
+"hfav": false,
+"ko": "2026-11-30T13:00:00+00:00",
+"league": "serbia/mozzart-bet-super-liga",
+"src": "world"
+},
+"Oviedo|Celta Vigo B": {
+"mid": "KnaFhDuR",
+"hfav": true,
+"ko": "2026-11-30T19:30:00+00:00",
+"league": "spain/laliga2",
+"src": "both"
+},
+"Songkhla|Muang Thong Utd": {
+"mid": "QVjrCrXc",
+"hfav": false,
+"ko": "2026-11-30T12:00:00+00:00",
+"league": "thailand/thai-league-2",
+"src": "world"
+},
+"Shakhtar Donetsk|Bukovyna": {
+"mid": "CpEl16hJ",
+"hfav": true,
+"ko": "2026-11-30T16:00:00+00:00",
+"league": "ukraine/premier-league",
+"src": "world"
+}
+}

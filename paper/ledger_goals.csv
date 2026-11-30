@@ -357,7 +357,7 @@ date,div,match,home,away,market,line,side,hit_rate,stake,odds,odds_source,ref_od
 2026-11-26,Mexico Liga MX,Toluca v Atlas,Toluca,Atlas,Over 0.5,0.5,match,0.933,1000,,unknown,,W,,2026-11-25-goals-Over0.5
 2026-11-25,England Natl,Hartlepool v Solihull,Hartlepool,Solihull,Over 0.5,0.5,match,0.933,1000,,unknown,,W,,2026-11-25-goals-Over0.5
 2026-11-25,Italy 2,Pisa v Modena,Pisa,Modena,Over 0.5,0.5,match,0.933,1000,,unknown,,W,,2026-11-25-goals-Over0.5
-2026-11-26,England L1,Doncaster v Huddersfield,Doncaster,Huddersfield,Over 0.5,0.5,match,0.933,1000,,,,,,2026-11-25-goals-Over0.5
+2026-11-26,England L1,Doncaster v Huddersfield,Doncaster,Huddersfield,Over 0.5,0.5,match,0.933,1000,,unknown,,W,,2026-11-25-goals-Over0.5
 2026-11-26,Mexico Liga MX,Monterrey v Club America,Monterrey,Club America,Over 1.5,1.5,match,0.8,1000,,,,L,-1000.0,2026-11-25-goals-Over1.5
 2026-11-26,Mexico Liga MX,Toluca v Atlas,Toluca,Atlas,Over 1.5,1.5,match,0.8,1000,,unknown,,W,,2026-11-25-goals-Over1.5
 2026-11-25,England Champ,Burnley v Birmingham,Burnley,Birmingham,Over 1.5,1.5,match,0.8,1000,,unknown,,W,,2026-11-25-goals-Over1.5
@@ -365,7 +365,7 @@ date,div,match,home,away,market,line,side,hit_rate,stake,odds,odds_source,ref_od
 2026-11-25,England Champ,Watford v Blackburn,Watford,Blackburn,Over 1.5,1.5,match,0.767,1000,,,,L,-1000.0,2026-11-25-goals-Over1.5
 2026-11-25,England Champ,Bolton v West Brom,Bolton,West Brom,Over 1.5,1.5,match,0.75,1000,,unknown,,W,,2026-11-25-goals-Over1.5
 2026-11-25,England Natl,Harrogate v Kidderminster,Harrogate,Kidderminster,Over 1.5,1.5,match,0.75,1000,,unknown,,W,,2026-11-25-goals-Over1.5
-2026-11-26,England L1,Doncaster v Huddersfield,Doncaster,Huddersfield,Over 1.5,1.5,match,0.75,1000,,,,,,2026-11-25-goals-Over1.5
+2026-11-26,England L1,Doncaster v Huddersfield,Doncaster,Huddersfield,Over 1.5,1.5,match,0.75,1000,,unknown,,W,,2026-11-25-goals-Over1.5
 2026-11-25,England Champ,Stoke v Millwall,Stoke,Millwall,Over 2.5,2.5,match,0.617,1000,2.16,sportybet,1.93,W,1160.0,2026-11-25-goals-Over2.5
 2026-11-25,Italy 2,Pisa v Modena,Pisa,Modena,Over 2.5,2.5,match,0.617,1000,1.89,sportybet,1.75,L,-1000.0,2026-11-25-goals-Over2.5
 2026-11-26,Mexico Liga MX,Monterrey v Club America,Monterrey,Club America,Over 2.5,2.5,match,0.583,1000,1.99,sportybet,,L,-1000.0,2026-11-25-goals-Over2.5
@@ -412,48 +412,79 @@ date,div,match,home,away,market,line,side,hit_rate,stake,odds,odds_source,ref_od
 2026-11-27,ACCA,ACCA 10 legs,,,Over 1.5,,,0.271,1000,,,,,,2026-11-27-goals-Over1.5
 2026-11-27,ACCA,ACCA 10 legs,,,Over 2.5,,,0.017,1000,,,,,,2026-11-27-goals-Over2.5
 2026-11-29,Norway Eliteserien,Viking v Valerenga,Viking,Valerenga,Over 0.5,0.5,match,1.0,1000,,,,,,2026-11-28-goals-Over0.5
-2026-11-29,Germany 1,Freiburg v RB Leipzig,Freiburg,RB Leipzig,Over 0.5,0.5,match,1.0,1000,,,,,,2026-11-28-goals-Over0.5
-2026-11-28,England Natl,Forest Green v Tamworth,Forest Green,Tamworth,Over 0.5,0.5,match,1.0,1000,,,,,,2026-11-28-goals-Over0.5
-2026-11-29,Scotland Prem,Hearts v Celtic,Hearts,Celtic,Over 0.5,0.5,match,1.0,1000,,,,,,2026-11-28-goals-Over0.5
-2026-11-28,England Champ,Preston v Norwich,Preston,Norwich,Over 0.5,0.5,match,1.0,1000,,,,,,2026-11-28-goals-Over0.5
-2026-11-28,England Natl,Fylde v Aldershot,Fylde,Aldershot,Over 0.5,0.5,match,1.0,1000,,,,,,2026-11-28-goals-Over0.5
-2026-11-29,Portugal 1,Porto v Sp Lisbon,Porto,Sp Lisbon,Over 0.5,0.5,match,1.0,1000,,,,,,2026-11-28-goals-Over0.5
+2026-11-29,Germany 1,Freiburg v RB Leipzig,Freiburg,RB Leipzig,Over 0.5,0.5,match,1.0,1000,,unknown,,W,,2026-11-28-goals-Over0.5
+2026-11-28,England Natl,Forest Green v Tamworth,Forest Green,Tamworth,Over 0.5,0.5,match,1.0,1000,,unknown,,W,,2026-11-28-goals-Over0.5
+2026-11-29,Scotland Prem,Hearts v Celtic,Hearts,Celtic,Over 0.5,0.5,match,1.0,1000,,unknown,,W,,2026-11-28-goals-Over0.5
+2026-11-28,England Champ,Preston v Norwich,Preston,Norwich,Over 0.5,0.5,match,1.0,1000,,unknown,,W,,2026-11-28-goals-Over0.5
+2026-11-28,England Natl,Fylde v Aldershot,Fylde,Aldershot,Over 0.5,0.5,match,1.0,1000,,unknown,,W,,2026-11-28-goals-Over0.5
+2026-11-29,Portugal 1,Porto v Sp Lisbon,Porto,Sp Lisbon,Over 0.5,0.5,match,1.0,1000,,unknown,,W,,2026-11-28-goals-Over0.5
 2026-11-29,Norway Eliteserien,Fredrikstad v Aalesund,Fredrikstad,Aalesund,Over 0.5,0.5,match,0.983,1000,,,,,,2026-11-28-goals-Over0.5
-2026-11-29,Netherlands 1,Nijmegen v Twente,Nijmegen,Twente,Over 1.5,1.5,match,0.933,1000,,,,,,2026-11-28-goals-Over1.5
+2026-11-29,Netherlands 1,Nijmegen v Twente,Nijmegen,Twente,Over 1.5,1.5,match,0.933,1000,,,,L,-1000,2026-11-28-goals-Over1.5
 2026-11-29,Switzerland Super League,Sion v Young Boys,Sion,Young Boys,Over 1.5,1.5,match,0.917,1000,,,,,,2026-11-28-goals-Over1.5
-2026-11-28,Netherlands 1,PSV Eindhoven v Go Ahead Eagles,PSV Eindhoven,Go Ahead Eagles,Over 1.5,1.5,match,0.9,1000,,,,,,2026-11-28-goals-Over1.5
+2026-11-28,Netherlands 1,PSV Eindhoven v Go Ahead Eagles,PSV Eindhoven,Go Ahead Eagles,Over 1.5,1.5,match,0.9,1000,,unknown,,W,,2026-11-28-goals-Over1.5
 2026-11-29,Norway Eliteserien,Brann v Kristiansund,Brann,Kristiansund,Over 1.5,1.5,match,0.9,1000,,,,,,2026-11-28-goals-Over1.5
 2026-11-29,Denmark Superliga,Silkeborg v Aarhus,Silkeborg,Aarhus,Over 1.5,1.5,match,0.9,1000,,,,,,2026-11-28-goals-Over1.5
-2026-11-28,Germany 1,Hamburg v Bayern Munich,Hamburg,Bayern Munich,Over 1.5,1.5,match,0.883,1000,,,,,,2026-11-28-goals-Over1.5
+2026-11-28,Germany 1,Hamburg v Bayern Munich,Hamburg,Bayern Munich,Over 1.5,1.5,match,0.883,1000,,,,L,-1000,2026-11-28-goals-Over1.5
 2026-11-29,Switzerland Super League,Thun v St. Gallen,Thun,St. Gallen,Over 1.5,1.5,match,0.883,1000,,,,,,2026-11-28-goals-Over1.5
-2026-11-29,Netherlands 1,Feyenoord v Ajax,Feyenoord,Ajax,Over 1.5,1.5,match,0.883,1000,,,,,,2026-11-28-goals-Over1.5
-2026-11-28,Netherlands 1,PSV Eindhoven v Go Ahead Eagles,PSV Eindhoven,Go Ahead Eagles,Over 2.5,2.5,match,0.767,1000,1.21,sportybet,1.18,,,2026-11-28-goals-Over2.5
-2026-11-28,Germany 1,Hamburg v Bayern Munich,Hamburg,Bayern Munich,Over 2.5,2.5,match,0.733,1000,1.38,sportybet,1.29,,,2026-11-28-goals-Over2.5
+2026-11-29,Netherlands 1,Feyenoord v Ajax,Feyenoord,Ajax,Over 1.5,1.5,match,0.883,1000,,unknown,,W,,2026-11-28-goals-Over1.5
+2026-11-28,Netherlands 1,PSV Eindhoven v Go Ahead Eagles,PSV Eindhoven,Go Ahead Eagles,Over 2.5,2.5,match,0.767,1000,1.21,sportybet,1.18,W,210,2026-11-28-goals-Over2.5
+2026-11-28,Germany 1,Hamburg v Bayern Munich,Hamburg,Bayern Munich,Over 2.5,2.5,match,0.733,1000,1.38,sportybet,1.29,L,-1000,2026-11-28-goals-Over2.5
 2026-11-29,Switzerland Super League,Thun v St. Gallen,Thun,St. Gallen,Over 2.5,2.5,match,0.733,1000,1.37,sportybet,,,,2026-11-28-goals-Over2.5
-2026-11-29,Germany 1,Freiburg v RB Leipzig,Freiburg,RB Leipzig,Over 2.5,2.5,match,0.733,1000,1.49,sportybet,1.46,,,2026-11-28-goals-Over2.5
+2026-11-29,Germany 1,Freiburg v RB Leipzig,Freiburg,RB Leipzig,Over 2.5,2.5,match,0.733,1000,1.49,sportybet,1.46,W,490,2026-11-28-goals-Over2.5
 2026-11-29,Norway Eliteserien,Brann v Kristiansund,Brann,Kristiansund,Over 2.5,2.5,match,0.733,1000,1.32,sportybet,,,,2026-11-28-goals-Over2.5
-2026-11-28,England Natl,Boreham Wood v Gateshead,Boreham Wood,Gateshead,Over 2.5,2.5,match,0.733,1000,,,1.19,,,2026-11-28-goals-Over2.5
-2026-11-28,England Natl,Altrincham v Worthing,Altrincham,Worthing,Over 2.5,2.5,match,0.728,1000,,,1.46,,,2026-11-28-goals-Over2.5
-2026-11-29,Germany 1,Hoffenheim v Augsburg,Hoffenheim,Augsburg,Over 2.5,2.5,match,0.717,1000,1.3,sportybet,1.29,,,2026-11-28-goals-Over2.5
-2026-11-28,Netherlands 1,Excelsior v Telstar,Excelsior,Telstar,Over 2.5,2.5,match,0.717,1000,1.79,sportybet,1.66,,,2026-11-28-goals-Over2.5
+2026-11-28,England Natl,Boreham Wood v Gateshead,Boreham Wood,Gateshead,Over 2.5,2.5,match,0.733,1000,,unknown,1.19,W,,2026-11-28-goals-Over2.5
+2026-11-28,England Natl,Altrincham v Worthing,Altrincham,Worthing,Over 2.5,2.5,match,0.728,1000,,unknown,1.46,W,,2026-11-28-goals-Over2.5
+2026-11-29,Germany 1,Hoffenheim v Augsburg,Hoffenheim,Augsburg,Over 2.5,2.5,match,0.717,1000,1.3,sportybet,1.29,W,300,2026-11-28-goals-Over2.5
+2026-11-28,Netherlands 1,Excelsior v Telstar,Excelsior,Telstar,Over 2.5,2.5,match,0.717,1000,1.79,sportybet,1.66,L,-1000,2026-11-28-goals-Over2.5
 2026-11-28,ACCA,ACCA 8 legs,,,Over 0.5,,,0.983,1000,,,,,,2026-11-28-goals-Over0.5
-2026-11-28,ACCA,ACCA 8 legs,,,Over 1.5,,,0.429,1000,,,,,,2026-11-28-goals-Over1.5
-2026-11-28,ACCA,ACCA 9 legs,,,Over 2.5,,,0.061,1000,,,,,,2026-11-28-goals-Over2.5
-2026-11-29,Netherlands 1,Nijmegen v Twente,Nijmegen,Twente,Over 0.5,0.5,match,0.983,1000,,,,,,2026-11-29-goals-Over0.5
+2026-11-28,ACCA,ACCA 8 legs,,,Over 1.5,,,0.429,1000,,,,L,-1000,2026-11-28-goals-Over1.5
+2026-11-28,ACCA,ACCA 9 legs,,,Over 2.5,,,0.061,1000,,,,L,-1000,2026-11-28-goals-Over2.5
+2026-11-29,Netherlands 1,Nijmegen v Twente,Nijmegen,Twente,Over 0.5,0.5,match,0.983,1000,,unknown,,W,,2026-11-29-goals-Over0.5
 2026-11-29,Switzerland Super League,Luzern v Lugano,Luzern,Lugano,Over 0.5,0.5,match,0.983,1000,,,,,,2026-11-29-goals-Over0.5
-2026-11-29,Germany 1,Dortmund v Leverkusen,Dortmund,Leverkusen,Over 0.5,0.5,match,0.983,1000,,,,,,2026-11-29-goals-Over0.5
-2026-11-29,Spain 1,La Coruna v Barcelona,La Coruna,Barcelona,Over 0.5,0.5,match,0.983,1000,,,,,,2026-11-29-goals-Over0.5
+2026-11-29,Germany 1,Dortmund v Leverkusen,Dortmund,Leverkusen,Over 0.5,0.5,match,0.983,1000,,unknown,,W,,2026-11-29-goals-Over0.5
+2026-11-29,Spain 1,La Coruna v Barcelona,La Coruna,Barcelona,Over 0.5,0.5,match,0.983,1000,,unknown,,W,,2026-11-29-goals-Over0.5
 2026-11-30,Turkey 1,Besiktas v Galatasaray,Besiktas,Galatasaray,Over 0.5,0.5,match,0.983,1000,,,,,,2026-11-29-goals-Over0.5
 2026-11-30,Norway Eliteserien,Lillestrom v HamKam,Lillestrom,HamKam,Over 1.5,1.5,match,0.9,1000,,,,,,2026-11-29-goals-Over1.5
-2026-11-29,Germany 1,Hoffenheim v Augsburg,Hoffenheim,Augsburg,Over 1.5,1.5,match,0.883,1000,,,,,,2026-11-29-goals-Over1.5
-2026-11-29,Netherlands 1,For Sittard v Heerenveen,For Sittard,Heerenveen,Over 1.5,1.5,match,0.883,1000,,,,,,2026-11-29-goals-Over1.5
+2026-11-29,Germany 1,Hoffenheim v Augsburg,Hoffenheim,Augsburg,Over 1.5,1.5,match,0.883,1000,,unknown,,W,,2026-11-29-goals-Over1.5
+2026-11-29,Netherlands 1,For Sittard v Heerenveen,For Sittard,Heerenveen,Over 1.5,1.5,match,0.883,1000,,unknown,,W,,2026-11-29-goals-Over1.5
 2026-11-29,Denmark Superliga,FC Copenhagen v Midtjylland,FC Copenhagen,Midtjylland,Over 1.5,1.5,match,0.883,1000,,,,,,2026-11-29-goals-Over1.5
 2026-11-29,Switzerland Super League,Luzern v Lugano,Luzern,Lugano,Over 2.5,2.5,match,0.717,1000,,,,,,2026-11-29-goals-Over2.5
 2026-11-29,Switzerland Super League,Sion v Young Boys,Sion,Young Boys,Over 2.5,2.5,match,0.683,1000,,,,,,2026-11-29-goals-Over2.5
 2026-11-29,Norway Eliteserien,Viking v Valerenga,Viking,Valerenga,Over 2.5,2.5,match,0.683,1000,,,,,,2026-11-29-goals-Over2.5
-2026-11-29,Netherlands 1,For Sittard v Heerenveen,For Sittard,Heerenveen,Over 2.5,2.5,match,0.683,1000,,,1.52,,,2026-11-29-goals-Over2.5
-2026-11-29,Scotland Prem,Hearts v Celtic,Hearts,Celtic,Over 2.5,2.5,match,0.683,1000,,,1.46,,,2026-11-29-goals-Over2.5
+2026-11-29,Netherlands 1,For Sittard v Heerenveen,For Sittard,Heerenveen,Over 2.5,2.5,match,0.683,1000,,unknown,1.52,W,,2026-11-29-goals-Over2.5
+2026-11-29,Scotland Prem,Hearts v Celtic,Hearts,Celtic,Over 2.5,2.5,match,0.683,1000,,unknown,1.46,W,,2026-11-29-goals-Over2.5
 2026-11-29,Denmark Superliga,FC Copenhagen v Midtjylland,FC Copenhagen,Midtjylland,Over 2.5,2.5,match,0.683,1000,2.0,sportybet,,,,2026-11-29-goals-Over2.5
 2026-11-29,ACCA,ACCA 5 legs,,,Over 0.5,,,0.918,1000,,,,,,2026-11-29-goals-Over0.5
 2026-11-29,ACCA,ACCA 4 legs,,,Over 1.5,,,0.62,1000,,,,,,2026-11-29-goals-Over1.5
 2026-11-29,ACCA,ACCA 6 legs,,,Over 2.5,,,0.107,1000,,,,,,2026-11-29-goals-Over2.5
+2026-11-30,Italy 2,Catanzaro v Avellino,Catanzaro,Avellino,Over 0.5,0.5,match,0.983,1000,,,,,,2026-11-30-goals-Over0.5
+2026-11-30,Norway Eliteserien,Lillestrom v HamKam,Lillestrom,HamKam,Over 0.5,0.5,match,0.967,1000,,,,,,2026-11-30-goals-Over0.5
+2026-11-30,Turkey 1,Goztep v Trabzonspor,Goztep,Trabzonspor,Over 0.5,0.5,match,0.95,1000,,,,,,2026-11-30-goals-Over0.5
+2026-11-30,Denmark Superliga,Odense v Nordsjaelland,Odense,Nordsjaelland,Over 0.5,0.5,match,0.95,1000,,,,,,2026-11-30-goals-Over0.5
+2026-11-30,Italy 1,Cagliari v Milan,Cagliari,Milan,Over 0.5,0.5,match,0.95,1000,,,,,,2026-11-30-goals-Over0.5
+2026-11-30,Portugal 1,Benfica v Famalicao,Benfica,Famalicao,Over 0.5,0.5,match,0.933,1000,,,,,,2026-11-30-goals-Over0.5
+2026-11-30,Italy 1,Lecce v Atalanta,Lecce,Atalanta,Over 0.5,0.5,match,0.933,1000,,,,,,2026-11-30-goals-Over0.5
+2026-11-30,Romania Superliga,Univ. Craiova v Dinamo Bucuresti,Univ. Craiova,Dinamo Bucuresti,Over 0.5,0.5,match,0.933,1000,,,,,,2026-11-30-goals-Over0.5
+2026-11-30,Spain 2,Oviedo v Celta B,Oviedo,Celta B,Over 0.5,0.5,match,0.917,1000,,,,,,2026-11-30-goals-Over0.5
+2026-11-30,Turkey 1,Goztep v Trabzonspor,Goztep,Trabzonspor,Over 1.5,1.5,match,0.85,1000,,,,,,2026-11-30-goals-Over1.5
+2026-11-30,Italy 2,Catanzaro v Avellino,Catanzaro,Avellino,Over 1.5,1.5,match,0.833,1000,,,,,,2026-11-30-goals-Over1.5
+2026-11-30,Turkey 1,Besiktas v Galatasaray,Besiktas,Galatasaray,Over 1.5,1.5,match,0.8,1000,,,,,,2026-11-30-goals-Over1.5
+2026-11-30,Denmark Superliga,Odense v Nordsjaelland,Odense,Nordsjaelland,Over 1.5,1.5,match,0.783,1000,,,,,,2026-11-30-goals-Over1.5
+2026-11-30,Spain 2,Oviedo v Celta B,Oviedo,Celta B,Over 1.5,1.5,match,0.783,1000,,,,,,2026-11-30-goals-Over1.5
+2026-11-30,Portugal 1,Benfica v Famalicao,Benfica,Famalicao,Over 1.5,1.5,match,0.767,1000,,,,,,2026-11-30-goals-Over1.5
+2026-11-30,Poland Ekstraklasa,Korona Kielce v Cracovia,Korona Kielce,Cracovia,Over 1.5,1.5,match,0.767,1000,,,,,,2026-11-30-goals-Over1.5
+2026-11-30,Italy 1,Lecce v Atalanta,Lecce,Atalanta,Over 1.5,1.5,match,0.75,1000,,,,,,2026-11-30-goals-Over1.5
+2026-11-30,Italy 1,Cagliari v Milan,Cagliari,Milan,Over 1.5,1.5,match,0.717,1000,,,,,,2026-11-30-goals-Over1.5
+2026-11-30,Turkey 1,Besiktas v Galatasaray,Besiktas,Galatasaray,Over 2.5,2.5,match,0.683,1000,,,1.46,,,2026-11-30-goals-Over2.5
+2026-11-30,Norway Eliteserien,Lillestrom v HamKam,Lillestrom,HamKam,Over 2.5,2.5,match,0.667,1000,,,,,,2026-11-30-goals-Over2.5
+2026-11-30,Portugal 1,Benfica v Famalicao,Benfica,Famalicao,Over 2.5,2.5,match,0.633,1000,,,1.41,,,2026-11-30-goals-Over2.5
+2026-11-30,Turkey 1,Goztep v Trabzonspor,Goztep,Trabzonspor,Over 2.5,2.5,match,0.6,1000,,,1.57,,,2026-11-30-goals-Over2.5
+2026-11-30,Denmark Superliga,Odense v Nordsjaelland,Odense,Nordsjaelland,Over 2.5,2.5,match,0.567,1000,,,,,,2026-11-30-goals-Over2.5
+2026-11-30,Spain 2,Oviedo v Celta B,Oviedo,Celta B,Over 2.5,2.5,match,0.55,1000,,,1.62,,,2026-11-30-goals-Over2.5
+2026-11-30,Italy 1,Lecce v Atalanta,Lecce,Atalanta,Over 2.5,2.5,match,0.533,1000,,,1.6,,,2026-11-30-goals-Over2.5
+2026-11-30,Italy 2,Catanzaro v Avellino,Catanzaro,Avellino,Over 2.5,2.5,match,0.517,1000,,,1.75,,,2026-11-30-goals-Over2.5
+2026-11-30,Portugal 1,Casa Pia v Sp Braga,Casa Pia,Sp Braga,Over 2.5,2.5,match,0.517,1000,,,1.91,,,2026-11-30-goals-Over2.5
+2026-11-30,Italy 1,Cagliari v Milan,Cagliari,Milan,Over 2.5,2.5,match,0.467,1000,,,1.82,,,2026-11-30-goals-Over2.5
+2026-11-30,ACCA,ACCA 9 legs,,,Over 0.5,,,0.607,1000,,,,,,2026-11-30-goals-Over0.5
+2026-11-30,ACCA,ACCA 9 legs,,,Over 1.5,,,0.11,1000,,,,,,2026-11-30-goals-Over1.5
+2026-11-30,ACCA,ACCA 10 legs,,,Over 2.5,,,0.004,1000,,,,,,2026-11-30-goals-Over2.5

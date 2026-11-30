@@ -1,0 +1,14 @@
+date,time,league,match,lh,la,p_o15,p_o25,p_btts,p_hs,p_as,p_h,p_d,p_a,odds_o15,odds_o25,odds_u25,v_o15,v_o25,v_u25,flag
+2026-11-30,17:30,Italy Serie A,Lecce v Atalanta,1.04,1.73,0.759,0.523,0.528,0.647,0.823,0.232,0.229,0.54,,,,,,,
+2026-11-30,19:45,Italy Serie A,Cagliari v Milan,0.94,1.66,0.728,0.482,0.489,0.609,0.81,0.217,0.235,0.549,,,,,,,
+2026-11-30,19:30,Italy Serie B,Catanzaro v Avellino,1.56,1.42,0.804,0.572,0.605,0.789,0.758,0.402,0.257,0.341,,,,,,,
+2026-11-30,20:15,Portugal Primeira,Benfica v Famalicao,2.07,0.93,0.792,0.578,0.521,0.874,0.607,0.646,0.184,0.17,,,,,,,BIG CLUB AT HOME: model underrates the home win by ~4 pts (FEATURES.md)
+2026-11-30,20:15,Portugal Primeira,Casa Pia v Sp Braga,0.8,1.69,0.699,0.453,0.437,0.549,0.815,0.186,0.217,0.598,,,,,,,
+2026-11-30,20:00,Spain La Liga,Espanol v Getafe,1.18,0.68,0.562,0.287,0.348,0.694,0.495,0.474,0.317,0.209,,,,,,,
+2026-11-30,19:30,Spain Segunda,Oviedo v Celta B,2.05,1.21,0.835,0.633,0.61,0.871,0.702,0.569,0.208,0.223,,,,,,,
+2026-11-30,16:00,Turkey Super Lig,Goztep v Trabzonspor,1.3,1.57,0.783,0.548,0.579,0.727,0.793,0.313,0.251,0.435,,,,,,,
+2026-11-30,18:00,Turkey Super Lig,Besiktas v Galatasaray,1.78,1.67,0.861,0.67,0.677,0.831,0.813,0.407,0.228,0.365,,,,,,,
+2026-11-30,18:00,Denmark Superliga,Odense v Nordsjaelland,1.3,1.71,0.815,0.578,0.608,0.727,0.818,0.279,0.264,0.457,,,,,,,
+2026-11-30,18:00,Norway Eliteserien,Lillestrom v HamKam,1.98,1.06,0.808,0.584,0.564,0.861,0.653,0.585,0.219,0.196,,,,,,,
+2026-11-30,18:00,Poland Ekstraklasa,Korona Kielce v Cracovia,1.29,1.04,0.692,0.412,0.484,0.726,0.646,0.408,0.31,0.282,,,,,,,
+2026-11-30,18:00,Romania Superliga,Univ. Craiova v Dinamo Bucuresti,1.7,0.91,0.734,0.483,0.488,0.817,0.597,0.559,0.24,0.201,,,,,,,

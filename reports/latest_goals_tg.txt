@@ -1,9 +1,9 @@
-⚽ GOALS 2026-11-29
-Singles P&L: ₦-57,280 (250W-78L, 72 open, 203 wins odds unknown)
-• Nijmegen v Twente Over 1.5 93%
-• Sion v Young Boys Over 1.5 92%
-• Brann v Kristiansund Over 1.5 90%
+⚽ GOALS 2026-11-30
+Singles P&L: ₦-60,280 (272W-82L, 74 open, 222 wins odds unknown)
 • Lillestrom v HamKam Over 1.5 90%
-• Silkeborg v Aarhus Over 1.5 90%
-• Thun v St. Gallen Over 1.5 88%
-Report: betting-lab/reports/2026-11-29-goals.md
+• Goztep v Trabzonspor Over 1.5 85%
+• Catanzaro v Avellino Over 1.5 83%
+• Besiktas v Galatasaray Over 1.5 80%
+• Odense v Nordsjaelland Over 1.5 78%
+• Oviedo v Celta B Over 1.5 78%
+Report: betting-lab/reports/2026-11-30-goals.md
