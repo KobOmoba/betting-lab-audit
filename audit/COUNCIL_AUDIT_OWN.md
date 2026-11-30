@@ -1,21 +1,21 @@
 # Council audit (the list Bayo receives)
 
-_Updated 2026-11-30 12:22 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
+_Updated 2026-11-30 18:00 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
 
-- **🟢 chosen legs:** 11 settled of 18 · said 90% · market said 89% · won 91% (Wilson 95% 62%–98%) · return at SportyBet price +5.9% (95% range -16.4% to +18.5%)
-- **   🟢 with a market check:** 8 settled of 14 · said 89% · market said 89% · won 88% (Wilson 95% 53%–98%) · return at SportyBet price +2.4% (95% range -27.8% to +19.7%)
+- **🟢 chosen legs:** 13 settled of 18 · said 90% · market said 90% · won 92% (Wilson 95% 67%–99%) · return at SportyBet price +6.7% (95% range -12.5% to +17.3%)
+- **   🟢 with a market check:** 10 settled of 14 · said 90% · market said 90% · won 90% (Wilson 95% 60%–98%) · return at SportyBet price +4.1% (95% range -20.3% to +18.4%)
 - **   🟢 WITHOUT a market check (our number only):** 3 settled of 4 · said 91% · market said – · won 100% (Wilson 95% 44%–100%) · return at SportyBet price +15.3% (95% range +11.0% to +18.0%)
-- **💎 chosen value legs:** 7 settled of 13 · said 75% · market said 80% · won 43% (Wilson 95% 16%–75%) · return at SportyBet price -37.4% (95% range -80.0% to +24.3%)
-- **🏆 chosen WIN VALUE legs:** 1 frozen, none settled yet
-- **   chosen legs in LEAGUE games:** 13 settled of 20 · said 83% · market said 85% · won 77% (Wilson 95% 50%–92%) · return at SportyBet price -4.5% (95% range -35.2% to +21.7%)
-- **   chosen legs in CUP games (market only, no independent witness):** 5 settled of 12 · said 86% · market said 86% · won 60% (Wilson 95% 23%–88%) · return at SportyBet price -27.6% (95% range -76.8% to +22.0%)
-- **every other bid (shadow):** 1891 settled of 3505 · said 74% · market said 77% · won 80% (Wilson 95% 78%–82%) · return at SportyBet price -2.3% (95% range -4.8% to +0.3%)
+- **💎 chosen value legs:** 9 settled of 13 · said 75% · market said 79% · won 33% (Wilson 95% 12%–65%) · return at SportyBet price -51.3% (95% range -84.4% to -2.7%)
+- **🏆 chosen WIN VALUE legs:** 1 settled of 1 · said 56% · market said 56% · won 100% (Wilson 95% 21%–100%) · return at SportyBet price +78.0%
+- **   chosen legs in LEAGUE games:** 16 settled of 20 · said 81% · market said 82% · won 75% (Wilson 95% 51%–90%) · return at SportyBet price -4.1% (95% range -31.8% to +21.6%)
+- **   chosen legs in CUP games (market only, no independent witness):** 7 settled of 12 · said 86% · market said 86% · won 57% (Wilson 95% 25%–84%) · return at SportyBet price -33.1% (95% range -81.7% to +5.4%)
+- **every other bid (shadow):** 2542 settled of 3512 · said 74% · market said 77% · won 80% (Wilson 95% 79%–82%) · return at SportyBet price -1.9% (95% range -4.2% to +0.4%)
 
 - **CLV, chosen legs** (SportyBet price when frozen ÷ price ~20 min before kick-off − 1): none yet
 
 ## By council version
 
-- **version f87d0bb30b6c:** 11 settled of 23 · said 85% · market said 86% · won 73% (Wilson 95% 43%–90%) · return at SportyBet price -13.5% (95% range -46.8% to +15.9%)
+- **version f87d0bb30b6c:** 16 settled of 23 · said 83% · market said 83% · won 69% (Wilson 95% 44%–86%) · return at SportyBet price -15.6% (95% range -44.2% to +11.9%)
 - **version unknown:** 7 settled of 9 · said 82% · market said 84% · won 71% (Wilson 95% 36%–92%) · return at SportyBet price -6.9% (95% range -56.6% to +34.6%)
 
 ## Per council member (each market bot, every settled bid; rules: COUNCIL_MEMBERS_PREREG.md)
@@ -23,27 +23,27 @@ _Updated 2026-11-30 12:22 UTC · mirror of the original bot's live council, refr
 | Market bot | Settled bids | We said | Market said | Won | Brier ours − market (95%) | Return at SportyBet price (95%) |
 |---|---|---|---|---|---|---|
 | 1X & Over 1.5 | 5 | 76% | 78% | 80% | +0.0000 (+0.0000 to +0.0000) | +8.0% (95% range +7.0% to +9.0%) |
-| Away Over 0.5 | 26 | 79% | 78% | 69% | +0.0307 (-0.0066 to +0.0743) | -26.3% (95% range -53.8% to -2.9%) |
-| Away Under 1.5 | 47 | 76% | 83% | 81% | +0.0028 (-0.0216 to +0.0240) | +4.3% (95% range -12.0% to +18.6%) |
-| Away Under 2.5 | 208 | 83% | 89% | 90% | +0.0088 (+0.0014 to +0.0157) | +2.0% (95% range -3.5% to +6.9%) |
-| Away or GG | 117 | 76% | 75% | 77% | +0.0114 (-0.0056 to +0.0286) | -7.3% (95% range -17.7% to +2.0%) |
-| Away or Over 2.5 | 75 | 75% | 69% | 79% | -0.0135 (-0.0349 to +0.0080) | +1.5% (95% range -11.2% to +13.6%) |
-| Away or Under 2.5 | 98 | 76% | 80% | 79% | +0.0099 (-0.0040 to +0.0242) | -7.1% (95% range -20.2% to +5.0%) |
-| Away win | 8 | 62% | 67% | 88% | +0.0307 (+0.0015 to +0.0628) | +26.6% (95% range -19.4% to +57.9%) |
-| Draw or Away | 34 | 75% | 77% | 88% | +0.0052 (-0.0270 to +0.0365) | +12.6% (95% range -3.1% to +27.9%) |
-| GG | 80 | 57% | 53% | 56% | +0.0068 (-0.0126 to +0.0269) | -12.5% (95% range -31.5% to +4.5%) |
-| Home Over 0.5 | 30 | 87% | 82% | 90% | -0.0081 (-0.0249 to +0.0086) | +5.4% (95% range -11.2% to +18.1%) |
+| Away Over 0.5 | 36 | 79% | 78% | 75% | +0.0176 (-0.0102 to +0.0486) | -13.9% (95% range -35.4% to +4.7%) |
+| Away Under 1.5 | 63 | 76% | 84% | 83% | -0.0054 (-0.0342 to +0.0210) | +2.4% (95% range -12.3% to +15.4%) |
+| Away Under 2.5 | 286 | 83% | 89% | 90% | +0.0084 (+0.0028 to +0.0142) | +1.4% (95% range -3.3% to +5.8%) |
+| Away or GG | 144 | 76% | 75% | 79% | +0.0112 (-0.0031 to +0.0254) | -4.6% (95% range -13.4% to +3.6%) |
+| Away or Over 2.5 | 95 | 74% | 69% | 77% | -0.0123 (-0.0303 to +0.0059) | -0.5% (95% range -11.9% to +10.4%) |
+| Away or Under 2.5 | 123 | 76% | 80% | 77% | +0.0098 (-0.0031 to +0.0225) | -8.7% (95% range -20.2% to +2.6%) |
+| Away win | 12 | 61% | 67% | 75% | +0.0155 (-0.0162 to +0.0460) | +5.2% (95% range -36.1% to +42.7%) |
+| Draw or Away | 43 | 75% | 77% | 86% | -0.0009 (-0.0285 to +0.0262) | +8.8% (95% range -6.6% to +23.2%) |
+| GG | 102 | 57% | 53% | 56% | +0.0032 (-0.0142 to +0.0210) | -11.6% (95% range -27.8% to +5.2%) |
+| Home Over 0.5 | 39 | 87% | 83% | 90% | -0.0083 (-0.0220 to +0.0061) | +3.3% (95% range -13.3% to +15.7%) |
 | Home Over 1.5 | 2 | 81% | 81% | 100% | +0.0000 (+0.0000 to +0.0000) | – |
-| Home Under 1.5 | 22 | 75% | 78% | 77% | +0.0072 (-0.0102 to +0.0256) | -8.1% (95% range -38.8% to +19.9%) |
-| Home Under 2.5 | 196 | 82% | 85% | 82% | +0.0046 (-0.0057 to +0.0150) | -6.5% (95% range -14.0% to +0.6%) |
-| Home or Draw | 130 | 78% | 79% | 80% | +0.0175 (+0.0044 to +0.0313) | +0.4% (95% range -9.1% to +8.7%) |
-| Home or GG | 162 | 78% | 79% | 85% | +0.0078 (-0.0007 to +0.0162) | +1.0% (95% range -6.3% to +7.6%) |
-| Home or Over 2.5 | 83 | 76% | 75% | 81% | -0.0003 (-0.0149 to +0.0149) | -3.9% (95% range -15.5% to +6.7%) |
-| Home or Under 2.5 | 130 | 77% | 84% | 82% | +0.0023 (-0.0118 to +0.0153) | +1.3% (95% range -8.7% to +9.9%) |
-| Home win | 34 | 72% | 72% | 76% | +0.0060 (-0.0268 to +0.0358) | +1.9% (95% range -17.9% to +21.4%) |
-| Over 1.5 | 225 | 77% | 74% | 80% | -0.0048 (-0.0138 to +0.0045) | -3.3% (95% range -10.3% to +3.4%) |
-| Over 2.5 | 90 | 61% | 55% | 63% | -0.0043 (-0.0264 to +0.0186) | -8.3% (95% range -24.1% to +7.2%) |
-| Under 3.5 | 106 | 77% | 79% | 78% | +0.0046 (-0.0066 to +0.0151) | +1.4% (95% range -10.9% to +12.7%) |
+| Home Under 1.5 | 31 | 76% | 79% | 77% | +0.0146 (-0.0004 to +0.0299) | -10.0% (95% range -33.9% to +13.7%) |
+| Home Under 2.5 | 262 | 82% | 84% | 81% | +0.0063 (-0.0019 to +0.0138) | -6.7% (95% range -13.1% to -0.4%) |
+| Home or Draw | 186 | 78% | 79% | 82% | +0.0181 (+0.0085 to +0.0280) | +0.7% (95% range -6.1% to +7.6%) |
+| Home or GG | 227 | 78% | 80% | 87% | +0.0090 (+0.0023 to +0.0156) | +1.9% (95% range -4.1% to +7.4%) |
+| Home or Over 2.5 | 118 | 76% | 76% | 81% | +0.0037 (-0.0077 to +0.0145) | -1.1% (95% range -10.6% to +7.9%) |
+| Home or Under 2.5 | 181 | 77% | 84% | 83% | +0.0050 (-0.0058 to +0.0152) | +0.5% (95% range -7.2% to +8.4%) |
+| Home win | 45 | 72% | 72% | 78% | +0.0034 (-0.0206 to +0.0273) | +7.0% (95% range -10.2% to +23.2%) |
+| Over 1.5 | 298 | 77% | 74% | 81% | -0.0053 (-0.0136 to +0.0031) | -1.8% (95% range -7.8% to +4.0%) |
+| Over 2.5 | 119 | 61% | 56% | 64% | -0.0038 (-0.0230 to +0.0146) | -5.4% (95% range -18.6% to +8.2%) |
+| Under 3.5 | 147 | 77% | 79% | 76% | +0.0074 (-0.0024 to +0.0164) | -3.6% (95% range -14.3% to +6.8%) |
 | X2 & Over 1.5 | 1 | 75% | 75% | 100% | +0.0000 | +22.0% |
 
 _Brier ours − market below 0 = our number beat the market's for that bot. Small samples mean nothing._
