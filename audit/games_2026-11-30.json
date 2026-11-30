@@ -369,5 +369,12 @@
 "ko": "2026-11-30T16:00:00+00:00",
 "league": "ukraine/premier-league",
 "src": "world"
+},
+"Danubio|Juventud": {
+"mid": "nelSKOFG",
+"hfav": false,
+"ko": "2026-11-30T23:30:00+00:00",
+"league": "uruguay/copa-uruguay",
+"src": "cup"
 }
 }
