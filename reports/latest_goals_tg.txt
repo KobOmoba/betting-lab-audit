@@ -1,9 +1,9 @@
-⚽ GOALS 2026-11-30
-Singles P&L: ₦-60,280 (272W-82L, 74 open, 222 wins odds unknown)
-• Lillestrom v HamKam Over 1.5 90%
-• Goztep v Trabzonspor Over 1.5 85%
-• Catanzaro v Avellino Over 1.5 83%
-• Besiktas v Galatasaray Over 1.5 80%
-• Odense v Nordsjaelland Over 1.5 78%
-• Oviedo v Celta B Over 1.5 78%
-Report: betting-lab/reports/2026-11-30-goals.md
+⚽ GOALS 2026-12-01
+Singles P&L: ₦-80,490 (324W-104L, 30 open, 269 wins odds unknown)
+• Rangers v Dundee United Over 1.5 85%
+• Chelsea v Crystal Palace Over 1.5 85%
+• Barnsley v Wycombe Over 1.5 85%
+• Sociedad v Real Madrid Over 1.5 83%
+• Cheltenham v Rochdale Over 1.5 83%
+• Dundee v Celtic Over 1.5 83%
+Report: betting-lab/reports/2026-12-01-goals.md
