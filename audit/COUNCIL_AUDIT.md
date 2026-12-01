@@ -1,22 +1,22 @@
 # Council audit (the list Bayo receives)
 
-_Updated 2026-11-30 17:59 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
+_Updated 2026-12-01 12:45 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
 
-- **🟢 chosen legs:** 19 settled of 25 · said 88% · market said 88% · won 95% (Wilson 95% 75%–99%) · return at SportyBet price +11.6% (95% range -2.9% to +19.8%)
-- **   🟢 with a market check:** 15 settled of 19 · said 88% · market said 88% · won 93% (Wilson 95% 70%–99%) · return at SportyBet price +10.7% (95% range -6.3% to +20.7%)
+- **🟢 chosen legs:** 19 settled of 32 · said 88% · market said 88% · won 95% (Wilson 95% 75%–99%) · return at SportyBet price +11.6% (95% range -2.9% to +19.8%)
+- **   🟢 with a market check:** 15 settled of 26 · said 88% · market said 88% · won 93% (Wilson 95% 70%–99%) · return at SportyBet price +10.7% (95% range -6.3% to +20.7%)
 - **   🟢 WITHOUT a market check (our number only):** 4 settled of 6 · said 89% · market said – · won 100% (Wilson 95% 51%–100%) · return at SportyBet price +15.0% (95% range +8.5% to +19.0%)
-- **💎 chosen value legs:** 12 settled of 18 · said 74% · market said 78% · won 50% (Wilson 95% 25%–75%) · return at SportyBet price -27.8% (95% range -65.8% to +10.2%)
-- **🏆 chosen WIN VALUE legs:** 1 settled of 2 · said 56% · market said 56% · won 100% (Wilson 95% 21%–100%) · return at SportyBet price +81.0%
+- **💎 chosen value legs:** 12 settled of 25 · said 74% · market said 78% · won 50% (Wilson 95% 25%–75%) · return at SportyBet price -27.8% (95% range -65.8% to +10.2%)
+- **🏆 chosen WIN VALUE legs:** 1 settled of 5 · said 56% · market said 56% · won 100% (Wilson 95% 21%–100%) · return at SportyBet price +81.0%
 - **   chosen legs in LEAGUE games:** 19 settled of 26 · said 78% · market said 79% · won 74% (Wilson 95% 51%–88%) · return at SportyBet price -1.7% (95% range -29.3% to +23.4%)
-- **   chosen legs in CUP games (market only, no independent witness):** 11 settled of 16 · said 88% · market said 88% · won 82% (Wilson 95% 52%–95%) · return at SportyBet price -2.1% (95% range -34.4% to +21.0%)
-- **every other bid (shadow):** 2721 settled of 3716 · said 74% · market said 77% · won 81% (Wilson 95% 79%–82%) · return at SportyBet price -2.2% (95% range -4.4% to -0.1%)
+- **   chosen legs in CUP games (market only, no independent witness):** 11 settled of 33 · said 88% · market said 88% · won 82% (Wilson 95% 52%–95%) · return at SportyBet price -2.1% (95% range -34.4% to +21.0%)
+- **every other bid (shadow):** 2721 settled of 4442 · said 74% · market said 77% · won 81% (Wilson 95% 79%–82%) · return at SportyBet price -2.2% (95% range -4.4% to -0.1%)
 
-- **CLV, chosen legs** (SportyBet price when frozen ÷ price ~20 min before kick-off − 1): 18 legs, average +0.91% (95% range -0.3% to +2.0%)
+- **CLV, chosen legs** (SportyBet price when frozen ÷ price ~20 min before kick-off − 1): 19 legs, average +0.99% (95% range -0.2% to +2.1%)
 
 ## By council version
 
 - **version 21ee0a141c13:** 13 settled of 17 · said 86% · market said 87% · won 92% (Wilson 95% 67%–99%) · return at SportyBet price +12.4% (95% range -9.2% to +26.2%)
-- **version 2c85ab28170d:** 3 settled of 6 · said 70% · market said 70% · won 100% (Wilson 95% 44%–100%) · return at SportyBet price +54.0% (95% range +31.0% to +81.0%)
+- **version 2c85ab28170d:** 3 settled of 23 · said 70% · market said 70% · won 100% (Wilson 95% 44%–100%) · return at SportyBet price +54.0% (95% range +31.0% to +81.0%)
 - **version 31a1a1d7bc5b:** 1 settled of 3 · said 91% · market said 91% · won 100% (Wilson 95% 21%–100%) · return at SportyBet price +12.0%
 - **version 4a2f64c6b5b2:** 5 settled of 6 · said 82% · market said 75% · won 80% (Wilson 95% 38%–96%) · return at SportyBet price -3.8% (95% range -52.8% to +28.8%)
 - **version 875dc14820f0:** 3 settled of 3 · said 74% · market said 80% · won 0% (Wilson 95% 0%–56%) · return at SportyBet price -100.0% (95% range -100.0% to -100.0%)
@@ -24,9 +24,9 @@ _Updated 2026-11-30 17:59 UTC · mirror of the original bot's live council, refr
 
 ## Every Nigerian bookmaker (Sporelo backup; LINESHOP_PREREG.md)
 
-- **Sporelo backup:** 3 chosen legs priced before kick-off, 1 re-read ~20 min before kick-off
+- **Sporelo backup:** 3 chosen legs priced before kick-off, 2 re-read ~20 min before kick-off
 - best Nigerian price v market fair: 3 of 3 legs at fair + 2% or better
-- best price still on offer at the same bookmaker ~20 min before kick-off: 0 of 1
+- best price still on offer at the same bookmaker ~20 min before kick-off: 0 of 2
 
 ## Per council member (each market bot, every settled bid; rules: COUNCIL_MEMBERS_PREREG.md)
 

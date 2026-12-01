@@ -1,0 +1,180 @@
+league,match,status
+england/premier-league,Coventry v Ipswich,bid
+spain/copa-del-rey,Antequera v Levante,bid
+spain/copa-del-rey,Reus FCR v Racing Santander,bid
+spain/copa-del-rey,Huesca v Girona,bid
+spain/copa-del-rey,Albacete v Las Palmas,bid
+spain/copa-del-rey,Ponferradina v Andorra,bid
+spain/copa-del-rey,CD Extremadura v Betis,bid
+spain/copa-del-rey,CE Europa v Rayo Vallecano,bid
+spain/copa-del-rey,FC Cartagena SAD v Elche,bid
+spain/copa-del-rey,Numancia v Ath Bilbao,bid
+spain/copa-del-rey,Torrelavega v Alaves,bid
+germany/dfb-pokal,Holstein Kiel v FC Koln,bid
+germany/dfb-pokal,Stuttgart v SG Dynamo Dresden,bid
+germany/dfb-pokal,Bayern Munich v Hertha Berlin,bid
+germany/dfb-pokal,B. Monchengladbach v Darmstadt,bid
+italy/coppa-italia,Inter v Genoa,bid
+africa/caf-confederation-cup,CR Belouizdad v Douane,bid
+algeria/ligue-1,Olympique Akbou v Temouchent,bid
+algeria/ligue-1,Ben Aknoun v Oran,bid
+algeria/ligue-1,Saoura v Kabylie,bid
+azerbaijan/azerbaijan-cup,Turan Tovuz v Kapaz,bid
+bolivia/division-profesional,Real Oruro v Academia del Balompie,bid
+bolivia/division-profesional,Tomayapo v Guabira,bid
+bosnia-and-herzegovina/wwin-liga-bih,Radnik Bijeljina v Celik Zenica,bid
+bosnia-and-herzegovina/wwin-liga-bih,Zeljeznicar v Sloga Meridian,bid
+cyprus/cyprus-league,AEK Larnaca v AEL Limassol,bid
+denmark/betano-pokalen,Nykobing v Brondby,bid
+egypt/league-cup,National Bank Egypt v Smouha,SKIPPED: no score grid
+england/league-one,Leyton Orient v Peterborough,SKIPPED: under 10 past games for a team
+england/league-one,Barnsley v Wycombe,SKIPPED: under 10 past games for a team
+england/league-one,Blackpool v Luton,SKIPPED: under 10 past games for a team
+england/league-one,Bradford City v MK Dons,SKIPPED: under 10 past games for a team
+england/league-one,Burton v Wigan,SKIPPED: under 10 past games for a team
+england/league-one,Cambridge Utd v Leicester,SKIPPED: under 10 past games for a team
+england/league-one,Huddersfield v Stevenage,SKIPPED: under 10 past games for a team
+england/league-one,Mansfield v Stockport County,SKIPPED: under 10 past games for a team
+england/league-one,Notts County v AFC Wimbledon,SKIPPED: under 10 past games for a team
+england/league-one,Oxford Utd v Sheffield Wed,bid
+england/league-one,Plymouth v Bromley,SKIPPED: under 10 past games for a team
+england/league-one,Reading v Doncaster,SKIPPED: under 10 past games for a team
+england/league-two,Accrington v Crewe,SKIPPED: under 10 past games for a team
+england/league-two,Barnet v Rotherham,SKIPPED: under 10 past games for a team
+england/league-two,Cheltenham v Rochdale,SKIPPED: under 10 past games for a team
+england/league-two,Chesterfield v Exeter,SKIPPED: under 10 past games for a team
+england/league-two,Crawley v Port Vale,SKIPPED: under 10 past games for a team
+england/league-two,Gillingham v Swindon,SKIPPED: under 10 past games for a team
+england/league-two,Grimsby v Colchester,SKIPPED: under 10 past games for a team
+england/league-two,Newport v Walsall,SKIPPED: under 10 past games for a team
+england/league-two,Northampton v Fleetwood,SKIPPED: under 10 past games for a team
+england/league-two,Oldham v Bristol Rovers,SKIPPED: under 10 past games for a team
+england/league-two,York City v Shrewsbury,SKIPPED: under 10 past games for a team
+england/premier-league-cup,Wycombe U21 v Derby U21,SKIPPED: no score grid
+europe/euro-u19-women,Netherlands U19 W v Slovenia U19 W,SKIPPED: no score grid
+europe/euro-u19-women,Scotland U19 W v Belarus U19 W,SKIPPED: no score grid
+europe/euro-u19-women,Germany U19 W v Norway U19 W,SKIPPED: no score grid
+georgia/crystalbet-erovnuli-liga,Dila Gori v Samgurali,bid
+georgia/crystalbet-erovnuli-liga,Iberia 1999 v Dinamo Batumi,bid
+india/ifl,Chanmari v Mohammedan,SKIPPED: no score grid
+iran/azadegan-league,Naft Gachsaran v Naft M.I.S,bid
+iran/azadegan-league,Pars Janoobi Jam v Kara Gostar,bid
+israel/ligat-ha-al,Ironi Tiberias v Hap. Ramat Gan,bid
+israel/ligat-ha-al,Hapoel Jerusalem v Hapoel Haifa,already sent
+israel/ligat-ha-al,Maccabi Petah Tikva v Hapoel Petah Tikva,bid
+israel/ligat-ha-al,Kiryat Shmona v Maccabi Tel Aviv,bid
+italy/coppa-italia-primavera,Monza U20 v Entella U19,bid
+kuwait/premier-league,Al Tadamon v Al Arabi,bid
+kuwait/premier-league,Al Kuwait v Al Salmiya,bid
+netherlands/knvb-beker,Waalwijk v Cambuur,bid
+netherlands/knvb-beker,AFC v Purmersteijn,SKIPPED: under 10 past games for a team
+netherlands/knvb-beker,Almere City v VVSB,SKIPPED: under 10 past games for a team
+netherlands/knvb-beker,NAC Breda v Genemuiden,SKIPPED: under 10 past games for a team
+netherlands/knvb-beker,Willem II v Excelsior,bid
+netherlands/knvb-beker,G.A. Eagles v Oss,bid
+north-central-america/concacaf-championship-women,Canada W v Mexico W,bid
+northern-ireland/nifl-premiership,Ballymena v Larne,bid
+portugal/liga-next-gen-u23,Leixoes U23 v Moreirense U23,SKIPPED: under 10 past games for a team
+portugal/liga-next-gen-u23,Vizela U23 v Braga U23,SKIPPED: under 10 past games for a team
+portugal/liga-next-gen-u23,Penafiel U23 v Estoril U23,SKIPPED: no score grid
+qatar/qsl-2,Shamal 2 v Umm-Salal,SKIPPED: no score grid
+qatar/qsl-2,Al Khor v Muaither SC,SKIPPED: no score grid
+san-marino/campionato-sammarinese,Faetano v Folgore,bid
+san-marino/campionato-sammarinese,Murata v Fiorentino,bid
+san-marino/campionato-sammarinese,San Giovanni v Juvenes/Dogana,bid
+saudi-arabia/division-1,Al Adalah v Al Raed,bid
+algeria/ligue-2,Arba v Saida,SKIPPED: no prices posted yet
+austria/wien,Schwechat v A XIII-Auhof Center,SKIPPED: no prices posted yet
+brazil/copinha-women,Atletico-MG U20 W v Acao U20 W,SKIPPED: no prices posted yet
+brazil/copinha-women,Corinthians U20 W v RB Bragantino U20 W,SKIPPED: no prices posted yet
+brazil/copinha-women,Internacional U20 W v Sport Recife U20 W,SKIPPED: no prices posted yet
+brazil/acreano-women,Assermurb W v A. Acreano W,SKIPPED: no prices posted yet
+dr-congo/ligue-1,Etoile du Congo v AC Rangers,SKIPPED: no prices posted yet
+dr-congo/ligue-1,Manika v Simba,SKIPPED: no prices posted yet
+egypt/league-cup,Pyramids v Modern Sport,SKIPPED: no score grid
+england/national-league-north,Harborough v Radcliffe,SKIPPED: no prices posted yet
+england/national-league-north,Marine v Bedford,SKIPPED: no prices posted yet
+england/national-league-north,Southport v Macclesfield,SKIPPED: no prices posted yet
+england/npl-premier-division,Warrington v Bury,SKIPPED: no prices posted yet
+england/southern-league-premier-central,Alvechurch v Hitchin,SKIPPED: under 10 past games for a team
+england/southern-league-premier-central,Bishop's Stortford v Stourbridge,SKIPPED: no prices posted yet
+england/southern-league-premier-south,Berkhamsted v Basingstoke,SKIPPED: no prices posted yet
+england/isthmian-league-premier-division,Chatham v St. Albans,SKIPPED: no prices posted yet
+england/isthmian-league-premier-division,Cheshunt v Dartford,SKIPPED: no prices posted yet
+england/isthmian-league-premier-division,Leatherhead v Eastbourne Boro,SKIPPED: no prices posted yet
+england/professional-development-league,Charlton U21 v QPR U21,SKIPPED: no prices posted yet
+england/professional-development-league,Coventry U21 v Bristol City U21,SKIPPED: no prices posted yet
+england/professional-development-league,Huddersfield U21 v Fleetwood U21,SKIPPED: no prices posted yet
+england/professional-development-league,Hull U21 v Sheffield Utd U21,SKIPPED: no prices posted yet
+england/professional-development-league,Cardiff U21 v Colchester U21,SKIPPED: no prices posted yet
+europe/premier-league-international-cup,Manchester City U21 v NK Dinamo Zagreb 2,SKIPPED: no prices posted yet
+europe/euro-u19-women,Iceland U19 W v Belgium U19 W,SKIPPED: no prices posted yet
+germany/oberliga-hamburg,Dassendorf v Pinneberg,SKIPPED: no prices posted yet
+germany/dfb-youth-league,Viktoria Koln U19 v Alemannia Aachen U19,SKIPPED: no prices posted yet
+germany/dfb-youth-league,Erfurt U19 v Dresden U19,SKIPPED: no prices posted yet
+india/iwl-women,HOPS W v Nita FA W,SKIPPED: no prices posted yet
+israel/liga-alef-south,Hapoel Azor v SC Dimona,SKIPPED: no prices posted yet
+italy/coppa-italia-primavera,Genoa U20 v Empoli U20,SKIPPED: no score grid
+liberia/lfa-first-division,LPRC Oiler v Heaven Eleven,SKIPPED: no prices posted yet
+liberia/lfa-first-division,Fassell v Borough,SKIPPED: no prices posted yet
+libya/premier-league,Al Taawun v Al Tahaddi,SKIPPED: no prices posted yet
+malta/fa-trophy,Victoria Wanderers v Zurrieq,SKIPPED: no prices posted yet
+malta/fa-trophy,Lija v Sannat Lions,SKIPPED: no prices posted yet
+malta/fa-trophy,Fgura v Senglea,SKIPPED: no prices posted yet
+netherlands/divisie-1-u21,Graafschap U21 v Feyenoord U21,SKIPPED: no prices posted yet
+netherlands/divisie-1-u19,Ajax U19 v Feyenoord U19,SKIPPED: no prices posted yet
+netherlands/divisie-1-u19,Zwolle U19 v PSV U19,SKIPPED: no prices posted yet
+north-central-america/concacaf-caribbean-cup,Sando v Violette,SKIPPED: no prices posted yet
+republic-of-the-congo/ligue-1,Kondzo v Etoile du Congo,SKIPPED: no prices posted yet
+republic-of-the-congo/ligue-1,JS Talangai v Diables Noirs,SKIPPED: no prices posted yet
+romania/romanian-cup,Concordia v CFR Cluj,SKIPPED: no prices posted yet
+romania/romanian-cup,Petrolul v Sepsi Sf. Gheorghe,SKIPPED: no prices posted yet
+romania/romanian-cup,Progresul Spartac v U. Cluj,SKIPPED: no prices posted yet
+romania/romanian-cup,Corona Brasov v Gloria Bistrita,SKIPPED: no prices posted yet
+romania/romanian-cup,FC Bihor v FC Arges,SKIPPED: no prices posted yet
+romania/romanian-cup,FCSB v Csikszereda M. Ciuc,SKIPPED: no prices posted yet
+scotland/championship,Dunfermline v Arbroath,bid
+scotland/championship,Morton v Ayr,bid
+slovakia/slovak-cup,Pohronie v Slovan Bratislava,bid
+south-africa/nedbank-cup,Gomora v NWU Mafikeng,bid
+south-africa/nedbank-cup,Hungry Lions v Real Native,SKIPPED: no prices posted yet
+south-africa/nedbank-cup,Midlands Wanderers v Lerumo Lions,bid
+south-africa/nedbank-cup,Orbit College v Cape Town City,bid
+south-africa/nedbank-cup,Venda v Highbury,SKIPPED: no prices posted yet
+sudan/premier-league,Al Mergheni v Hilal Alsahil,SKIPPED: no prices posted yet
+sudan/premier-league,Al Hilal Karima v Al Hilal Omdurman II,SKIPPED: no prices posted yet
+sudan/premier-league,Dabrosa Halfa v Al Taqadom,SKIPPED: no prices posted yet
+sudan/premier-league,Alfalah Atbra v Al Rabita Alsaleem,SKIPPED: no prices posted yet
+switzerland/swiss-cup,Bruhl v Aarau,bid
+switzerland/swiss-cup,Lausanne v Grasshoppers,bid
+turkey/turkish-cup,Isparta 32 Spor v Alanyaspor,bid
+turkey/turkish-cup,Karabuk Idmanyurdu v Konyaspor,bid
+uganda/premier-league,BUL v Kigezi HomeBoyz,SKIPPED: no prices posted yet
+uganda/premier-league,Kitara v Maroons,SKIPPED: no prices posted yet
+uganda/premier-league,Lugazi v URA SC,SKIPPED: no prices posted yet
+uganda/premier-league,UPDF v Vipers,SKIPPED: no prices posted yet
+wales/cymru-north,Bangor 1876 v Ruthin,SKIPPED: no score grid
+world/world-cup-u17,South Korea U17 v Japan U17,SKIPPED: no prices posted yet
+world/world-cup-u17,Serbia U17 v China U17,SKIPPED: no prices posted yet
+world/world-cup-u17,Greece U17 v Ecuador U17,SKIPPED: no prices posted yet
+world/world-cup-u17,Egypt U17 v Colombia U17,SKIPPED: no prices posted yet
+world/world-cup-u17,France U17 v Uganda U17,SKIPPED: no prices posted yet
+world/world-cup-u17,Venezuela U17 v Algeria U17,SKIPPED: no prices posted yet
+world/world-cup-women,Papua New Guinea W v Chinese Taipei W,bid
+world/world-cup-women,Slovenia W v Netherlands W,bid
+world/world-cup-women,Finland W v Italy W,bid
+world/world-cup-women,Uzbekistan W v Ghana W,bid
+world/world-cup-women,Poland W v Ireland W,bid
+world/world-cup-women,Portugal W v Iceland W,bid
+world/world-cup-women,Ukraine W v England W,bid
+world/world-cup-women,Switzerland W v Austria W,bid
+world/world-cup-women,South Africa W v Ecuador W,bid
+world/world-cup-women,Wales W v Norway W,bid
+world/world-cup-women,Scotland W v Sweden W,bid
+world/friendly-international-women,Turkey W v Cameroon W,SKIPPED: no prices posted yet
+world/friendly-international-women,South Korea W v Belgium W,SKIPPED: no score grid
+world/friendly-international-women,Ivory Coast W v Senegal W,SKIPPED: no score grid
+world/friendly-international-women,Estonia W v Lithuania W,SKIPPED: no score grid
+world/friendly-international-women,Northern Ireland W v Greece W,SKIPPED: under 10 past games for a team
+world/friendly-international-women,Morocco W v Venezuela W,SKIPPED: under 10 past games for a team
+world/friendly-international-women,Suriname W v Utrecht II W,SKIPPED: no prices posted yet

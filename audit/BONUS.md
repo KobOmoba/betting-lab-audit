@@ -1,6 +1,6 @@
 # SportyBet multiple-bet bonus: break-even model
 
-_Updated 2026-11-30 17:59 UTC. Rules: BONUS_PREREG.md._
+_Updated 2026-12-01 12:44 UTC. Rules: BONUS_PREREG.md._
 
 ## Break-even per leg
 
