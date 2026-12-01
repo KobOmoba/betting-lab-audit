@@ -1,0 +1,86 @@
+league,match,status
+england/premier-league,Coventry v Ipswich,bid
+spain/copa-del-rey,Huesca v Girona,already sent
+spain/copa-del-rey,Albacete v Las Palmas,already sent
+spain/copa-del-rey,Ponferradina v Andorra,bid
+spain/copa-del-rey,CD Extremadura v Betis,bid
+spain/copa-del-rey,CE Europa v Rayo Vallecano,bid
+spain/copa-del-rey,FC Cartagena SAD v Elche,bid
+spain/copa-del-rey,Numancia v Ath Bilbao,already sent
+spain/copa-del-rey,Torrelavega v Alaves,already sent
+germany/dfb-pokal,Bayern Munich v Hertha Berlin,already sent
+germany/dfb-pokal,B. Monchengladbach v Darmstadt,already sent
+italy/coppa-italia,Inter v Genoa,already sent
+africa/caf-confederation-cup,CR Belouizdad v Douane,bid
+bolivia/division-profesional,Real Oruro v Academia del Balompie,bid
+bolivia/division-profesional,Tomayapo v Guabira,bid
+bosnia-and-herzegovina/wwin-liga-bih,Zeljeznicar v Sloga Meridian,already sent
+denmark/betano-pokalen,Nykobing v Brondby,bid
+england/league-one,Leyton Orient v Peterborough,SKIPPED: under 10 past games for a team
+england/league-one,Barnsley v Wycombe,SKIPPED: under 10 past games for a team
+england/league-one,Blackpool v Luton,SKIPPED: under 10 past games for a team
+england/league-one,Bradford City v MK Dons,SKIPPED: under 10 past games for a team
+england/league-one,Burton v Wigan,SKIPPED: under 10 past games for a team
+england/league-one,Cambridge Utd v Leicester,SKIPPED: under 10 past games for a team
+england/league-one,Huddersfield v Stevenage,SKIPPED: under 10 past games for a team
+england/league-one,Mansfield v Stockport County,SKIPPED: under 10 past games for a team
+england/league-one,Notts County v AFC Wimbledon,SKIPPED: under 10 past games for a team
+england/league-one,Oxford Utd v Sheffield Wed,bid
+england/league-one,Plymouth v Bromley,SKIPPED: under 10 past games for a team
+england/league-one,Reading v Doncaster,SKIPPED: under 10 past games for a team
+england/league-two,Accrington v Crewe,SKIPPED: under 10 past games for a team
+england/league-two,Barnet v Rotherham,SKIPPED: under 10 past games for a team
+england/league-two,Cheltenham v Rochdale,SKIPPED: under 10 past games for a team
+england/league-two,Chesterfield v Exeter,SKIPPED: under 10 past games for a team
+england/league-two,Crawley v Port Vale,SKIPPED: under 10 past games for a team
+england/league-two,Gillingham v Swindon,SKIPPED: under 10 past games for a team
+england/league-two,Grimsby v Colchester,SKIPPED: under 10 past games for a team
+england/league-two,Newport v Walsall,SKIPPED: under 10 past games for a team
+england/league-two,Northampton v Fleetwood,SKIPPED: under 10 past games for a team
+england/league-two,Oldham v Bristol Rovers,SKIPPED: under 10 past games for a team
+england/league-two,York City v Shrewsbury,SKIPPED: under 10 past games for a team
+england/national-league-north,Harborough v Radcliffe,SKIPPED: under 10 past games for a team
+england/national-league-north,Marine v Bedford,SKIPPED: under 10 past games for a team
+england/npl-premier-division,Warrington v Bury,SKIPPED: no score grid
+england/southern-league-premier-central,Alvechurch v Hitchin,SKIPPED: under 10 past games for a team
+england/southern-league-premier-central,Bishop's Stortford v Stourbridge,SKIPPED: under 10 past games for a team
+england/southern-league-premier-south,Berkhamsted v Basingstoke,SKIPPED: no score grid
+england/isthmian-league-premier-division,Chatham v St. Albans,SKIPPED: no score grid
+england/isthmian-league-premier-division,Cheshunt v Dartford,SKIPPED: no score grid
+england/isthmian-league-premier-division,Leatherhead v Eastbourne Boro,SKIPPED: no score grid
+england/premier-league-cup,Wycombe U21 v Derby U21,SKIPPED: no score grid
+netherlands/knvb-beker,AFC v Purmersteijn,SKIPPED: under 10 past games for a team
+netherlands/knvb-beker,Almere City v VVSB,SKIPPED: under 10 past games for a team
+netherlands/knvb-beker,NAC Breda v Genemuiden,SKIPPED: under 10 past games for a team
+netherlands/knvb-beker,Willem II v Excelsior,bid
+netherlands/knvb-beker,G.A. Eagles v Oss,bid
+north-central-america/concacaf-championship-women,Canada W v Mexico W,already sent
+northern-ireland/nifl-premiership,Ballymena v Larne,bid
+austria/wien,Schwechat v A XIII-Auhof Center,SKIPPED: no prices posted yet
+brazil/copinha-women,Internacional U20 W v Sport Recife U20 W,SKIPPED: no prices posted yet
+brazil/acreano-women,Assermurb W v A. Acreano W,SKIPPED: no prices posted yet
+europe/premier-league-international-cup,Manchester City U21 v NK Dinamo Zagreb 2,SKIPPED: no prices posted yet
+germany/oberliga-hamburg,Dassendorf v Pinneberg,SKIPPED: no prices posted yet
+malta/fa-trophy,Victoria Wanderers v Zurrieq,SKIPPED: no prices posted yet
+malta/fa-trophy,Lija v Sannat Lions,SKIPPED: no prices posted yet
+malta/fa-trophy,Fgura v Senglea,SKIPPED: no prices posted yet
+north-central-america/concacaf-caribbean-cup,Sando v Violette,SKIPPED: no prices posted yet
+san-marino/campionato-sammarinese,Faetano v Folgore,bid
+san-marino/campionato-sammarinese,Murata v Fiorentino,bid
+san-marino/campionato-sammarinese,San Giovanni v Juvenes/Dogana,bid
+scotland/championship,Dunfermline v Arbroath,bid
+switzerland/swiss-cup,Lausanne v Grasshoppers,already sent
+wales/cymru-north,Bangor 1876 v Ruthin,SKIPPED: no score grid
+world/world-cup-women,South Africa W v Ecuador W,already sent
+world/world-cup-women,Wales W v Norway W,bid
+world/world-cup-women,Scotland W v Sweden W,bid
+world/friendly-international-women,Morocco W v Venezuela W,SKIPPED: under 10 past games for a team
+world/friendly-international-women,Suriname W v Utrecht II W,SKIPPED: no prices posted yet
+bolivia/division-profesional,Real Potosi v Universitario de Vinto,bid
+colombia/primera-a,Bucaramanga v Dep. Cali,bid
+colombia/primera-a,America De Cali v Millonarios,bid
+north-central-america/concacaf-championship-women,USA W v Jamaica W,bid
+venezuela/copa-venezuela,Dep. Tachira v Anzoategui FC,bid
+brazil/copinha-women,Santos U20 W v Botafogo U20 W,SKIPPED: no prices posted yet
+brazil/acreano-women,Galvez W v Nauas EC W,SKIPPED: no prices posted yet
+north-central-america/concacaf-caribbean-cup,Portmore v Mount Pleasant,SKIPPED: no prices posted yet
