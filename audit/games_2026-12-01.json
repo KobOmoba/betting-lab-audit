@@ -467,5 +467,26 @@
 "ko": "2026-12-01T19:45:00+00:00",
 "league": "Scotland Champ",
 "src": "main"
+},
+"Real Potosi|Universitario de Vinto": {
+"mid": "hCobG4Q0",
+"hfav": true,
+"ko": "2026-12-01T23:30:00+00:00",
+"league": "bolivia/division-profesional",
+"src": "world"
+},
+"Bucaramanga|Dep. Cali": {
+"mid": "IZK8R25K",
+"hfav": true,
+"ko": "2026-12-01T23:20:00+00:00",
+"league": "colombia/primera-a",
+"src": "world"
+},
+"America De Cali|Millonarios": {
+"mid": "E56vMtTs",
+"hfav": true,
+"ko": "2026-12-02T01:30:00+00:00",
+"league": "colombia/primera-a",
+"src": "world"
 }
 }
