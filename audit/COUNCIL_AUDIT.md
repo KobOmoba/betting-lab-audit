@@ -1,22 +1,22 @@
 # Council audit (the list Bayo receives)
 
-_Updated 2026-12-02 13:09 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
+_Updated 2026-12-02 18:11 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
 
-- **🟢 chosen legs:** 28 settled of 42 · said 89% · market said 89% · won 96% (Wilson 95% 82%–99%) · return at SportyBet price +15.4% (95% range +5.7% to +21.6%)
-- **   🟢 with a market check:** 24 settled of 36 · said 88% · market said 89% · won 96% (Wilson 95% 80%–99%) · return at SportyBet price +15.5% (95% range +4.5% to +22.6%)
+- **🟢 chosen legs:** 28 settled of 43 · said 89% · market said 89% · won 96% (Wilson 95% 82%–99%) · return at SportyBet price +15.4% (95% range +5.7% to +21.6%)
+- **   🟢 with a market check:** 24 settled of 37 · said 88% · market said 89% · won 96% (Wilson 95% 80%–99%) · return at SportyBet price +15.5% (95% range +4.5% to +22.6%)
 - **   🟢 WITHOUT a market check (our number only):** 4 settled of 6 · said 89% · market said – · won 100% (Wilson 95% 51%–100%) · return at SportyBet price +15.0% (95% range +8.5% to +19.0%)
 - **💎 chosen value legs:** 17 settled of 35 · said 73% · market said 76% · won 53% (Wilson 95% 31%–74%) · return at SportyBet price -18.3% (95% range -57.2% to +21.1%)
-- **🏆 chosen WIN VALUE legs:** 4 settled of 6 · said 70% · market said 70% · won 75% (Wilson 95% 30%–95%) · return at SportyBet price +10.0% (95% range -66.2% to +69.5%)
-- **   chosen legs in LEAGUE games:** 21 settled of 29 · said 77% · market said 78% · won 76% (Wilson 95% 55%–89%) · return at SportyBet price +6.8% (95% range -22.9% to +35.3%)
-- **   chosen legs in CUP games (market only, no independent witness):** 26 settled of 51 · said 85% · market said 85% · won 81% (Wilson 95% 62%–91%) · return at SportyBet price -0.2% (95% range -19.7% to +17.3%)
-- **every other bid (shadow):** 3374 settled of 5328 · said 75% · market said 78% · won 81% (Wilson 95% 79%–82%) · return at SportyBet price -2.0% (95% range -3.8% to -0.1%)
+- **🏆 chosen WIN VALUE legs:** 4 settled of 7 · said 70% · market said 70% · won 75% (Wilson 95% 30%–95%) · return at SportyBet price +10.0% (95% range -66.2% to +69.5%)
+- **   chosen legs in LEAGUE games:** 21 settled of 30 · said 77% · market said 78% · won 76% (Wilson 95% 55%–89%) · return at SportyBet price +6.8% (95% range -22.9% to +35.3%)
+- **   chosen legs in CUP games (market only, no independent witness):** 26 settled of 52 · said 85% · market said 85% · won 81% (Wilson 95% 62%–91%) · return at SportyBet price -0.2% (95% range -19.7% to +17.3%)
+- **every other bid (shadow):** 3374 settled of 5534 · said 75% · market said 78% · won 81% (Wilson 95% 79%–82%) · return at SportyBet price -2.0% (95% range -3.8% to -0.1%)
 
-- **CLV, chosen legs** (SportyBet price when frozen ÷ price ~20 min before kick-off − 1): 34 legs, average +0.10% (95% range -1.8% to +1.6%)
+- **CLV, chosen legs** (SportyBet price when frozen ÷ price ~20 min before kick-off − 1): 45 legs, average -0.04% (95% range -1.8% to +1.5%)
 
 ## By council version
 
 - **version 21ee0a141c13:** 15 settled of 17 · said 86% · market said 87% · won 93% (Wilson 95% 70%–99%) · return at SportyBet price +12.5% (95% range -6.3% to +24.5%)
-- **version 2c85ab28170d:** 17 settled of 44 · said 78% · market said 78% · won 82% (Wilson 95% 59%–94%) · return at SportyBet price +18.6% (95% range -12.9% to +48.1%)
+- **version 2c85ab28170d:** 17 settled of 46 · said 78% · market said 78% · won 82% (Wilson 95% 59%–94%) · return at SportyBet price +18.6% (95% range -12.9% to +48.1%)
 - **version 31a1a1d7bc5b:** 1 settled of 3 · said 91% · market said 91% · won 100% (Wilson 95% 21%–100%) · return at SportyBet price +12.0%
 - **version 4a2f64c6b5b2:** 5 settled of 6 · said 82% · market said 75% · won 80% (Wilson 95% 38%–96%) · return at SportyBet price -3.8% (95% range -52.8% to +28.8%)
 - **version 875dc14820f0:** 3 settled of 3 · said 74% · market said 80% · won 0% (Wilson 95% 0%–56%) · return at SportyBet price -100.0% (95% range -100.0% to -100.0%)

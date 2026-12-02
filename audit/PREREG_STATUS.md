@@ -1,6 +1,6 @@
 # Pre-registered test: status
 
-_Checked 2026-12-02 13:09 UTC. Rules: PREREGISTRATION.md._
+_Checked 2026-12-02 18:10 UTC. Rules: PREREGISTRATION.md._
 
 - Settled 🟢 picks in the sample: **208 of 500**
 - Engine fingerprint: unchanged ✅

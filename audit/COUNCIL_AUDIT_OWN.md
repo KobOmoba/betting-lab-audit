@@ -1,21 +1,21 @@
 # Council audit (the list Bayo receives)
 
-_Updated 2026-12-02 13:12 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
+_Updated 2026-12-02 18:14 UTC · mirror of the original bot's live council, refreshed every run · Telegram locked._
 
-- **🟢 chosen legs:** 13 settled of 59 · said 90% · market said 90% · won 92% (Wilson 95% 67%–99%) · return at SportyBet price +6.7% (95% range -12.5% to +17.3%)
-- **   🟢 with a market check:** 10 settled of 55 · said 90% · market said 90% · won 90% (Wilson 95% 60%–98%) · return at SportyBet price +4.1% (95% range -20.3% to +18.4%)
+- **🟢 chosen legs:** 13 settled of 61 · said 90% · market said 90% · won 92% (Wilson 95% 67%–99%) · return at SportyBet price +6.7% (95% range -12.5% to +17.3%)
+- **   🟢 with a market check:** 10 settled of 57 · said 90% · market said 90% · won 90% (Wilson 95% 60%–98%) · return at SportyBet price +4.1% (95% range -20.3% to +18.4%)
 - **   🟢 WITHOUT a market check (our number only):** 3 settled of 4 · said 91% · market said – · won 100% (Wilson 95% 44%–100%) · return at SportyBet price +15.3% (95% range +11.0% to +18.0%)
 - **💎 chosen value legs:** 9 settled of 20 · said 75% · market said 79% · won 33% (Wilson 95% 12%–65%) · return at SportyBet price -51.3% (95% range -84.4% to -2.7%)
 - **🏆 chosen WIN VALUE legs:** 1 settled of 4 · said 56% · market said 56% · won 100% (Wilson 95% 21%–100%) · return at SportyBet price +78.0%
-- **   chosen legs in LEAGUE games:** 16 settled of 24 · said 81% · market said 82% · won 75% (Wilson 95% 51%–90%) · return at SportyBet price -4.1% (95% range -31.8% to +21.6%)
-- **   chosen legs in CUP games (market only, no independent witness):** 7 settled of 59 · said 86% · market said 86% · won 57% (Wilson 95% 25%–84%) · return at SportyBet price -33.1% (95% range -81.7% to +5.4%)
-- **every other bid (shadow):** 2542 settled of 4748 · said 74% · market said 77% · won 80% (Wilson 95% 79%–82%) · return at SportyBet price -1.9% (95% range -4.2% to +0.4%)
+- **   chosen legs in LEAGUE games:** 16 settled of 25 · said 81% · market said 82% · won 75% (Wilson 95% 51%–90%) · return at SportyBet price -4.1% (95% range -31.8% to +21.6%)
+- **   chosen legs in CUP games (market only, no independent witness):** 7 settled of 60 · said 86% · market said 86% · won 57% (Wilson 95% 25%–84%) · return at SportyBet price -33.1% (95% range -81.7% to +5.4%)
+- **every other bid (shadow):** 2542 settled of 4900 · said 74% · market said 77% · won 80% (Wilson 95% 79%–82%) · return at SportyBet price -1.9% (95% range -4.2% to +0.4%)
 
 - **CLV, chosen legs** (SportyBet price when frozen ÷ price ~20 min before kick-off − 1): none yet
 
 ## By council version
 
-- **version f87d0bb30b6c:** 16 settled of 74 · said 83% · market said 83% · won 69% (Wilson 95% 44%–86%) · return at SportyBet price -15.6% (95% range -44.2% to +11.9%)
+- **version f87d0bb30b6c:** 16 settled of 76 · said 83% · market said 83% · won 69% (Wilson 95% 44%–86%) · return at SportyBet price -15.6% (95% range -44.2% to +11.9%)
 - **version unknown:** 7 settled of 9 · said 82% · market said 84% · won 71% (Wilson 95% 36%–92%) · return at SportyBet price -6.9% (95% range -56.6% to +34.6%)
 
 ## Per council member (each market bot, every settled bid; rules: COUNCIL_MEMBERS_PREREG.md)

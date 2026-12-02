@@ -1,0 +1,91 @@
+league,match,status
+england/premier-league,Chelsea v Crystal Palace,bid
+england/premier-league,Hull v Nottingham,bid
+england/premier-league,Liverpool v Sunderland,already sent
+england/premier-league,Manchester City v Leeds,bid
+england/premier-league,Aston Villa v Everton,bid
+england/premier-league,Bournemouth v Brighton,bid
+england/premier-league,Brentford v Arsenal,already sent
+england/premier-league,Newcastle v Manchester Utd,bid
+spain/laliga,Barcelona v Atl. Madrid,bid
+spain/copa-del-rey,Almeria v Granada CF,bid
+spain/copa-del-rey,Cultural Leonesa v Castellon,already sent
+spain/copa-del-rey,Eldense v Tenerife,already sent
+spain/copa-del-rey,Mirandes v Leganes,already sent
+spain/copa-del-rey,Sabadell v Gijon,bid
+spain/copa-del-rey,Zamora v Valladolid,bid
+spain/copa-del-rey,Arosa SC v Celta Vigo,already sent
+spain/copa-del-rey,Rayo Majadahonda v Mallorca,bid
+spain/copa-del-rey,Sestao v Villarreal,bid
+germany/dfb-pokal,Bochum v Augsburg,already sent
+germany/dfb-pokal,Eintracht Frankfurt v Dortmund,bid
+italy/coppa-italia,Como v Cremonese,already sent
+bolivia/division-profesional,Always Ready v Blooming,bid
+bolivia/division-profesional,The Strongest v Nacional Potosi,bid
+bosnia-and-herzegovina/wwin-liga-bih,Zrinjski v Borac Banja Luka,bid
+chile/liga-de-ascenso,Recoleta v San Luis,bid
+chile/copa-chile,O'Higgins v Colo Colo,bid
+denmark/betano-pokalen,FC Copenhagen v Midtjylland,already sent
+israel/ligat-ha-al,Maccabi Haifa v Beitar Jerusalem,bid
+netherlands/knvb-beker,Eindhoven FC v Quick Boys,SKIPPED: under 10 past games for a team
+netherlands/knvb-beker,Sittard v Twente,bid
+north-central-america/concacaf-championship-women,Panama W v Haiti W,bid
+paraguay/copa-de-primera,Recoleta v Sp. Luqueno,bid
+poland/polish-cup,Polonia Warszawa v Rakow,already sent
+portugal/liga-portugal-2,Leiria v Sporting CP B,bid
+belgium/1st-national-women,Mechelen W v Famkes Oostende W,SKIPPED: no prices posted yet
+belgium/1st-national-women,Westerlo W v Club Brugge II W,SKIPPED: no prices posted yet
+brazil/potiguar-women,Estrela Potiguar W v Potyguar Seridoense W,SKIPPED: no prices posted yet
+brazil/copa-paulista-women,Corinthians W v Taubate W,SKIPPED: no prices posted yet
+europe/premier-league-international-cup,Manchester Utd U21 v Juventus U21,SKIPPED: no prices posted yet
+europe/premier-league-international-cup,Sunderland U21 v Anderlecht 2,SKIPPED: no prices posted yet
+europe/premier-league-international-cup,Tottenham U21 v B. Monchengladbach II,SKIPPED: no prices posted yet
+europe/premier-league-international-cup,Brighton U21 v Jong PSV,SKIPPED: no prices posted yet
+gibraltar/national-league,Lions Gibraltar v Mons Calpe,SKIPPED: no prices posted yet
+malta/fa-trophy,Zebbug v Qala Saints,SKIPPED: no prices posted yet
+malta/fa-trophy,Ghajnsielem v Kercem Ajax,SKIPPED: no prices posted yet
+malta/fa-trophy,Qormi v Pieta,SKIPPED: no prices posted yet
+san-marino/campionato-sammarinese,Cailungo v Cosmos,bid
+san-marino/campionato-sammarinese,Domagnano v San Marino Academy U22,bid
+san-marino/campionato-sammarinese,Pennarossa v La Fiorita,bid
+san-marino/campionato-sammarinese,Tre Fiori v Libertas,bid
+san-marino/campionato-sammarinese,Tre Penne v Virtus,bid
+scotland/premiership,Dundee FC v Celtic,bid
+scotland/premiership,Falkirk v Motherwell,bid
+scotland/premiership,Hearts v Aberdeen,bid
+scotland/premiership,Kilmarnock v Hibernian,bid
+scotland/premiership,Rangers v Dundee Utd,bid
+scotland/premiership,St Johnstone v St. Mirren,bid
+spain/tercera-rfef-group-12,Tenerife C v Los Llanos,SKIPPED: no prices posted yet
+spain/tercera-rfef-group-15,Valle Egues v Beti Kozkor,SKIPPED: no prices posted yet
+switzerland/swiss-cup,St. Gallen v Lugano,bid
+switzerland/swiss-cup,Wil v Luzern,bid
+switzerland/swiss-cup,Young Boys v Basel,bid
+trinidad-and-tobago/tt-premier-league,Eagles FC v Police,SKIPPED: no prices posted yet
+usa/mls,New England Revolution v Philadelphia Union,bid
+usa/mls,St. Louis City v Los Angeles FC,bid
+usa/mls,San Jose Earthquakes v Houston Dynamo,bid
+mexico/liga-mx,Toluca v Cruz Azul,bid
+argentina/primera-nacional,Colon Santa Fe v Tristan Suarez,bid
+argentina/primera-nacional,Deportivo Madryn v Atletico Atlanta,bid
+argentina/copa-argentina,Boca Juniors v Platense,bid
+bolivia/division-profesional,Oriente Petrolero v Bolivar,bid
+brazil/serie-a,Athletico-PR v Sao Paulo,bid
+brazil/serie-a,Bahia v Atletico-MG,bid
+brazil/serie-a,Bragantino v Fluminense,bid
+brazil/serie-a,Cruzeiro v Internacional,bid
+brazil/serie-a,Flamengo RJ v Chapecoense-SC,bid
+brazil/serie-a,Gremio v Mirassol,bid
+brazil/serie-a,Palmeiras v Coritiba,bid
+brazil/serie-a,Remo v Corinthians,SKIPPED: under 10 past games for a team
+brazil/serie-a,Santos v Botafogo RJ,bid
+brazil/serie-a,Vasco v Vitoria,bid
+chile/liga-de-ascenso,San Marcos de Arica v Antofagasta,bid
+colombia/primera-a,Once Caldas v Ind. Medellin,bid
+colombia/primera-a,Atl. Nacional v Santa Fe,bid
+guatemala/liga-nacional,Guastatoya v Xelaju,bid
+honduras/liga-nacional,UPNFM v Motagua,bid
+nicaragua/liga-primera,UNAN-Managua v Managua FC,bid
+nicaragua/liga-primera,Esteli v Diriangen,bid
+north-central-america/concacaf-central-american-cup,Cartagines v Alajuelense,bid
+trinidad-and-tobago/tt-premier-league,Central FC v Point Fortin,SKIPPED: no prices posted yet

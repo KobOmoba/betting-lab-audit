@@ -1,6 +1,6 @@
 # CLV report (SportyBet flag price v SportyBet price ~20 min before kick-off)
 
-_Updated 2026-12-02 17:12 UTC. CLV = flag price ÷ closing price − 1. Positive = the price shortened after we flagged it._
+_Updated 2026-12-02 18:09 UTC. CLV = flag price ÷ closing price − 1. Positive = the price shortened after we flagged it._
 
 - **🟢 chosen picks:** 79 markets · average CLV -0.16% (95% range -0.5% to +0.1%) · price shortened 21 · unchanged 34 · drifted 24
 - **all markets that passed the bar:** 86 markets · average CLV -0.17% (95% range -0.5% to +0.1%) · price shortened 22 · unchanged 37 · drifted 27
