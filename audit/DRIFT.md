@@ -26,6 +26,6 @@ CUSUM watches for a slump where the odds of winning halve (R = 0.5: a 90% pick r
 - **Power**: how fast a REAL slump is caught. The CUSUM should catch it fast while ringing far less on noise.
 - Live: `python3 audit/drift.py live` runs the CUSUM on the live 🟢 picks and the frozen ledger every audit run.
 
-## Live CUSUM (h = 4.25), 2026-12-01 18:36 UTC
+## Live CUSUM (h = 4.25), 2026-12-02 13:09 UTC
 - live sent 🟢 picks: 71 picks · CUSUM now 0.27 of 4.25 · no alarm
 - frozen ledger, chosen: 212 picks · CUSUM now 1.09 of 4.25 · no alarm

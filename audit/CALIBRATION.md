@@ -1,6 +1,6 @@
 # Calibration report (auditor step 3)
 
-_Updated 2026-12-01 18:36 UTC. "Calibrated" = picks we rate at X% win about X% of the time. Brier: lower is better; "baseline" = always saying the overall hit rate._
+_Updated 2026-12-02 13:09 UTC. "Calibrated" = picks we rate at X% win about X% of the time. Brier: lower is better; "baseline" = always saying the overall hit rate._
 
 ## A) Live 🟢 picks the original bot sent (bot % and model % printed before kick-off)
 
