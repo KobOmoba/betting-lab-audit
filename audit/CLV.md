@@ -1,18 +1,18 @@
 # CLV report (SportyBet flag price v SportyBet price ~20 min before kick-off)
 
-_Updated 2026-12-02 18:09 UTC. CLV = flag price ÷ closing price − 1. Positive = the price shortened after we flagged it._
+_Updated 2026-12-02 23:01 UTC. CLV = flag price ÷ closing price − 1. Positive = the price shortened after we flagged it._
 
-- **🟢 chosen picks:** 79 markets · average CLV -0.16% (95% range -0.5% to +0.1%) · price shortened 21 · unchanged 34 · drifted 24
-- **all markets that passed the bar:** 86 markets · average CLV -0.17% (95% range -0.5% to +0.1%) · price shortened 22 · unchanged 37 · drifted 27
-- **shadow (near-misses, failed the bar):** 98 markets · average CLV -0.16% (95% range -0.4% to +0.1%) · price shortened 24 · unchanged 41 · drifted 33
+- **🟢 chosen picks:** 96 markets · average CLV -0.11% (95% range -0.4% to +0.2%) · price shortened 27 · unchanged 41 · drifted 28
+- **all markets that passed the bar:** 104 markets · average CLV -0.13% (95% range -0.4% to +0.1%) · price shortened 28 · unchanged 44 · drifted 32
+- **shadow (near-misses, failed the bar):** 116 markets · average CLV -0.08% (95% range -0.3% to +0.1%) · price shortened 33 · unchanged 47 · drifted 36
 
 _Only closing prices that GitHub holds from BEFORE kick-off count above (outside witness). Closing prices saved to GitHub after kick-off (e.g. the 24 Nov usage-limit day) are read on our own clock only and kept apart:_
 - **closing price saved after kick-off (own clock only, excluded above):** 16 markets · average CLV -0.39% (95% range -1.6% to +0.5%) · price shortened 5 · unchanged 6 · drifted 5
 
 ## Chosen picks by market
-- **asc:** 2 markets · average CLV -0.45% (95% range -0.9% to +0.0%) · price shortened 0 · unchanged 1 · drifted 1
-- **hcp:** 66 markets · average CLV -0.12% (95% range -0.5% to +0.3%) · price shortened 19 · unchanged 28 · drifted 19
-- **hsc:** 4 markets · average CLV -0.23% (95% range -0.7% to +0.0%) · price shortened 0 · unchanged 3 · drifted 1
+- **asc:** 4 markets · average CLV +0.50% (95% range -0.7% to +2.2%) · price shortened 1 · unchanged 2 · drifted 1
+- **hcp:** 80 markets · average CLV -0.12% (95% range -0.5% to +0.2%) · price shortened 24 · unchanged 33 · drifted 23
+- **hsc:** 5 markets · average CLV -0.19% (95% range -0.6% to +0.0%) · price shortened 0 · unchanged 4 · drifted 1
 - **o15:** 7 markets · average CLV -0.38% (95% range -1.1% to +0.4%) · price shortened 2 · unchanged 2 · drifted 3
 
 ## Every chosen pair
@@ -93,9 +93,26 @@ _Only closing prices that GitHub holds from BEFORE kick-off count above (outside
 | 2026-12-01 | Inter v Genoa | Inter score at least 1 goal | 1.06 | 1.06 | +0.0% |
 | 2026-12-01 | Waalwijk v Cambuur | Waalwijk handicap +3 | 1.10 | 1.09 | +0.9% |
 | 2026-12-01 | Bucaramanga v Dep. Cali | Dep. Cali handicap +3 | 1.04 | 1.04 | +0.0% |
+| 2026-12-02 | Manchester City v Leeds | Leeds handicap +3 | 1.16 | 1.20 | -3.3% |
+| 2026-12-02 | Aston Villa v Everton | Everton handicap +3 | 1.10 | 1.10 | +0.0% |
+| 2026-12-02 | Bournemouth v Brighton | Brighton handicap +3 | 1.08 | 1.06 | +1.9% |
+| 2026-12-02 | Brentford v Arsenal | Brentford handicap +3 | 1.10 | 1.08 | +1.9% |
+| 2026-12-02 | Newcastle v Manchester Utd | Manchester Utd handicap +3 | 1.06 | 1.06 | +0.0% |
+| 2026-12-02 | Barcelona v Atl. Madrid | Barcelona score at least 1 goal | 1.06 | 1.06 | +0.0% |
 | 2026-12-02 | Ceuta v Cadiz CF | Cadiz CF handicap +3 | 1.04 | 1.06 | -1.9% |
+| 2026-12-02 | Almeria v Granada CF | Granada CF handicap +3 | 1.09 | 1.12 | -2.7% |
+| 2026-12-02 | Eldense v Tenerife | Tenerife handicap +3 | 1.04 | 1.05 | -1.0% |
+| 2026-12-02 | Sabadell v Gijon | Gijon handicap +3 | 1.04 | 1.04 | +0.0% |
+| 2026-12-02 | Zamora v Valladolid | Zamora handicap +3 | 1.06 | 1.06 | +0.0% |
+| 2026-12-02 | Bochum v Augsburg | Bochum handicap +3 | 1.09 | 1.09 | +0.0% |
+| 2026-12-02 | Eintracht Frankfurt v Dortmund | Eintracht Frankfurt handicap +3 | 1.11 | 1.10 | +0.9% |
 | 2026-12-02 | Niki Volos v Marko | Marko handicap +3 | 1.03 | 1.02 | +1.0% |
 | 2026-12-02 | OFI Crete v Volos | Volos handicap +3 | 1.08 | 1.11 | -2.7% |
 | 2026-12-02 | Olympiacos Piraeus v Panathinaikos | Panathinaikos handicap +3 | 1.03 | 1.03 | +0.0% |
+| 2026-12-02 | Sittard v Twente | Twente score at least 1 goal | 1.07 | 1.04 | +2.9% |
+| 2026-12-02 | Dundee v Celtic | Celtic score at least 1 goal | 1.08 | 1.08 | +0.0% |
+| 2026-12-02 | Colon Santa Fe v Tristan Suarez | Tristan Suarez handicap +3 | 1.05 | 1.04 | +1.0% |
+| 2026-12-02 | Deportivo Madryn v Atletico Atlanta | Atletico Atlanta handicap +3 | 1.06 | 1.07 | -0.9% |
+| 2026-12-02 | Once Caldas v Ind. Medellin | Ind. Medellin handicap +3 | 1.05 | 1.04 | +1.0% |
 
 _Honest limits: SportyBet only (1xBet blocks automated reading). Small samples mean nothing; the auditor wants hundreds of legs._
