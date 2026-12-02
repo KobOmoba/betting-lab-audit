@@ -1,9 +1,9 @@
-⚽ GOALS 2026-12-01
-Singles P&L: ₦-80,490 (324W-104L, 30 open, 269 wins odds unknown)
+⚽ GOALS 2026-12-02
+Singles P&L: ₦-80,490 (324W-104L, 44 open, 269 wins odds unknown)
+• Flamengo RJ v Chapecoense-SC Over 1.5 90%
 • Rangers v Dundee United Over 1.5 85%
+• Toluca v Cruz Azul Over 1.5 85%
 • Chelsea v Crystal Palace Over 1.5 85%
-• Barnsley v Wycombe Over 1.5 85%
 • Sociedad v Real Madrid Over 1.5 83%
-• Cheltenham v Rochdale Over 1.5 83%
 • Dundee v Celtic Over 1.5 83%
-Report: betting-lab/reports/2026-12-01-goals.md
+Report: betting-lab/reports/2026-12-02-goals.md

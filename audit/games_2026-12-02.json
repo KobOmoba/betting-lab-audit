@@ -1,0 +1,450 @@
+{
+"Chelsea|Crystal Palace": {
+"mid": "WQYaD8uH",
+"hfav": true,
+"ko": "2026-12-02T19:30:00+00:00",
+"league": "england/premier-league",
+"src": "both"
+},
+"Hull|Nottingham": {
+"mid": "zNNw6QXj",
+"hfav": false,
+"ko": "2026-12-02T19:30:00+00:00",
+"league": "england/premier-league",
+"src": "world"
+},
+"Liverpool|Sunderland": {
+"mid": "2TFPTTPc",
+"hfav": true,
+"ko": "2026-12-02T19:30:00+00:00",
+"league": "england/premier-league",
+"src": "both"
+},
+"Manchester City|Leeds": {
+"mid": "zsEXR7fA",
+"hfav": true,
+"ko": "2026-12-02T19:30:00+00:00",
+"league": "england/premier-league",
+"src": "both"
+},
+"Aston Villa|Everton": {
+"mid": "vaQbgmlo",
+"hfav": true,
+"ko": "2026-12-02T20:15:00+00:00",
+"league": "england/premier-league",
+"src": "both"
+},
+"Bournemouth|Brighton": {
+"mid": "8GZSb9QN",
+"hfav": true,
+"ko": "2026-12-02T20:15:00+00:00",
+"league": "england/premier-league",
+"src": "both"
+},
+"Brentford|Arsenal": {
+"mid": "vJGhFUA4",
+"hfav": false,
+"ko": "2026-12-02T20:15:00+00:00",
+"league": "england/premier-league",
+"src": "both"
+},
+"Newcastle|Manchester Utd": {
+"mid": "McCuQoPM",
+"hfav": true,
+"ko": "2026-12-02T20:15:00+00:00",
+"league": "england/premier-league",
+"src": "both"
+},
+"Barcelona|Atl. Madrid": {
+"mid": "4v9a9AC6",
+"hfav": true,
+"ko": "2026-12-02T20:30:00+00:00",
+"league": "spain/laliga",
+"src": "both"
+},
+"Ceuta|Cadiz CF": {
+"mid": "vuEM1adT",
+"hfav": true,
+"ko": "2026-12-02T17:30:00+00:00",
+"league": "spain/copa-del-rey",
+"src": "cup"
+},
+"Almeria|Granada CF": {
+"mid": "r98gGbBM",
+"hfav": true,
+"ko": "2026-12-02T19:00:00+00:00",
+"league": "spain/copa-del-rey",
+"src": "cup"
+},
+"Cultural Leonesa|Castellon": {
+"mid": "U7PtpzVQ",
+"hfav": false,
+"ko": "2026-12-02T19:00:00+00:00",
+"league": "spain/copa-del-rey",
+"src": "cup"
+},
+"Eldense|Tenerife": {
+"mid": "4ptMcHmR",
+"hfav": true,
+"ko": "2026-12-02T19:00:00+00:00",
+"league": "spain/copa-del-rey",
+"src": "cup"
+},
+"Mirandes|Leganes": {
+"mid": "O4ootRTh",
+"hfav": false,
+"ko": "2026-12-02T19:00:00+00:00",
+"league": "spain/copa-del-rey",
+"src": "cup"
+},
+"Sabadell|Gijon": {
+"mid": "Y3EKxhN0",
+"hfav": true,
+"ko": "2026-12-02T19:00:00+00:00",
+"league": "spain/copa-del-rey",
+"src": "cup"
+},
+"Zamora|Valladolid": {
+"mid": "jy9b73Si",
+"hfav": false,
+"ko": "2026-12-02T19:00:00+00:00",
+"league": "spain/copa-del-rey",
+"src": "cup"
+},
+"Bayer Leverkusen|RB Leipzig": {
+"mid": "tE3Hby6j",
+"hfav": true,
+"ko": "2026-12-02T17:00:00+00:00",
+"league": "germany/dfb-pokal",
+"src": "cup"
+},
+"Kaiserslautern|Freiburg": {
+"mid": "xdijXeCF",
+"hfav": false,
+"ko": "2026-12-02T17:00:00+00:00",
+"league": "germany/dfb-pokal",
+"src": "cup"
+},
+"Bochum|Augsburg": {
+"mid": "xx1dBEkd",
+"hfav": false,
+"ko": "2026-12-02T19:45:00+00:00",
+"league": "germany/dfb-pokal",
+"src": "cup"
+},
+"Eintracht Frankfurt|Dortmund": {
+"mid": "YuCIIdcM",
+"hfav": false,
+"ko": "2026-12-02T19:45:00+00:00",
+"league": "germany/dfb-pokal",
+"src": "cup"
+},
+"Como|Cremonese": {
+"mid": "rRXxPyAT",
+"hfav": true,
+"ko": "2026-12-02T20:00:00+00:00",
+"league": "italy/coppa-italia",
+"src": "cup"
+},
+"Port FC|Kashima Antlers": {
+"mid": "b7eN3VgU",
+"hfav": false,
+"ko": "2026-12-02T12:15:00+00:00",
+"league": "asia/afc-champions-league",
+"src": "cup"
+},
+"Neftci Baku|Safa Baku": {
+"mid": "dfRrP3Cm",
+"hfav": true,
+"ko": "2026-12-02T12:00:00+00:00",
+"league": "azerbaijan/azerbaijan-cup",
+"src": "cup"
+},
+"Arsenal Dzerzhinsk|Slutsk": {
+"mid": "KGz5o6VI",
+"hfav": true,
+"ko": "2026-12-02T15:00:00+00:00",
+"league": "belarus/vysshaya-liga",
+"src": "world"
+},
+"Always Ready|Blooming": {
+"mid": "0xk6EreD",
+"hfav": true,
+"ko": "2026-12-02T19:00:00+00:00",
+"league": "bolivia/division-profesional",
+"src": "world"
+},
+"The Strongest|Nacional Potosi": {
+"mid": "CQeixnmK",
+"hfav": true,
+"ko": "2026-12-02T22:30:00+00:00",
+"league": "bolivia/division-profesional",
+"src": "world"
+},
+"BSK Banja Luka|Siroki Brijeg": {
+"mid": "va8v5s3T",
+"hfav": true,
+"ko": "2026-12-02T12:00:00+00:00",
+"league": "bosnia-and-herzegovina/wwin-liga-bih",
+"src": "world"
+},
+"FK Sarajevo|Velez Mostar": {
+"mid": "lhp4L2mA",
+"hfav": true,
+"ko": "2026-12-02T17:00:00+00:00",
+"league": "bosnia-and-herzegovina/wwin-liga-bih",
+"src": "world"
+},
+"Zrinjski|Borac Banja Luka": {
+"mid": "2yndNOIc",
+"hfav": true,
+"ko": "2026-12-02T19:30:00+00:00",
+"league": "bosnia-and-herzegovina/wwin-liga-bih",
+"src": "world"
+},
+"Recoleta|San Luis": {
+"mid": "dGKx05pC",
+"hfav": false,
+"ko": "2026-12-02T22:00:00+00:00",
+"league": "chile/liga-de-ascenso",
+"src": "world"
+},
+"O'Higgins|Colo Colo": {
+"mid": "t6ZFEGc4",
+"hfav": false,
+"ko": "2026-12-02T22:00:00+00:00",
+"league": "chile/copa-chile",
+"src": "cup"
+},
+"Karmiotissa|APOEL": {
+"mid": "xEd2bccl",
+"hfav": false,
+"ko": "2026-12-02T16:00:00+00:00",
+"league": "cyprus/cyprus-league",
+"src": "world"
+},
+"Apollon|Omonia Aradippou": {
+"mid": "pbj4IIlK",
+"hfav": true,
+"ko": "2026-12-02T17:00:00+00:00",
+"league": "cyprus/cyprus-league",
+"src": "world"
+},
+"Ol. Nicosia|Anorthosis": {
+"mid": "pv0AdyS0",
+"hfav": true,
+"ko": "2026-12-02T17:00:00+00:00",
+"league": "cyprus/cyprus-league",
+"src": "world"
+},
+"Liberec|Ostrava": {
+"mid": "tGboXg5K",
+"hfav": true,
+"ko": "2026-12-02T17:00:00+00:00",
+"league": "czech-republic/chance-liga",
+"src": "world"
+},
+"FC Copenhagen|Midtjylland": {
+"mid": "C0OpxA9M",
+"hfav": true,
+"ko": "2026-12-02T18:30:00+00:00",
+"league": "denmark/betano-pokalen",
+"src": "cup"
+},
+"Ceramica Cleopatra|Ghazl El Mahallah": {
+"mid": "8OPZalyf",
+"hfav": true,
+"ko": "2026-12-02T15:00:00+00:00",
+"league": "egypt/league-cup",
+"src": "cup"
+},
+"El Gouna|Enppi": {
+"mid": "rusfmBil",
+"hfav": false,
+"ko": "2026-12-02T15:00:00+00:00",
+"league": "egypt/league-cup",
+"src": "cup"
+},
+"Petrojet|Abu Qir Semad": {
+"mid": "bVmAqTjD",
+"hfav": true,
+"ko": "2026-12-02T18:00:00+00:00",
+"league": "egypt/league-cup",
+"src": "cup"
+},
+"ZED|Wadi Degla": {
+"mid": "j5p2okM0",
+"hfav": true,
+"ko": "2026-12-02T18:00:00+00:00",
+"league": "egypt/league-cup",
+"src": "cup"
+},
+"Aris|Panserraikos": {
+"mid": "4hdfWHUG",
+"hfav": true,
+"ko": "2026-12-02T17:00:00+00:00",
+"league": "greece/greek-cup",
+"src": "cup"
+},
+"Atromitos|Chrisoupolis": {
+"mid": "x6f2UeaT",
+"hfav": true,
+"ko": "2026-12-02T17:00:00+00:00",
+"league": "greece/greek-cup",
+"src": "cup"
+},
+"Niki Volos|Marko": {
+"mid": "6uySpHqA",
+"hfav": true,
+"ko": "2026-12-02T17:00:00+00:00",
+"league": "greece/greek-cup",
+"src": "cup"
+},
+"OFI Crete|Volos": {
+"mid": "K467Qnbe",
+"hfav": true,
+"ko": "2026-12-02T17:00:00+00:00",
+"league": "greece/greek-cup",
+"src": "cup"
+},
+"Olympiacos Piraeus|Panathinaikos": {
+"mid": "Cv3aS8Tr",
+"hfav": true,
+"ko": "2026-12-02T17:00:00+00:00",
+"league": "greece/greek-cup",
+"src": "cup"
+},
+"Foolad|Tractor": {
+"mid": "dC6TjFge",
+"hfav": false,
+"ko": "2026-12-02T13:00:00+00:00",
+"league": "iran/persian-gulf-pro-league",
+"src": "world"
+},
+"Maccabi Haifa|Beitar Jerusalem": {
+"mid": "zLbS8CSk",
+"hfav": true,
+"ko": "2026-12-02T18:30:00+00:00",
+"league": "israel/ligat-ha-al",
+"src": "world"
+},
+"Nairobi United|Tusker": {
+"mid": "EsxBovTG",
+"hfav": false,
+"ko": "2026-12-02T13:00:00+00:00",
+"league": "kenya/premier-league",
+"src": "world"
+},
+"Sittard|Twente": {
+"mid": "C4dTvQ2l",
+"hfav": false,
+"ko": "2026-12-02T20:00:00+00:00",
+"league": "netherlands/knvb-beker",
+"src": "cup"
+},
+"Sporting Lagos|Rivers United": {
+"mid": "U5b2klkl",
+"hfav": false,
+"ko": "2026-12-02T15:00:00+00:00",
+"league": "nigeria/npfl",
+"src": "world"
+},
+"Vardar|Bashkimi": {
+"mid": "KpSv6QEU",
+"hfav": true,
+"ko": "2026-12-02T12:00:00+00:00",
+"league": "north-macedonia/1-mfl",
+"src": "world"
+},
+"Recoleta|Sp. Luqueno": {
+"mid": "0jWDda04",
+"hfav": false,
+"ko": "2026-12-02T22:00:00+00:00",
+"league": "paraguay/copa-de-primera",
+"src": "world"
+},
+"Tychy|Chrobry Glogow": {
+"mid": "QVdHgU1d",
+"hfav": true,
+"ko": "2026-12-02T14:00:00+00:00",
+"league": "poland/polish-cup",
+"src": "cup"
+},
+"Odra Opole|Ruch Chorzow": {
+"mid": "l8fW2YvA",
+"hfav": false,
+"ko": "2026-12-02T17:00:00+00:00",
+"league": "poland/polish-cup",
+"src": "cup"
+},
+"Polonia Warszawa|Rakow": {
+"mid": "QkmBFBOF",
+"hfav": false,
+"ko": "2026-12-02T20:00:00+00:00",
+"league": "poland/polish-cup",
+"src": "cup"
+},
+"Benfica B|AFS": {
+"mid": "tQc4S6lg",
+"hfav": true,
+"ko": "2026-12-02T18:00:00+00:00",
+"league": "portugal/liga-portugal-2",
+"src": "world"
+},
+"Leiria|Sporting CP B": {
+"mid": "EwdCQpJ5",
+"hfav": true,
+"ko": "2026-12-02T20:15:00+00:00",
+"league": "portugal/liga-portugal-2",
+"src": "world"
+},
+"Hull|Nott'm Forest": {
+"mid": null,
+"hfav": true,
+"ko": "2026-12-02T19:30:00+00:00",
+"league": "England PL",
+"src": "main"
+},
+"Dundee|Celtic": {
+"mid": null,
+"hfav": true,
+"ko": "2026-12-02T19:45:00+00:00",
+"league": "Scotland Prem",
+"src": "main"
+},
+"Falkirk|Motherwell": {
+"mid": null,
+"hfav": true,
+"ko": "2026-12-02T19:45:00+00:00",
+"league": "Scotland Prem",
+"src": "main"
+},
+"Hearts|Aberdeen": {
+"mid": null,
+"hfav": true,
+"ko": "2026-12-02T19:45:00+00:00",
+"league": "Scotland Prem",
+"src": "main"
+},
+"Kilmarnock|Hibernian": {
+"mid": null,
+"hfav": true,
+"ko": "2026-12-02T19:45:00+00:00",
+"league": "Scotland Prem",
+"src": "main"
+},
+"Rangers|Dundee United": {
+"mid": null,
+"hfav": true,
+"ko": "2026-12-02T19:45:00+00:00",
+"league": "Scotland Prem",
+"src": "main"
+},
+"St Johnstone|St Mirren": {
+"mid": null,
+"hfav": true,
+"ko": "2026-12-02T19:45:00+00:00",
+"league": "Scotland Prem",
+"src": "main"
+}
+}
