@@ -446,5 +446,159 @@
 "ko": "2026-12-02T19:45:00+00:00",
 "league": "Scotland Prem",
 "src": "main"
+},
+"New England Revolution|Philadelphia Union": {
+"mid": "pOR0O8yi",
+"hfav": false,
+"ko": "2026-12-03T00:00:00+00:00",
+"league": "usa/mls",
+"src": "world"
+},
+"St. Louis City|Los Angeles FC": {
+"mid": "rJVc7VIk",
+"hfav": false,
+"ko": "2026-12-03T01:30:00+00:00",
+"league": "usa/mls",
+"src": "world"
+},
+"San Jose Earthquakes|Houston Dynamo": {
+"mid": "Yk1nIIdR",
+"hfav": true,
+"ko": "2026-12-03T03:00:00+00:00",
+"league": "usa/mls",
+"src": "world"
+},
+"Toluca|Cruz Azul": {
+"mid": "vg3oB3NG",
+"hfav": true,
+"ko": "2026-12-03T02:00:00+00:00",
+"league": "mexico/liga-mx",
+"src": "world"
+},
+"Colon Santa Fe|Tristan Suarez": {
+"mid": "4nqgW0Ti",
+"hfav": true,
+"ko": "2026-12-02T23:00:00+00:00",
+"league": "argentina/primera-nacional",
+"src": "cup"
+},
+"Deportivo Madryn|Atletico Atlanta": {
+"mid": "Y5mIfhZq",
+"hfav": true,
+"ko": "2026-12-02T23:00:00+00:00",
+"league": "argentina/primera-nacional",
+"src": "cup"
+},
+"Boca Juniors|Platense": {
+"mid": "Gt9VZChm",
+"hfav": true,
+"ko": "2026-12-02T23:00:00+00:00",
+"league": "argentina/copa-argentina",
+"src": "cup"
+},
+"Oriente Petrolero|Bolivar": {
+"mid": "8dsNWPAs",
+"hfav": false,
+"ko": "2026-12-03T00:30:00+00:00",
+"league": "bolivia/division-profesional",
+"src": "world"
+},
+"Bahia|Atletico-MG": {
+"mid": "xxWVG4r4",
+"hfav": true,
+"ko": "2026-12-03T00:30:00+00:00",
+"league": "brazil/serie-a",
+"src": "cup"
+},
+"Cruzeiro|Internacional": {
+"mid": "G4C7GzXN",
+"hfav": true,
+"ko": "2026-12-03T00:30:00+00:00",
+"league": "brazil/serie-a",
+"src": "cup"
+},
+"Flamengo RJ|Chapecoense-SC": {
+"mid": "UXLX3cmI",
+"hfav": true,
+"ko": "2026-12-03T00:30:00+00:00",
+"league": "brazil/serie-a",
+"src": "cup"
+},
+"Gremio|Mirassol": {
+"mid": "nm3wBEfo",
+"hfav": true,
+"ko": "2026-12-03T00:30:00+00:00",
+"league": "brazil/serie-a",
+"src": "cup"
+},
+"Palmeiras|Coritiba": {
+"mid": "xvqaKIXb",
+"hfav": false,
+"ko": "2026-12-03T00:30:00+00:00",
+"league": "brazil/serie-a",
+"src": "cup"
+},
+"Santos|Botafogo RJ": {
+"mid": "tCkjMv3n",
+"hfav": true,
+"ko": "2026-12-03T00:30:00+00:00",
+"league": "brazil/serie-a",
+"src": "cup"
+},
+"San Marcos de Arica|Antofagasta": {
+"mid": "f9Ze50Mi",
+"hfav": false,
+"ko": "2026-12-03T00:30:00+00:00",
+"league": "chile/liga-de-ascenso",
+"src": "world"
+},
+"Once Caldas|Ind. Medellin": {
+"mid": "r3PE5Lr1",
+"hfav": true,
+"ko": "2026-12-02T23:20:00+00:00",
+"league": "colombia/primera-a",
+"src": "world"
+},
+"Atl. Nacional|Santa Fe": {
+"mid": "jTSM3aDD",
+"hfav": true,
+"ko": "2026-12-03T01:30:00+00:00",
+"league": "colombia/primera-a",
+"src": "world"
+},
+"Guastatoya|Xelaju": {
+"mid": "EmPLBVio",
+"hfav": true,
+"ko": "2026-12-03T02:00:00+00:00",
+"league": "guatemala/liga-nacional",
+"src": "world"
+},
+"UPNFM|Motagua": {
+"mid": "z5CfNaV8",
+"hfav": false,
+"ko": "2026-12-03T01:00:00+00:00",
+"league": "honduras/liga-nacional",
+"src": "world"
+},
+"UNAN-Managua|Managua FC": {
+"mid": "SMNuxD3n",
+"hfav": false,
+"ko": "2026-12-03T00:00:00+00:00",
+"league": "nicaragua/liga-primera",
+"src": "world"
+},
+"Esteli|Diriangen": {
+"mid": "80PeYU2B",
+"hfav": true,
+"ko": "2026-12-03T02:00:00+00:00",
+"league": "nicaragua/liga-primera",
+"src": "world"
+},
+"Cartagines|Alajuelense": {
+"mid": "Iep6bCvp",
+"hfav": true,
+"ko": "2026-12-03T01:00:00+00:00",
+"league": "north-central-america/concacaf-central-american-cup",
+"src": "cup"
 }
 }
